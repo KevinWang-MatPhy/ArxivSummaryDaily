@@ -7,6 +7,7 @@ title: ArXiv Summary 归档
 
 <section class="archive-heading"><p class="section-kicker">Archive</p><h1>ArXiv 摘要归档</h1><p>按日期浏览所有已生成的研究摘要，最新内容排列在前。</p></section>
 
-<script type="application/json" id="summary-archive-data">[{"filename": "summary_20261124_134718.md", "date": "2026-11-24", "timestamp": "2026-11-24T13:47:18"}]</script>
+<script type="application/json" id="summary-archive-data">[{"filename": "summary_20261218_091514.md", "date": "2026-12-18", "timestamp": "2026-12-18T09:15:14"}, {"filename": "summary_20261124_134718.md", "date": "2026-11-24", "timestamp": "2026-11-24T13:47:18"}]</script>
 
+- [2026-12-18 摘要](summary_20261218_091514.html)
 - [2026-11-24 摘要](summary_20261124_134718.html)

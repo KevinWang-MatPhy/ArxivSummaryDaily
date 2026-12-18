@@ -2,64 +2,64 @@
   "version": 2,
   "categories": {
     "cond-mat.mtrl-sci": {
-      "latest_entry_id": "http://arxiv.org/abs/2611.31206v1",
-      "timestamp": "2026-11-24T13:23:00.994254"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29406v1",
+      "timestamp": "2026-12-18T09:12:27.066109"
     },
     "cond-mat.mes-hall": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31508v1",
-      "timestamp": "2026-10-23T08:17:10.975258"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29426v1",
+      "timestamp": "2026-12-18T09:12:37.458434"
     },
     "cond-mat.str-el": {
-      "latest_entry_id": "http://arxiv.org/abs/2611.31242v1",
-      "timestamp": "2026-11-24T13:27:45.343978"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29440v1",
+      "timestamp": "2026-12-18T09:12:47.842616"
     },
     "cond-mat.supr-con": {
-      "latest_entry_id": "http://arxiv.org/abs/2611.31242v1",
-      "timestamp": "2026-11-24T13:28:56.007469"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29250v1",
+      "timestamp": "2026-12-18T09:12:58.263694"
     },
     "cond-mat.dis-nn": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31580v1",
-      "timestamp": "2026-10-23T08:17:43.382947"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29433v1",
+      "timestamp": "2026-12-18T09:13:08.575506"
     },
     "cond-mat.soft": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31157v1",
-      "timestamp": "2026-10-23T08:17:53.819586"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29154v1",
+      "timestamp": "2026-12-18T09:13:19.135136"
     },
     "cond-mat.other": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31564v1",
-      "timestamp": "2026-10-23T08:18:04.219471"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29094v1",
+      "timestamp": "2026-12-18T09:13:29.421155"
     },
     "physics.ins-det": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31220v1",
-      "timestamp": "2026-10-23T08:18:14.565543"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29426v1",
+      "timestamp": "2026-12-18T09:13:40.716825"
     },
     "physics.app-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2611.31206v1",
-      "timestamp": "2026-11-24T13:36:33.701608"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29197v1",
+      "timestamp": "2026-12-18T09:13:51.237453"
     },
     "physics.optics": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31643v1",
-      "timestamp": "2026-10-23T08:18:35.617706"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29292v1",
+      "timestamp": "2026-12-18T09:14:01.588806"
     },
     "physics.chem-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31426v1",
-      "timestamp": "2026-10-23T08:18:45.944201"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29382v1",
+      "timestamp": "2026-12-18T09:14:27.166035"
     },
     "physics.atm-clus": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.27994v1",
-      "timestamp": "2026-10-23T08:18:56.575143"
+      "latest_entry_id": "http://arxiv.org/abs/2612.28955v1",
+      "timestamp": "2026-12-18T09:14:37.609505"
     },
     "physics.comp-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31324v1",
-      "timestamp": "2026-10-23T08:19:07.142432"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29332v1",
+      "timestamp": "2026-12-18T09:14:48.200379"
     },
     "physics.data-an": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31244v1",
-      "timestamp": "2026-10-23T08:19:17.433394"
+      "latest_entry_id": "http://arxiv.org/abs/2612.28924v1",
+      "timestamp": "2026-12-18T09:14:58.574554"
     },
     "eess.IV": {
-      "latest_entry_id": "http://arxiv.org/abs/2610.31490v1",
-      "timestamp": "2026-10-23T08:19:28.941805"
+      "latest_entry_id": "http://arxiv.org/abs/2612.29145v1",
+      "timestamp": "2026-12-18T09:15:14.302290"
     }
   },
   "seen_entry_ids": [
@@ -3314,8 +3314,107 @@
     "2611.31137v1",
     "2611.31206v1",
     "2611.31234v1",
-    "2611.31242v1"
+    "2611.31242v1",
+    "2612.03009v1",
+    "2612.07673v1",
+    "2612.11209v1",
+    "2612.14950v1",
+    "2612.15251v1",
+    "2612.15370v1",
+    "2612.22432v1",
+    "2612.22445v1",
+    "2612.22596v1",
+    "2612.22950v1",
+    "2612.22958v1",
+    "2612.24814v1",
+    "2612.25315v1",
+    "2612.25532v1",
+    "2612.26174v1",
+    "2612.26208v1",
+    "2612.26451v1",
+    "2612.26492v1",
+    "2612.26520v1",
+    "2612.26736v1",
+    "2612.27013v1",
+    "2612.27164v1",
+    "2612.27195v1",
+    "2612.27379v1",
+    "2612.27550v1",
+    "2612.27551v1",
+    "2612.27561v1",
+    "2612.27622v1",
+    "2612.27639v1",
+    "2612.27740v1",
+    "2612.27853v1",
+    "2612.27873v1",
+    "2612.27912v1",
+    "2612.27958v1",
+    "2612.28001v1",
+    "2612.28045v1",
+    "2612.28110v1",
+    "2612.28157v1",
+    "2612.28248v1",
+    "2612.28257v1",
+    "2612.28267v1",
+    "2612.28306v1",
+    "2612.28361v1",
+    "2612.28397v1",
+    "2612.28409v1",
+    "2612.28540v1",
+    "2612.28544v1",
+    "2612.28595v1",
+    "2612.28613v1",
+    "2612.28631v1",
+    "2612.28680v1",
+    "2612.28707v1",
+    "2612.28721v1",
+    "2612.28723v1",
+    "2612.28770v1",
+    "2612.28793v1",
+    "2612.28810v1",
+    "2612.28826v1",
+    "2612.28850v1",
+    "2612.28855v1",
+    "2612.28924v1",
+    "2612.28955v1",
+    "2612.28995v1",
+    "2612.29050v1",
+    "2612.29062v1",
+    "2612.29094v1",
+    "2612.29097v1",
+    "2612.29098v1",
+    "2612.29114v1",
+    "2612.29128v1",
+    "2612.29145v1",
+    "2612.29146v1",
+    "2612.29154v1",
+    "2612.29161v1",
+    "2612.29188v1",
+    "2612.29192v1",
+    "2612.29197v1",
+    "2612.29201v1",
+    "2612.29220v1",
+    "2612.29232v1",
+    "2612.29239v1",
+    "2612.29250v1",
+    "2612.29258v1",
+    "2612.29264v1",
+    "2612.29292v1",
+    "2612.29294v1",
+    "2612.29331v1",
+    "2612.29332v1",
+    "2612.29354v1",
+    "2612.29365v1",
+    "2612.29366v1",
+    "2612.29382v1",
+    "2612.29406v1",
+    "2612.29407v1",
+    "2612.29417v1",
+    "2612.29419v1",
+    "2612.29426v1",
+    "2612.29433v1",
+    "2612.29440v1"
   ],
-  "timestamp": "2026-11-24T13:48:27.233912",
-  "total_results": 29
+  "timestamp": "2026-12-18T09:17:56.550831",
+  "total_results": 99
 }
