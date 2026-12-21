@@ -40909,7 +40909,998 @@
       "confidence": 0.9,
       "reason": "研究基于对称性分析和耗散动力学理论推导压缩光产生条件，属于纯理论分析。",
       "retryable": false
+    },
+    "2612.31353v1": {
+      "paper_id": "2612.31353v1",
+      "source_hash": "0d746c282e6d64f6a609b513b903d00bb981fff575e3b97afdf6f7bbe06b7b3f",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "基于代数表示、形式化证明及对称性分析构建理论范式",
+      "retryable": false
+    },
+    "2612.31347v1": {
+      "paper_id": "2612.31347v1",
+      "source_hash": "a3577b18e8e86300b1da6778d3dc8aee928b85c69bb9fffbdeb46e5765c1bb14",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "核心证据来自对半导体量子点器件辐射下的电荷测量",
+      "retryable": false
+    },
+    "2612.31332v1": {
+      "paper_id": "2612.31332v1",
+      "source_hash": "dfe78c756941b7a2381501cdf4d3f91784116ac93cda7b06cc686a91ad1e353e",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.98,
+      "reason": "涉及样品制备、hBN异质结构造及荧光光谱等实际光学测量",
+      "retryable": false
+    },
+    "2612.31314v1": {
+      "paper_id": "2612.31314v1",
+      "source_hash": "1be194bf90788da82d787976c0a99fddb2715629b763dda3c6801a2a274d0562",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "通过解析推导及微分Galois理论获得统计物理模型的精确解",
+      "retryable": false
+    },
+    "2612.31312v1": {
+      "paper_id": "2612.31312v1",
+      "source_hash": "17e838370d807b732ba80c47e026c80d602de6f4fb2daba5ba407cb41dc529e4",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "theory"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "核心数据来自冷原子实验的三体重组速率测量，并验证标度律",
+      "retryable": false
+    },
+    "2612.31307v1": {
+      "paper_id": "2612.31307v1",
+      "source_hash": "6a8144104990ca422c34759ef3b354ff0c604e2b249f236031312b346cdf8dc4",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.98,
+      "reason": "通过参考系变换及对称性选择规则的理论推导揭示磁动力学非线性",
+      "retryable": false
+    },
+    "2612.31305v1": {
+      "paper_id": "2612.31305v1",
+      "source_hash": "7d51b8e8e2846382961cb3804a4c6ea0020aef715b4d0c07733980fdf8473e58",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "建立经典多体动力学与随机矩阵系综间的解析联系与形式化证明",
+      "retryable": false
+    },
+    "2612.31304v1": {
+      "paper_id": "2612.31304v1",
+      "source_hash": "70521dec2c23d3acf96bb9ee92ca91876942669404b1374f79fb96a1570af433",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "theory"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.85,
+      "reason": "推导量子瞬时子近似方法，并通过数值测试对比精确结果",
+      "retryable": false
+    },
+    "2612.31295v1": {
+      "paper_id": "2612.31295v1",
+      "source_hash": "48e5896dd42ef6a99da77d64b60e66acdbcbe31d0035500c6aaefe7dd9a31d08",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "基于Hartree-Fock理论框架进行第一性原理的计算分析",
+      "retryable": false
+    },
+    "2612.31292v1": {
+      "paper_id": "2612.31292v1",
+      "source_hash": "6d85823a17aeef4e56b7eb362dbc36fbef62e3cd02cbafafa1ccfac5b9b0bcda",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "使用机器学习原子间势（MLIP）对液态水性质进行基准测试",
+      "retryable": false
+    },
+    "2612.31291v1": {
+      "paper_id": "2612.31291v1",
+      "source_hash": "deb978268e7747564f54fd1ce77d29fa656af13e551face81abcf4b8ce525fce",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.92,
+      "reason": "通过琼斯矩阵分析等太赫兹光谱学实验解析晶体检射特性",
+      "retryable": false
+    },
+    "2612.31273v1": {
+      "paper_id": "2612.31273v1",
+      "source_hash": "49c72bcc24899ee6b96b20ed9091db7f56492f5c6187b80a9c8177a102ce4274",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "基于反应谱权重计算估算魔角石墨烯的带间光学响应",
+      "retryable": false
+    },
+    "2612.31256v1": {
+      "paper_id": "2612.31256v1",
+      "source_hash": "dba72a3f589e65c4a9f3c63b30c9ee793aba7acd8435bdb502f17d433bab1640",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.92,
+      "reason": "基于对称性分析在允许配对态下研究拓扑表面态的理论分类",
+      "retryable": false
+    },
+    "2612.31235v1": {
+      "paper_id": "2612.31235v1",
+      "source_hash": "39ef25bf1b8b213d18f0efca9fa142860f158cf20542b6d7c6f5f10162d11b06",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "利用Ahlfors-Beurling变换等解析方法推导光学系统光场表达式",
+      "retryable": false
+    },
+    "2612.31217v1": {
+      "paper_id": "2612.31217v1",
+      "source_hash": "101852ceaec54818bf5ee2457f849aebeae7b4ae811d33c41dd480fb064b6831",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.98,
+      "reason": "建立流体力学与高阶规范理论间的解析对偶形式",
+      "retryable": false
+    },
+    "2612.31180v1": {
+      "paper_id": "2612.31180v1",
+      "source_hash": "488bc4fd6a51448b315a47f07398edb384e4fbf5db29864428ab9460a00dd148",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.9,
+      "reason": "机器人运动实验数据结合颗粒介质的多体动力学模拟",
+      "retryable": false
+    },
+    "2612.31161v1": {
+      "paper_id": "2612.31161v1",
+      "source_hash": "1812073314070482b6a1eeed24c3780559b2279df50477736d5298387120bb9d",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.92,
+      "reason": "基于最小自旋模型对多层反铁磁斯格明子管进行数值模拟",
+      "retryable": false
+    },
+    "2612.31153v1": {
+      "paper_id": "2612.31153v1",
+      "source_hash": "4ecabee3357094a8b7a3ba39eae1728548736653f2488699d931a8c95d6d5907",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.8,
+      "reason": "综述光学质量与计算机视觉性能间的评估指标计算",
+      "retryable": false
+    },
+    "2612.31142v1": {
+      "paper_id": "2612.31142v1",
+      "source_hash": "68a4e553c886503c2f927fc369bd484f838f1c0f4acdea21f952756c8ba02368",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.98,
+      "reason": "开发并测试用于分子光物理分析的LLM智能代理系统",
+      "retryable": false
+    },
+    "2612.31114v1": {
+      "paper_id": "2612.31114v1",
+      "source_hash": "b1780d0f0923055148b8eee318f94a0f4da649624aecbaa9d888a60ee8321f54",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "提出格林函数方法计算杂化纳米结构的拓扑电输运性质",
+      "retryable": false
+    },
+    "2612.31104v1": {
+      "paper_id": "2612.31104v1",
+      "source_hash": "7e08b67c4f20288b0c70a971d0adaa2cc6ad88f2d03aec582cd22c4aca02cce9",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "通过太赫兹脉冲场分辨测量实验观察光子聚束效应",
+      "retryable": false
+    },
+    "2612.31078v1": {
+      "paper_id": "2612.31078v1",
+      "source_hash": "c5259b5b21f76de66a72a6f605928cb667d55164512db111443a0d43a8615c28",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.88,
+      "reason": "提出X射线衍射测量极化子非局域性的理论方案与模型",
+      "retryable": false
+    },
+    "2612.31064v1": {
+      "paper_id": "2612.31064v1",
+      "source_hash": "a31bbefa8ac0306218f894e1714ffb1d32922114b0c27a702db3f4e6e473c09d",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "利用多端口平衡探测实验揭示极化子分子的Josephson动力学",
+      "retryable": false
+    },
+    "2612.31054v1": {
+      "paper_id": "2612.31054v1",
+      "source_hash": "99cf26184fdcf3d81947c1352f0ca6433e3d050db628a606f178974a0bd0a529",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "提出基于深度学习的零样本去噪算法处理CT重建图像",
+      "retryable": false
+    },
+    "2612.31033v1": {
+      "paper_id": "2612.31033v1",
+      "source_hash": "d131770114967b0abdce4e7a179c9508ec52afa6e7bc1853876b9899df4eb4b9",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "比较多小波库中不同旋量表示的数值计算成本与效率",
+      "retryable": false
+    },
+    "2612.31014v1": {
+      "paper_id": "2612.31014v1",
+      "source_hash": "547b37c8cb5d8247bd99045f5d5ac45567d54d6834e9a11201e8a17bc74f6fb6",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.92,
+      "reason": "使用卷积神经网络及傅里叶轻量级网络进行有序结构识别",
+      "retryable": false
+    },
+    "2612.31012v1": {
+      "paper_id": "2612.31012v1",
+      "source_hash": "e6588f9386937b2a2d48d79a358965c1ae1aa8a2d565272b963d801beb366989",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "实验演示全局驱动下transmon链中全微波CNOT纠缠门",
+      "retryable": false
+    },
+    "2612.31008v1": {
+      "paper_id": "2612.31008v1",
+      "source_hash": "39a9e400513c2bd6f0ab788029afaf3307613d7921f297a3c687cc16700c623c",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.88,
+      "reason": "核反冲探测器实验数据校准并结合模拟结果约束QF模型",
+      "retryable": false
+    },
+    "2612.31003v1": {
+      "paper_id": "2612.31003v1",
+      "source_hash": "65e11ac6c94ebde8d7b3e3ad9e5ea412866990a45a836e683aeb485247b5aa0b",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "theory",
+        "experiment"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "比较理论模型、粒子模拟及二维硬颗粒实验确定的相界",
+      "retryable": false
+    },
+    "2612.30980v1": {
+      "paper_id": "2612.30980v1",
+      "source_hash": "46c18e4d1b97dadd72489ec927b78b7cf3d392824967eddc700dd272ece99319",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "利用大规模辅助场量子蒙特卡洛模拟研究掺杂Hubbard模型",
+      "retryable": false
+    },
+    "2612.30921v1": {
+      "paper_id": "2612.30921v1",
+      "source_hash": "59173f19fac8bfbfb7e0c9b15d13e5b051672098746e37f95129c779541cb665",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.85,
+      "reason": "结合束缚态光谱实验数据与联立通道计算分析相互作用",
+      "retryable": false
+    },
+    "2612.30919v1": {
+      "paper_id": "2612.30919v1",
+      "source_hash": "d9cf58e5a154ca999e022eadf1928b89d42b61af82fe6ee9b61b65e232bb54be",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "使用映射傅里叶网格哈密顿量方法对超冷气体光谱建模",
+      "retryable": false
+    },
+    "2612.30894v1": {
+      "paper_id": "2612.30894v1",
+      "source_hash": "38e6a051fea95ccb1fa6e0764c7a3e82f824d14c1410b81f18185c05293b7bab",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.92,
+      "reason": "研究多尺度随机相位恢复算法及采样率的理论界",
+      "retryable": false
+    },
+    "2612.30860v1": {
+      "paper_id": "2612.30860v1",
+      "source_hash": "173d22acfda3ac11f9ae9dc63292f09ec6c63b4587239364d62f4893d7644f8b",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.92,
+      "reason": "开发动态体素重建算法并从实验图像数据中恢复吉瓦体素",
+      "retryable": false
+    },
+    "2612.30837v1": {
+      "paper_id": "2612.30837v1",
+      "source_hash": "aca1e8fad72fb7aa4bd5f3bc234bbf82be8f77fdd63357b14be6de7b72e02b9c",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "通过模拟训练神经网络在引力波数据中摊销源发现过程",
+      "retryable": false
+    },
+    "2612.30803v1": {
+      "paper_id": "2612.30803v1",
+      "source_hash": "83588ad1a0c1df195fae3e9a6bca7838da2bec1e2f8596de5ac6709a55bba3d4",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "从能量稳定性假设出发进行准晶体对称性的解析推导",
+      "retryable": false
+    },
+    "2612.30742v1": {
+      "paper_id": "2612.30742v1",
+      "source_hash": "49e72ce1c81c630c89a0e1b97b95f011d83c28a522b0e2ae9f28fac51a725a4a",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.85,
+      "reason": "基于3D暗场X射线显微镜数据开发并验证位错分割算法",
+      "retryable": false
+    },
+    "2612.30739v1": {
+      "paper_id": "2612.30739v1",
+      "source_hash": "6b41fe57614829a01ded570594f410260786e5f7293b571887b0eb6e73eb5e04",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.85,
+      "reason": "通过电磁数值模拟计算超表面结构的共振模态特性",
+      "retryable": false
+    },
+    "2612.30730v1": {
+      "paper_id": "2612.30730v1",
+      "source_hash": "461e8731d034395b8877dca76ae6475bab694d33fa7f2fed24e612c5d07c2f1e",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.9,
+      "reason": "通过样品合成及磁化率等实验测量研究电子序增强效应",
+      "retryable": false
+    },
+    "2612.30705v1": {
+      "paper_id": "2612.30705v1",
+      "source_hash": "9b1968c66ceb019f12f589107a85ae417890b972fa2d22edca0fda2038755c5e",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.98,
+      "reason": "推导描述声子介导超快动力学的耦合量子运动方程",
+      "retryable": false
+    },
+    "2612.30704v1": {
+      "paper_id": "2612.30704v1",
+      "source_hash": "00b0d4e52b3cf5f01a671c2389b528ef44a4a01e21765c53f9fd74c96d2257e3",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "通过制备磁悬浮铁磁体并实际测量磁场灵敏度，核心证据来自实验测量。",
+      "retryable": false
+    },
+    "2612.30688v1": {
+      "paper_id": "2612.30688v1",
+      "source_hash": "54261e3a6ada96304ed0e236d805e4eea4951f43bc6d89ade3e22a0b839fece8",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "使用实际弯转磁铁光束线进行X射线ptychography实验并验证分辨率，属于实验验证。",
+      "retryable": false
+    },
+    "2612.30643v1": {
+      "paper_id": "2612.30643v1",
+      "source_hash": "db71ee968c8ab169635148583a0c566c708ee5341e5187d358afba9edbcebbed",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.85,
+      "reason": "研究通过样品制备、退火和结构表征来测量磁化补偿温度的变化，涉及实验测量。",
+      "retryable": false
+    },
+    "2612.30642v1": {
+      "paper_id": "2612.30642v1",
+      "source_hash": "48429d123acf9315e082010c65b1c8666d71f3f4261e35e651ca4efba9975440",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "比较不同搜索路径在非线形拟合算法中的性能，核心证据来自数值计算和算法比较。",
+      "retryable": false
+    },
+    "2612.30634v1": {
+      "paper_id": "2612.30634v1",
+      "source_hash": "3d8401507c894d8d440bdcf246129dca00302104483978c10aaec8e4dfe3ec69",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "在CASTEP代码中实现新的密度泛函微扰理论方法，通过计算验证声子性质，属于计算物理。",
+      "retryable": false
+    },
+    "2612.30632v1": {
+      "paper_id": "2612.30632v1",
+      "source_hash": "ccdd5798b0df20b9b2d0d8062229e64742d43afbc84d8a97991672ce2231e8b0",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "引入物理信息神经网络（PINNs）求解Gibbs能量最小化，核心是机器学习与数值模拟方法。",
+      "retryable": false
+    },
+    "2612.30623v1": {
+      "paper_id": "2612.30623v1",
+      "source_hash": "80158224675f530fbbdb33b4e54b664f3c78fc1abc3640d96cd06a31ceb3ac73",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.85,
+      "reason": "通过实验测试掺氧材料的稳定性，并结合缺陷形成能的计算分析动力学阻碍机制。",
+      "retryable": false
+    },
+    "2612.30590v1": {
+      "paper_id": "2612.30590v1",
+      "source_hash": "d6abc0b5cedf965ab0dfc205435473802b771c2dce766fec70fb79bd9d999c1c",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "基于Chern-Simons理论进行拓扑分析与推导，属于纯理论模型研究。",
+      "retryable": false
+    },
+    "2612.30562v1": {
+      "paper_id": "2612.30562v1",
+      "source_hash": "eeef6f44460a5abe4eff51764e5db30b12edb68b3078cc16d07f0fface5f92ff",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "experiment"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.8,
+      "reason": "核心是拓扑优化计算设计超表面结构，随后通过3D打印和实验验证，主导证据来自计算优化。",
+      "retryable": false
+    },
+    "2612.30541v1": {
+      "paper_id": "2612.30541v1",
+      "source_hash": "7cdd5877cf4111a4bdd3f92ea0ca6cd6ed97c70e65ccbb8bf679083c8dea67c5",
+      "classifier_version": 1,
+      "methods": [
+        "experiment",
+        "computation"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.8,
+      "reason": "开发并展示磁光衍射实验方法测量磁场和温度，涉及实际光学测量与信号解算。",
+      "retryable": false
+    },
+    "2612.30530v1": {
+      "paper_id": "2612.30530v1",
+      "source_hash": "b4e072ff4fc44f7cf76b73fb8ff4e1df53699c2be0b0bb7390ed972c75fd0e8b",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.9,
+      "reason": "引入并验证磁光衍射技术作为实验探针，通过实验测量斯格明晶格有序度。",
+      "retryable": false
+    },
+    "2612.30521v1": {
+      "paper_id": "2612.30521v1",
+      "source_hash": "fe02d4c127280f39c6ab3aaa6b63cbc0a080e86e25eb02163545904b51069413",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.9,
+      "reason": "开发量子主方程的浴态假设推导，推广标准理论，属于理论模型构建。",
+      "retryable": false
+    },
+    "2612.30507v1": {
+      "paper_id": "2612.30507v1",
+      "source_hash": "2f32c51cb01935067b93bd747d066be3af85decade64024e56b899cc0fdde8d8",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "theory"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.8,
+      "reason": "解释分子动力学模拟结果，结合理论估算聚合物段尺寸，主导证据来自模拟与半解析分析。",
+      "retryable": false
+    },
+    "2612.30473v1": {
+      "paper_id": "2612.30473v1",
+      "source_hash": "2ece935f998dbbe0d4a801d8a04aed72b387878bc3c3c5659427c54744e0591a",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "引入图像增强管道并训练深度学习模型进行域泛化评估，核心是计算与机器学习方法。",
+      "retryable": false
+    },
+    "2612.30472v1": {
+      "paper_id": "2612.30472v1",
+      "source_hash": "73a4c3e91b0aaa64180810be77c83e9aa6449cf129c5bd3c8c3f31687a5f57f9",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.9,
+      "reason": "设计、制造透镜阵列并实验验证其立体匹配性能，核心证据来自实际光学器件测试。",
+      "retryable": false
+    },
+    "2612.30471v1": {
+      "paper_id": "2612.30471v1",
+      "source_hash": "21c7413401ba0146c69272ff056d7fc674121f1565caa6837516dec1e4dc1066",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "开发可微分格点玻尔兹曼方法并训练机器学习模型学习碰撞算子，属于计算方法。",
+      "retryable": false
+    },
+    "2612.30446v1": {
+      "paper_id": "2612.30446v1",
+      "source_hash": "97bd84e125aab515957ebea137ddbdc74fd048937b0c31d1517750e39f994164",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "experiment"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.85,
+      "reason": "通过数值模拟与理论分析研究柔性薄膜在弯曲界面上的运动，核心是计算流体动力学模拟。",
+      "retryable": false
+    },
+    "2612.30431v1": {
+      "paper_id": "2612.30431v1",
+      "source_hash": "5a77e6ff09e3ce8776847504e885dfe37d7b5aef028277af06241465023b57f2",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "制造亚微米WSe2场效应晶体管并测量其光电探测性能，核心是器件实验。",
+      "retryable": false
+    },
+    "2612.30416v1": {
+      "paper_id": "2612.30416v1",
+      "source_hash": "a56151506d2eef0e75945efdabdca8999c3c6a9dee096b1969e53b2ba4f0a1b3",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "experiment"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.85,
+      "reason": "开发稀疏Dirac重建算法（计算方法）以分析实验（TEM）数据，核心是算法与重建。",
+      "retryable": false
+    },
+    "2612.30410v1": {
+      "paper_id": "2612.30410v1",
+      "source_hash": "d114f66d7380f87a871becebdeca31311e9e5f3a2d0449ffb0e4d27ec9d1c91b",
+      "classifier_version": 1,
+      "methods": [
+        "theory",
+        "computation"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.8,
+      "reason": "建立互信息阶分解的数学框架并分析估计偏差，属于理论推导与信息论分析。",
+      "retryable": false
+    },
+    "2612.30387v1": {
+      "paper_id": "2612.30387v1",
+      "source_hash": "dbc48daf948bed7d1cbd4f2850568a3aae82f209fc0cb7453e607e36566320ed",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "分析辐照测试中ASIC的辐射诱导缺陷失效机制，核心证据来自加速器辐照实验。",
+      "retryable": false
+    },
+    "2612.30377v1": {
+      "paper_id": "2612.30377v1",
+      "source_hash": "9b45df0ba7802bd9c351169330aa65ae0f6fb863cd4923762548d7e2502d45ab",
+      "classifier_version": 1,
+      "methods": [
+        "theory",
+        "experiment"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.8,
+      "reason": "通过理论模型解释聚合物接枝脂质体实验结果，核心是构建最小模型阐明物理机制。",
+      "retryable": false
+    },
+    "2612.30360v1": {
+      "paper_id": "2612.30360v1",
+      "source_hash": "e1c293e6af567740747e93fb905a33851f0cd228e6bc5809e7eefd1b013cc8ea",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "experiment"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.8,
+      "reason": "使用蒙特卡洛模拟生成玻色子峰演化并与实验数据（如中子散射结果）比较，核心是模拟计算。",
+      "retryable": false
+    },
+    "2612.30336v1": {
+      "paper_id": "2612.30336v1",
+      "source_hash": "ce791b17f7d1b9aec53c47a944ebf9e98d211c9764104cf335951462dd980664",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "使用Landau模型进行相图计算，研究准晶体稳定性，属于数值模拟与计算分析。",
+      "retryable": false
+    },
+    "2612.30325v1": {
+      "paper_id": "2612.30325v1",
+      "source_hash": "55ae28739a6f39784c9ddd5f340ef7cc2931754614f753cf983f66ea36e12505",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "基于Eilenberger方程进行数值求解，计算杂质对超导体的影响，属于计算物理。",
+      "retryable": false
+    },
+    "2612.30184v1": {
+      "paper_id": "2612.30184v1",
+      "source_hash": "8049ecc69f0050250318b5cce510d520b368468208323dd84f167bdc1d7f856b",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "构建模型循环神经网络并训练局部学习规则，核心证据来自模型训练与仿真评估。",
+      "retryable": false
+    },
+    "2612.30178v1": {
+      "paper_id": "2612.30178v1",
+      "source_hash": "2384a508a36bb4390d27d3161651576ae6b34968c2c318e00ac23853619554b8",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "提出生成式图像压缩编解码器算法并进行主观/客观评估，属于算法设计与计算实验。",
+      "retryable": false
+    },
+    "2612.30169v1": {
+      "paper_id": "2612.30169v1",
+      "source_hash": "fc551a522d567f1c6960eba518c51fe95f1b481ef1006dcbac1ec30340e90f40",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "开发基于扩散模型的图像压缩算法并评估性能，核心是机器学习与图像压缩。",
+      "retryable": false
+    },
+    "2612.30160v1": {
+      "paper_id": "2612.30160v1",
+      "source_hash": "12edd68cde0175ef89c6bb242dd0bcf2d3eb3a04575b7d4c077bdf708225e5e2",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "通过分子动力学模拟研究剪切带厚度系统尺寸依赖性，核心是数值模拟。",
+      "retryable": false
+    },
+    "2612.30131v1": {
+      "paper_id": "2612.30131v1",
+      "source_hash": "354dcea74db046519b7a7b60ade094ed8609618b5ca0fa617c2c20e89bc1e2c0",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "将数值求解器转化为张量核心矩阵乘积以加速GPU计算，属于数值算法优化。",
+      "retryable": false
+    },
+    "2612.30123v1": {
+      "paper_id": "2612.30123v1",
+      "source_hash": "2caf6bd0ca25f07cd440809ed7534eca0ce454fc620ec8027be01edd0916726b",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.9,
+      "reason": "使用光刻制作光子晶体纳米腔并测量单蛋白光学性质，属于实验测量。",
+      "retryable": false
+    },
+    "2612.30090v1": {
+      "paper_id": "2612.30090v1",
+      "source_hash": "39475dd60effd39a4c27bf121446b5eb44aa68452721b4768d6ef1aedf06e3fb",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "构建开放数据集，数据来源于自由空间和水下光通信的实机录制，属于实验数据采集。",
+      "retryable": false
+    },
+    "2612.30026v1": {
+      "paper_id": "2612.30026v1",
+      "source_hash": "fda1732a0e714c8f57b1ea3533fd3f34b4c0f692b2c2282fe099d29d038a5c49",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "开发扩散Transformer模型合成医学图像，核心是深度学习和图像重建。",
+      "retryable": false
+    },
+    "2612.29996v1": {
+      "paper_id": "2612.29996v1",
+      "source_hash": "5e4eeb105b6a16be36532710ba745b8e336ccc0137014b47685d998a0a7efdb6",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "theory"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.85,
+      "reason": "构建有限平面应变折痕模型并通过数值计算分析能量松弛，属于计算理论物理。",
+      "retryable": false
+    },
+    "2612.29993v1": {
+      "paper_id": "2612.29993v1",
+      "source_hash": "56b39915be649d489f6b200c3d649e8bb05529571a800827ea3bc5fca579444c",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "设计多假设跟踪算法（MHT）并进行GPU加速，核心是信号处理算法与计算实现。",
+      "retryable": false
+    },
+    "2612.29972v1": {
+      "paper_id": "2612.29972v1",
+      "source_hash": "bd35e5dfa443c13c9324cf6391659523cae766ee929b0c44ba95d2548fac6e9d",
+      "classifier_version": 1,
+      "methods": [
+        "experiment"
+      ],
+      "primary_method": "experiment",
+      "confidence": 0.95,
+      "reason": "使用弹性中子散射实验研究磁有序特征，属于典型实验谱学方法。",
+      "retryable": false
+    },
+    "2612.29949v1": {
+      "paper_id": "2612.29949v1",
+      "source_hash": "2836175a72c223e18e73e1247281153b1a517481339fbd854322b539eaf63051",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "开发边界积分方程数值方法计算液晶相互作用，属于计算流体力学与物理模拟。",
+      "retryable": false
+    },
+    "2612.29862v1": {
+      "paper_id": "2612.29862v1",
+      "source_hash": "dd9ec5ca6862839ebb00e85bdb5b6fc20bfed2f2937cb7ffb7e08a933613b533",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "训练机器学习原子间势（DefectNet）替代DFT计算，核心是机器学习与计算化学。",
+      "retryable": false
+    },
+    "2612.29845v1": {
+      "paper_id": "2612.29845v1",
+      "source_hash": "db81467d71473462fa6842db7f0f7362a70ca523e90c57e739befea4025c2afe",
+      "classifier_version": 1,
+      "methods": [
+        "computation",
+        "theory"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.9,
+      "reason": "通过数值计算分析稀释Haldane模型相图，结合渗流理论，属于计算凝聚态物理。",
+      "retryable": false
+    },
+    "2612.29833v1": {
+      "paper_id": "2612.29833v1",
+      "source_hash": "800447af20e854dce0884b69a654fc720a9780ff1d1710f2cf23e356a0128de4",
+      "classifier_version": 1,
+      "methods": [
+        "theory"
+      ],
+      "primary_method": "theory",
+      "confidence": 0.95,
+      "reason": "推导基于耗散通道连续记录的热噪声谱形式，属于纯理论物理推导。",
+      "retryable": false
+    },
+    "2612.29555v1": {
+      "paper_id": "2612.29555v1",
+      "source_hash": "589db7d2c1cd8b050f099757f89864aae3f7028d835c7124ed3714140b11b659",
+      "classifier_version": 1,
+      "methods": [
+        "computation"
+      ],
+      "primary_method": "computation",
+      "confidence": 0.95,
+      "reason": "核心证据来源于神经网络引导的量子蒙特卡罗模拟（一种数值模拟方法），用于计算对称分辨激发隙，属于计算分析。",
+      "retryable": false
     }
   },
-  "updated_at": "2026-12-18T09:19:15.911696+00:00"
+  "updated_at": "2026-12-21T10:15:47.721550+00:00"
 }
