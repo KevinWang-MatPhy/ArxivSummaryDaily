@@ -2,64 +2,64 @@
   "version": 2,
   "categories": {
     "cond-mat.mtrl-sci": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39730v1",
-      "timestamp": "2026-12-24T09:53:46.395558"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41290v1",
+      "timestamp": "2026-12-25T09:56:17.186165"
     },
     "cond-mat.mes-hall": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39763v1",
-      "timestamp": "2026-12-24T09:53:56.715128"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41444v1",
+      "timestamp": "2026-12-25T09:56:27.515364"
     },
     "cond-mat.str-el": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39709v1",
-      "timestamp": "2026-12-24T09:54:07.357234"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41426v1",
+      "timestamp": "2026-12-25T09:56:37.868838"
     },
     "cond-mat.supr-con": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39714v1",
-      "timestamp": "2026-12-24T09:54:17.611274"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41027v1",
+      "timestamp": "2026-12-25T09:56:48.675059"
     },
     "cond-mat.dis-nn": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39763v1",
-      "timestamp": "2026-12-24T09:54:27.963763"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41185v1",
+      "timestamp": "2026-12-25T09:56:58.985113"
     },
     "cond-mat.soft": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39700v1",
-      "timestamp": "2026-12-24T09:54:38.615439"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41444v1",
+      "timestamp": "2026-12-25T09:57:09.435070"
     },
     "cond-mat.other": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39142v1",
-      "timestamp": "2026-12-24T09:54:49.365834"
+      "latest_entry_id": "http://arxiv.org/abs/2612.40570v1",
+      "timestamp": "2026-12-25T09:57:19.823619"
     },
     "physics.ins-det": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39533v1",
-      "timestamp": "2026-12-24T09:54:59.732589"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41319v1",
+      "timestamp": "2026-12-25T09:57:30.754565"
     },
     "physics.app-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39621v1",
-      "timestamp": "2026-12-24T09:55:10.013482"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41289v1",
+      "timestamp": "2026-12-25T09:57:41.123993"
     },
     "physics.optics": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39695v1",
-      "timestamp": "2026-12-24T09:55:20.312239"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41370v1",
+      "timestamp": "2026-12-25T09:57:51.483866"
     },
     "physics.chem-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39749v1",
-      "timestamp": "2026-12-24T09:55:30.604620"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41360v1",
+      "timestamp": "2026-12-25T09:58:01.921858"
     },
     "physics.atm-clus": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.33682v1",
-      "timestamp": "2026-12-24T09:55:41.140923"
+      "latest_entry_id": "http://arxiv.org/abs/2612.40307v1",
+      "timestamp": "2026-12-25T09:58:12.421070"
     },
     "physics.comp-ph": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39340v1",
-      "timestamp": "2026-12-24T09:55:51.453752"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41224v1",
+      "timestamp": "2026-12-25T09:58:22.896896"
     },
     "physics.data-an": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39643v1",
-      "timestamp": "2026-12-24T09:56:01.715629"
+      "latest_entry_id": "http://arxiv.org/abs/2612.40323v1",
+      "timestamp": "2026-12-25T09:58:33.379115"
     },
     "eess.IV": {
-      "latest_entry_id": "http://arxiv.org/abs/2612.39460v1",
-      "timestamp": "2026-12-24T09:56:11.986246"
+      "latest_entry_id": "http://arxiv.org/abs/2612.41174v1",
+      "timestamp": "2026-12-25T09:58:45.118687"
     }
   },
   "seen_entry_ids": [
@@ -3757,8 +3757,84 @@
     "2612.39730v1",
     "2612.39737v1",
     "2612.39749v1",
-    "2612.39763v1"
+    "2612.39763v1",
+    "2612.39805v1",
+    "2612.39892v1",
+    "2612.39909v1",
+    "2612.39916v1",
+    "2612.39961v1",
+    "2612.39970v1",
+    "2612.40018v1",
+    "2612.40042v1",
+    "2612.40089v1",
+    "2612.40134v1",
+    "2612.40140v1",
+    "2612.40190v1",
+    "2612.40218v1",
+    "2612.40307v1",
+    "2612.40312v1",
+    "2612.40323v1",
+    "2612.40375v1",
+    "2612.40397v1",
+    "2612.40433v1",
+    "2612.40438v1",
+    "2612.40469v1",
+    "2612.40480v1",
+    "2612.40486v1",
+    "2612.40511v1",
+    "2612.40570v1",
+    "2612.40572v1",
+    "2612.40593v1",
+    "2612.40596v1",
+    "2612.40667v1",
+    "2612.40676v1",
+    "2612.40725v1",
+    "2612.40739v1",
+    "2612.40744v1",
+    "2612.40772v1",
+    "2612.40785v1",
+    "2612.40791v1",
+    "2612.40801v1",
+    "2612.40804v1",
+    "2612.40808v1",
+    "2612.40828v1",
+    "2612.40844v1",
+    "2612.40875v1",
+    "2612.40921v1",
+    "2612.40956v1",
+    "2612.40987v1",
+    "2612.41006v1",
+    "2612.41027v1",
+    "2612.41036v1",
+    "2612.41056v1",
+    "2612.41058v1",
+    "2612.41062v1",
+    "2612.41083v1",
+    "2612.41092v1",
+    "2612.41159v1",
+    "2612.41161v1",
+    "2612.41166v1",
+    "2612.41167v1",
+    "2612.41174v1",
+    "2612.41179v1",
+    "2612.41184v1",
+    "2612.41185v1",
+    "2612.41224v1",
+    "2612.41232v1",
+    "2612.41265v1",
+    "2612.41281v1",
+    "2612.41289v1",
+    "2612.41290v1",
+    "2612.41313v1",
+    "2612.41319v1",
+    "2612.41360v1",
+    "2612.41370v1",
+    "2612.41373v1",
+    "2612.41411v1",
+    "2612.41417v1",
+    "2612.41426v1",
+    "2612.41444v1"
   ],
-  "timestamp": "2026-12-24T09:59:28.641413",
-  "total_results": 87
+  "timestamp": "2026-12-25T10:00:50.788540",
+  "total_results": 76
 }
