@@ -3,63 +3,63 @@
   "categories": {
     "cond-mat.mtrl-sci": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41290v1",
-      "timestamp": "2026-12-25T09:56:17.186165"
+      "timestamp": "2026-12-28T10:54:39.557351"
     },
     "cond-mat.mes-hall": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41444v1",
-      "timestamp": "2026-12-25T09:56:27.515364"
+      "timestamp": "2026-12-28T10:54:49.767665"
     },
     "cond-mat.str-el": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41426v1",
-      "timestamp": "2026-12-25T09:56:37.868838"
+      "timestamp": "2026-12-28T10:55:00.709509"
     },
     "cond-mat.supr-con": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41027v1",
-      "timestamp": "2026-12-25T09:56:48.675059"
+      "timestamp": "2026-12-28T10:55:10.999275"
     },
     "cond-mat.dis-nn": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41185v1",
-      "timestamp": "2026-12-25T09:56:58.985113"
+      "timestamp": "2026-12-28T10:55:21.343450"
     },
     "cond-mat.soft": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41444v1",
-      "timestamp": "2026-12-25T09:57:09.435070"
+      "timestamp": "2026-12-28T10:55:31.629028"
     },
     "cond-mat.other": {
       "latest_entry_id": "http://arxiv.org/abs/2612.40570v1",
-      "timestamp": "2026-12-25T09:57:19.823619"
+      "timestamp": "2026-12-28T10:55:41.846062"
     },
     "physics.ins-det": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41319v1",
-      "timestamp": "2026-12-25T09:57:30.754565"
+      "timestamp": "2026-12-28T10:55:52.598869"
     },
     "physics.app-ph": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41289v1",
-      "timestamp": "2026-12-25T09:57:41.123993"
+      "timestamp": "2026-12-28T10:56:03.144955"
     },
     "physics.optics": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41370v1",
-      "timestamp": "2026-12-25T09:57:51.483866"
+      "timestamp": "2026-12-28T10:56:14.604215"
     },
     "physics.chem-ph": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41360v1",
-      "timestamp": "2026-12-25T09:58:01.921858"
+      "timestamp": "2026-12-28T10:56:24.966486"
     },
     "physics.atm-clus": {
       "latest_entry_id": "http://arxiv.org/abs/2612.40307v1",
-      "timestamp": "2026-12-25T09:58:12.421070"
+      "timestamp": "2026-12-28T10:56:35.216364"
     },
     "physics.comp-ph": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41224v1",
-      "timestamp": "2026-12-25T09:58:22.896896"
+      "timestamp": "2026-12-28T10:56:45.632020"
     },
     "physics.data-an": {
       "latest_entry_id": "http://arxiv.org/abs/2612.40323v1",
-      "timestamp": "2026-12-25T09:58:33.379115"
+      "timestamp": "2026-12-28T10:56:55.989875"
     },
     "eess.IV": {
       "latest_entry_id": "http://arxiv.org/abs/2612.41174v1",
-      "timestamp": "2026-12-25T09:58:45.118687"
+      "timestamp": "2026-12-28T10:57:06.287600"
     }
   },
   "seen_entry_ids": [
@@ -3835,6 +3835,6 @@
     "2612.41426v1",
     "2612.41444v1"
   ],
-  "timestamp": "2026-12-25T10:00:50.788540",
-  "total_results": 76
+  "timestamp": "2026-12-28T10:57:06.288434",
+  "total_results": 0
 }
