@@ -3,14 +3,3184 @@ layout: default
 title: ArXiv Summary Daily
 ---
 
-<nav class="archive-bar" aria-label="摘要归档"><a href="archive.html">查看全部摘要归档 →</a><span>最近更新：2026-12-29</span></nav>
+<nav class="archive-bar" aria-label="摘要归档"><a href="archive.html">查看全部摘要归档 →</a><span>最近更新：2026-12-30</span></nav>
 
-<script type="application/json" id="summary-archive-data">[{"filename": "summary_20261229_103147.md", "date": "2026-12-29", "timestamp": "2026-12-29T10:31:47"}, {"filename": "summary_20261224_095611.md", "date": "2026-12-24", "timestamp": "2026-12-24T09:56:11"}, {"filename": "summary_20261223_094025.md", "date": "2026-12-23", "timestamp": "2026-12-23T09:40:25"}, {"filename": "summary_20261225_095845.md", "date": "2026-12-25", "timestamp": "2026-12-25T09:58:45"}, {"filename": "summary_20261222_095535.md", "date": "2026-12-22", "timestamp": "2026-12-22T09:55:35"}, {"filename": "summary_20261221_101131.md", "date": "2026-12-21", "timestamp": "2026-12-21T10:11:31"}, {"filename": "summary_20261218_091514.md", "date": "2026-12-18", "timestamp": "2026-12-18T09:15:14"}]</script>
+<script type="application/json" id="summary-archive-data">[{"filename": "summary_20261230_102414.md", "date": "2026-12-30", "timestamp": "2026-12-30T10:24:14"}, {"filename": "summary_20261224_095611.md", "date": "2026-12-24", "timestamp": "2026-12-24T09:56:11"}, {"filename": "summary_20261225_095845.md", "date": "2026-12-25", "timestamp": "2026-12-25T09:58:45"}, {"filename": "summary_20261229_103147.md", "date": "2026-12-29", "timestamp": "2026-12-29T10:31:47"}, {"filename": "summary_20261223_094025.md", "date": "2026-12-23", "timestamp": "2026-12-23T09:40:25"}, {"filename": "summary_20261222_095535.md", "date": "2026-12-22", "timestamp": "2026-12-22T09:55:35"}, {"filename": "summary_20261218_091514.md", "date": "2026-12-18", "timestamp": "2026-12-18T09:15:14"}, {"filename": "summary_20261221_101131.md", "date": "2026-12-21", "timestamp": "2026-12-21T10:11:31"}]</script>
 
 <section class="feed-intro">
 <div><p class="section-kicker">Latest research digest</p><h1>最新研究摘要</h1><p>聚焦电子显微学、原子尺度材料、凝聚态物理与计算成像的每日研究进展。</p></div></section>
 
 <div id="summary-list" markdown="1">
+<section class="summary-day" data-summary-date="2026-12-30" markdown="1">
+<header class="summary-day-header"><h2>2026-12-30 研究摘要</h2><a href="summary_20261230_102414.html">打开当日独立页面 →</a></header>
+
+## 基本信息
+- 生成时间：2026-12-30 18:26:30
+- 使用模型：agnes-2.5-flash
+- 论文数量：76 篇
+
+---
+
+## 论文总结
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.dis-nn,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory,experiment" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.dis-nn, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 实验</span>
+</div>
+
+### [Bound states and non-Hermitian skin effects on ordinary lattice defects](http://arxiv.org/abs/2612.47185v1)
+- **作者:** Aiden J. Mains, Jiaxin Zhong, Yun Jing, Bitan Roy
+- **研究目的:** 结合理论分析与声学格点实验，研究普通晶格缺陷在非厄米 (non-Hermitian, NH) 系统中如何支持拓扑束缚态和非厄米皮肤效应。
+- **主要发现:** 揭示了五种常见缺陷配置下整个能谱可累积在缺陷周围的现象，包括一种无优选空间方向的非对称变体，并证实缺陷束缚态与非厄米皮肤累积具有不同的起源。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains](http://arxiv.org/abs/2612.47179v1)
+- **作者:** Jan Wouter Smits
+- **研究目的:** 证明在任意阶梯状边界域上，具有非负模板系数的二阶（蛙跳）有限差分时间域 (FDTD) 格式在自由空间稳定极限下也是稳定的。
+- **主要发现:** 通过单侧边界闭合和特征值不等式证明了自由空间稳定性极限适用于任何几何形状，且无需计算特征值，同时展示了中心闭合或负系数可能导致稳定性丧失。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Page entanglement without ergodicity: exact results for sparse and multifractal random states](http://arxiv.org/abs/2612.47155v1)
+- **作者:** Giuseppe De Tomasi, Ivan M. Khaymovich
+- **研究目的:** 计算非遍历分形随机态的纠缠熵，扩展稀疏随机纯态和多分形态的纠缠理论结果。
+- **主要发现:** 确定当分形维数 $D > 1/s$ 时稀疏态接近最大纠缠，而 $D < 1/s$ 时纠缠受支持集限制，并推导了多分形态纯度在 Page 值和非参与比之间的插值公式。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Doping-Controlled Ultrafast Nonlinear Dynamics in Organic Conductive Polymers](http://arxiv.org/abs/2612.47132v1)
+- **作者:** W. Jaffray, S. Stengel, D. de Ceglia, P. Franceschini, V. M. Demartis, M. Gherardi, M. Bollani, Z. M. Kovacs-Vajna, A. Tognazzi, L. Carletti, M. Scalora, C. De Angelis, F. Torricelli, M. Ferrera, M. A. Vincenti
+- **研究目的:** 研究有机导电聚合物（PEDOT:PSS）中掺杂如何通过化学重构控制近零介电常数区域的超快折射率调制速度和强度。
+- **主要发现:** 证明掺杂处理产生了更快、更强且带宽更宽的非线性调制，且泵浦调谐可作为额外光学控制参数，确立有机导电聚合物作为可动态调制的非线性介质平台。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.75">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.75"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Optical control of surface Dirac states and bulk topology in Bi2Se3](http://arxiv.org/abs/2612.47106v1)
+- **作者:** Victor Bernal, Oliver Lira, Camilo Granados, Michael Chini, Alexis Chacón
+- **研究目的:** 利用双色场在超快时间尺度上工程化 Bi2Se3 的电子拓扑结构，展示光诱导对表面狄拉克态和体拓扑相变的光学控制。
+- **主要发现:** 双色驱动将平衡态 $Z\_2$ 相转变为自旋魏尔拓扑绝缘体 (SWTI) 最终至平凡绝缘体，表面态获得可调质量隙并伴随半量化表面霍尔电导，其大小和符号由波形方向控制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Phase-space description of Landau levels in an elastic medium with a disclination](http://arxiv.org/abs/2612.47104v1)
+- **作者:** Claudio Furtado
+- **研究目的:** 在包含楔形位错的弹性介质中构建带电准粒子的 Wigner 型准概率分布，描述 Landau 水平的相空间特性。
+- **主要发现:** 发现 $SU(1,1)$ 移位奇偶核给出的 Wigner 函数在 $l=0$ 时不存在且缺失径向边缘，而基于尺度不变性的膨胀 Wigner 函数具有精确边缘，且各向同性签名显示角向进动是 Landau 简并度部分解除的相空间起源。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution](http://arxiv.org/abs/2612.47095v1)
+- **作者:** Debarghya Nandi, Trishit Mukherjee, Kunal N. Chaudhury
+- **研究目的:** 提出一种基于训练去噪器的时空正则化方法，用于动态磁敏感对比 MRI 中灌注图像的解卷积重建。
+- **主要发现:** 该方法在合成灌注数据上实现了最低的 CBF、CBV 和 MTT 误差，且无需重新训练或参数调整即可在不同动脉输入函数 (AIF) 条件下保持重建精度，具有保证的线性收敛性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Transport of a droplet enclosing active particles](http://arxiv.org/abs/2612.47090v1)
+- **作者:** Javier Diaz, Carles Calero, Ignacio Pagonabarraga
+- **研究目的:** 研究封装活性粒子的液滴在无显式流体动力学流条件下的扩散和推进机制。
+- **主要发现:** 活性粒子通过非平衡应力传递导致液滴扩散增强，引入 Vicsek 样对齐相互作用后，液滴表现为活性布朗粒子，其推进速度、持续时间和长期扩散系数是由内部粒子涌现的属性且无需拟合参数即可预测。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Benchmark calculations for the ground state of the boron anion](http://arxiv.org/abs/2612.47087v1)
+- **作者:** Krzysztof Strasburger
+- **研究目的:** 使用显式相关高斯瓣函数基组计算硼负离子基态 ($^3P\_g$) 的变分非相对论能量和标量相对论修正。
+- **主要发现:** 找到新的能量上限 $-24.664192$ 哈特里，估计比变分极限高 15 $\mu$哈特里，并获得了与最新实验精度相当的硼原子电子亲和势。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Replica symmetry breaking in long-range spin glasses: the Dyson hierarchical model and the one-dimensional ring, with and without a random field](http://arxiv.org/abs/2612.47081v1)
+- **作者:** Silvio Franz, Giorgio Parisi, Federico Ricci-Tersenghi
+- **研究目的:** 研究具有长程高斯耦合的 Dyson 层级模型和一维环状伊辛自旋玻璃中的副本对称破缺现象。
+- **主要发现:** 证明了在低温下，两个副本的重叠 $q$ 在零场和有场情况下均存在涨落，该涨落区域延伸至随温度降低而增长为 $(1/T)^{\text{positive power}}$ 的磁场范围。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](http://arxiv.org/abs/2612.47067v1)
+- **作者:** Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao, Daniel B. Straus, Aron Culotta, Jianwei Sun, Ruiqi Zhang
+- **研究目的:** 审计超导转变温度 $T\_c$ 预测中的训练标签可靠性，并开发物理启发的描述符 (PIMES) 以提高机器学习预测性能。
+- **主要发现:** 标签筛选将平均对数平方误差降低约三分之一，而添加 PIMES 特征进一步降低了测试误差，证明可靠实验标签和紧凑物理描述符对 $T\_c$ 预测至关重要。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Revealing sample-geometry dependent modes of direct electromagnetic interaction using electron-photon coincidences: Toward resonant excitation of two-level systems by free electrons](http://arxiv.org/abs/2612.47057v1)
+- **作者:** Alissa Mayoud Freilinger, Yves Auad, Florian Castioni, Jean-Denis Blazit, Xiaoyan Li, Gabriel Mayoud, Felix Hitzelhamer, Ulrich Hohenester, Takashi Taniguchi, Kenji Watanabe, Mathieu Kociak, Luiz H. G. Tizei
+- **研究目的:** 利用电子-光子符合信号研究碳掺杂六方氮化硼中自由电子共振激发固态二能级的样品几何依赖模式。
+- **主要发现:** 发现主导效应是直接的电磁相互作用而非共振缺陷激发，时间门控是最有前景的滤波方法，改进的符合时间分辨率约 100 ps 可保留约 90% 的共振缺陷信号。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [On-site pair corrections for atoms and molecules in gausslet bases](http://arxiv.org/abs/2612.47018v1)
+- **作者:** Steven R. White
+- **研究目的:** 在高斯瓣基组中通过现场对关联修正来改善原子和分子的关联能计算精度。
+- **主要发现:** 对于锂到氖的所有原子，约 200 个带修正的函数比约 850 个无修正函数的总能量更准确，且在 LiH 分子中，拟合核心和键对能量可将结合能误差控制在参考值的 20 $\mu$哈特里以内。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design](http://arxiv.org/abs/2612.47011v1)
+- **作者:** Mengren Wu, Zhifeng Zhang, Julian Olszewski, Zijian Liu, Zhangli Peng, Renjie Ning, Yuan Gao, Jie Xu
+- **研究目的:** 探究在收缩流变学中，通过改变孔隙几何结构可以分辨单细胞粘弹性参数的哪些部分。
+- **主要发现:** 发现仅通过孔隙几何变化无法绝对确定粘度，因为粘度与开口损失系数的乘积是主要确定量，绝对粘度的测定需要独立校准开口损失。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Learning the inelastic background of XPS survey spectra: a neural background model trained on paired-simulation zero-loss labels](http://arxiv.org/abs/2612.47000v1)
+- **作者:** Markus Valtiner
+- **研究目的:** 开发一种基于成对模拟零损失标签训练的神经网络模型 (bg-NN)，以自动学习 X 射线光电子能谱 (XPS) 中的非弹性背景。
+- **主要发现:** bg-NN 在盲测材料中实现了较低的峰下误差，在计数噪声下优于宽窗口 Tougaard 背景，但在低计数率下误差增加，且在实测元素标准上未显示出相比传统方法的准确性优势。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [On Parameterized Families of Critical Lattice Systems](http://arxiv.org/abs/2612.46981v1)
+- **作者:** Shuhei Ohyama, Akira Furusaki
+- **研究目的:** 扩展拓扑分类视角到临界系统，构建具有固定红外共形场论的无间隙哈密顿量参数化族的拓扑非平凡性框架。
+- **主要发现:** 通过符号插值和对悬吊方向的空间纹理构建 $G$ 参数化的共形缺陷族，非平凡的高阶贝里相位提供了对原始无间隙族拓扑性的诊断，并在 Ising 模型和 Heisenberg 自旋链中验证了该框架。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Efficient Generalized Kohn-Sham Density Functional Theory within an Orthogonalized Projector Augmented Wave Framework](http://arxiv.org/abs/2612.46955v1)
+- **作者:** Dimitri Bazile, Barry Y. Li, Yuji Kon, Tucker Allen, Minh Nguyen, Daniel Neuhauser
+- **研究目的:** 结合正交投影增波 (OPAW) 方法和高效的广义 Kohn-Sham 密度泛函理论 (GKS-DFT)，实现粗实空间网格上的杂化泛函计算。
+- **主要发现:** 通过稀疏随机基采样高动量分量并确定性处理低动量分量，相对于基于精细网格的规范守恒赝势计算，OPAW GKS-DFT 将计算成本降低了五倍。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Quantifying the proximity of TmZn$\_2$GaO$\_5$ to an emergent $U(1)$ quantum critical point](http://arxiv.org/abs/2612.46949v1)
+- **作者:** Yu Zhang, Yang Liu, Guowen Jiang, Jize Zhao
+- **研究目的:** 利用张量网络方法计算三角晶格磁体 TmZn$\_2$GaO$\_5$ 的地面态相图，量化其接近新兴 $U(1)$ 量子临界点的程度。
+- **主要发现:** 确定该材料处于极化相，接近三子晶格相的三维 XY 相变，其中 $J\_1/\Delta=1.1$ 且 $J\_2$ 为反铁磁性，强低频权重在 $K$ 点反映的是临界关联而非静态三子晶格序。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy](http://arxiv.org/abs/2612.46942v1)
+- **作者:** V. P. Antropov
+- **研究目的:** 系统计算稀土金属的德哈斯-范阿尔芬 (dHvA) 频率，并基于原子光谱数据修正导带能量误差。
+- **主要发现:** 发现基于 LDA 误差的 $d$ 和 $sp$ 带相对位置修正可显著降低 dHvA 频率误差，无需拟合实验数据，并预测了 Dy、Ho、Er 到 Tm 少数自旋轨道 dHvA 频率随磁场单调增加。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Chiral central charge from modular flow](http://arxiv.org/abs/2612.46932v1)
+- **作者:** Nikita Sopenko
+- **研究目的:** 定义一维量子系统可观测量代数的一种指标，作为晶格实现的障碍。
+- **主要发现:** 该指标与共形场论中的手性中心电荷 $c\_-$ 一致，但在无对称性时更普遍地定义，物理上测量纠缠哈密顿量的能量流，并提供二维可逆物质相的微观不变量定义。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Gauge Fluctuations and Excitonic Instabilities of Two-Component Composite Fermi Liquids](http://arxiv.org/abs/2612.46927v1)
+- **作者:** N. E. Bonesteel
+- **研究目的:** 在随机相位近似 (RPA) 内研究陈-西姆斯规范涨落对双组分复合费米液体激子凝结的影响。
+- **主要发现:** 发现固定序参量相位导致的长波长集体模频率发散是人为产物，必须允许相位涨落以确定规范涨落的净效应，且两种情形（同号与异号陈数）在定性上相似。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Temperature-gradient-driven domain walls: statistical fluctuations near the Curie temperature](http://arxiv.org/abs/2612.46908v1)
+- **作者:** Yunxi Jiang, Giovanni Manfredi
+- **研究目的:** 模拟钴纳米线中温度梯度驱动的磁畴壁运动，研究居里温度附近的统计涨落特性。
+- **主要发现:** 磁畴壁位移随温度梯度近似线性变化，其分布宽度随阻尼增加且对线宽呈非单调依赖，在较宽线中观察到由退磁化力矩引起的瞬态冷向运动。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Microstrip Resonators with Single-Crystalline Metal Surfaces for Surface-Ensemble Electron Spin Resonance](http://arxiv.org/abs/2612.46898v1)
+- **作者:** Dan-Chi Nguyen, Robert Ranecki, Jinjoo Lee, Soyoung Oh, Juyoung Park, Hayoung Kang, Pierre Josse, Caroline Hommel, Lukas Spree, Franklin H. Cho, Fabio Donati
+- **研究目的:** 开发具有单晶金属表面的微带谐振器，用于表面集成电子自旋共振 (ESR) 测量。
+- **主要发现:** Cu(111) 微带谐振器在保持微波性能的同时实现了原子有序台阶，真空转移和温和的原位制备保留了约 80 的品质因子，并成功用于 YPc$\_2$ 薄膜的 ESR 测量。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.80"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Thermoelastic Mayer's Relation: Exact Isobaric-to-Isochoric Transformation in Rubber Elasticity](http://arxiv.org/abs/2612.46891v1)
+- **作者:** Mitsuki Nagaura, Takamasa Sakai, Naoyuki Sakumichi
+- **研究目的:** 在橡胶弹性的大规模热力学框架内制定从恒压测量到恒体积条件力的温度导数的精确转换关系。
+- **主要发现:** 建立了热弹性 Mayer 关系，修正项由等压和等容热容及切向刚度差确定，对天然橡胶数据的重新分析消除了反转，并表明 Yeoh 模型暗示在较大变形下能量贡献分数更大。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Automated first-principles phase diagram calculations](http://arxiv.org/abs/2612.46859v1)
+- **作者:** Qi-Jun Hong
+- **研究目的:** 开发一种基于分子动力学熵 (MDS) 和通用机器学习势 (uMLIP) 的自动化流程，用于构建金属二元系统的 CALPHAD 数据库。
+- **主要发现:** 该自动化流程在无实验数据支持下为 21 种金属及其 210 个二元系统建立了数据库，熔点平均误差为 111K，uMLIP 溶液项将末端溶解度误差从 42.4 at.% 降低至 10.9 at.%。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies](http://arxiv.org/abs/2612.46827v1)
+- **作者:** Konstantinos Moutselos, Ilias Maglogiannis
+- **研究目的:** 研究基于扩散模型的工件检测器为何在前列腺活检中产生假警报，并提出减少这些假警报的方法。
+- **主要发现:** 玻片的存在导致变分自编码器中组织重建误差增加，通过引入上下文编码、玻璃共享条件距离评分等三项无需重训练的评分变更，将工件 Dice 系数从 0.216 提高至 0.258。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A pole--zero spectral principle and zeron pairing in correlated superconductors](http://arxiv.org/abs/2612.46822v1)
+- **作者:** Chandan Setty
+- **研究目的:** 建立约束多体系统中的极-零谱原理，研究格林函数零点（zeron）在关联超导体中的配对机制。
+- **主要发现:** 证明被约束禁止的空间的极点与被约束偏好的空间的零点重合，虚拟跳跃可将两个 zeron 束缚成最近邻自旋单重态，这种局域配对机制对铜氧化物和镍氧化物超导电性具有重要意义。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A liquid-crystal defect reference decodes confinement, activity, and chirality in living cell layers](http://arxiv.org/abs/2612.46807v1)
+- **作者:** Ryo Ienaga, Hiroki Matsukiyo, Kazusa Beppu, Jun-ichi Fukuda, Yusuke T. Maeda
+- **研究目的:** 利用液晶缺陷参考系解耦肌成层细胞层中几何约束、细胞活性和手性对缺陷位置的影响。
+- **主要发现:** 缺陷位置偏离解析参考系，向内偏移源于脊诱导对齐，向外偏移源于收缩流动和自发手性旋转，缺陷位置编码了几何引导、活性和手性的信息。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Intelligent Visual Information Processing by Diffractive Wavelet Transforms](http://arxiv.org/abs/2612.46800v1)
+- **作者:** Yichuan Wang, Yuxiang Sun, Xuan Yu, Shengjie He, Xingzhe Cui, Tao Chen, Kaiyang Wang, Yubin Fan, Geyang Qu, Chunlin Ji, Ruopeng Liu, Jingtian Hu
+- **研究目的:** 利用小波变换扩展自由空间衍射计算在智能视觉信息处理中的应用，实现多尺度特征捕获。
+- **主要发现:** 通过将带符号小波变换矩阵分解为两个非负算子，实现了任意小波的全光学物理实施，并展示了高保真图像融合和结合数字卷积网络的去噪能力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A Critical Tail Index for the Disappearance of Linear Chaos in Lévy Networks](http://arxiv.org/abs/2612.46779v1)
+- **作者:** Haoyu Albert Wang, Yuxiu Shao, Wei P. Dai
+- **研究目的:** 研究重尾 Lévy $\alpha$-稳定耦合同步网络中，突触增益与饱和效应之间的竞争对线性混沌的影响。
+- **主要发现:** 柯西指数 $\alpha=1$ 是临界值，$\alpha<1$ 时饱和最终抑制线性混沌，而 $\alpha \geq 1$ 时线性混沌在任意高增益下持续，且 $\alpha<1$ 时混沌消失不保证可预测性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries](http://arxiv.org/abs/2612.46754v1)
+- **作者:** Kshitij V. Sharma, Vijay B. Shenoy
+- **研究目的:** 证明具有全局对称群 $G$ 的 $d$ 维平衡量子系统等价于 $(d+1)$ 维经典系统中的 $G$ 子系统对称性。
+- **主要发现:** 利用这种等价性提出了单重态蒙特卡罗 (SMC) 方法，避免了纠缠单重态基态采样，并在 1D 和 2D 单重态横场 Ising 模型中发现了无对称性破缺的相变。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph,physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [High-Resolution Estimation of Optical Spectra from Short-Time RT-TDDFT Data Using SVD-ESPRIT](http://arxiv.org/abs/2612.46742v1)
+- **作者:** Yasunari Zempo, Satoru S. Kano
+- **研究目的:** 应用 SVD-ESPRIT 方法从短时间的实时时间依赖密度泛函理论 (RT-TDDFT) 数据中估算高分辨率光学谱。
+- **主要发现:** ESPRIT 方法能够分离紧密间隔的谱线，例如在 5000 步传播中解析出相差 0.62 eV 的两条线，而傅里叶变换需要 6000 步，且在 5000 步时将 0.11 eV 间隔的线分离开来。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Geometry-invariant flat-top modes in photonic Dirac cavities](http://arxiv.org/abs/2612.46739v1)
+- **作者:** Bofeng Zhu, Qiang Wang, Yu Luo, Qi Jie Wang, Y. D. Chong
+- **研究目的:** 构建在任意形状的二维光子晶体腔中实现几何不变平顶模式的方法。
+- **主要发现:** 使用四带狄拉克包络方程和定制的质量纹理，在带隙介质包围的自由形状腔中实现了近均匀模式，并可自定义衰减包络（指数或幂律）。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph,physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Spectrum Analysis of Real-Time TDDFT Time-Series Data Using Dynamic Mode Decomposition](http://arxiv.org/abs/2612.46712v1)
+- **作者:** Naoki Tani, Satoru S. Kano, Yasunari Zempo
+- **研究目的:** 利用动态模态分解 (DMD) 分析实时 TDDFT 时间序列数据，以突破傅里叶变换的频率分辨率限制。
+- **主要发现:** DMD 方法在 5000 步轨迹中重现了 20000 步 FT 谱的带边峰位置，且对于孤峰，DMD 提供了无旁瓣的锐利赋值，短数据传播步数可减少至约四分之一。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Ultrafast Free-Electron Spatiotemporal Vortices via Matched Space-Time Lensing](http://arxiv.org/abs/2612.46703v1)
+- **作者:** Yiming Pan, Zirui Zhao, Danni Chen, Ruizhe Wang, Kangpeng Wang, Zhu-Jun Wang
+- **研究目的:** 理论展示如何通过匹配时空透镜将自由电子时空涡旋聚焦到清晰的点。
+- **主要发现:** 在光子诱导近场电子显微镜中，选择第 $n$ 个能带侧瓣隔离电荷为 $n\ell$ 的电子涡旋，匹配磁焦长度和时间焦距离后可在同一样品平面同时聚焦空间和时间内焦，且横向轨道角动量可通过入射角和能量连续调节。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [QUBO-Based Sparse-View Selection for Industrial CT](http://arxiv.org/abs/2612.46698v1)
+- **作者:** Ao Wang, Yujie Liu, Yikuang Yuluo, Shuangyang Zhong, Haijun Yu, Yixing Huang
+- **研究目的:** 提出基于二次无约束二值优化 (QUBO) 的稀疏视图选择方法，用于工业 CT 成像。
+- **主要发现:** 经典模拟退火求解器比最强基线降低 0.5%-1.7% 的重建误差，且 550 自旋相干伊辛机上的首次三维 CT 视图选择物理执行与经典求解器误差在 1.3% 以内，仅用 40 个视图即可正确分割所有冷却孔。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Boundary-induced orbital magnetism in a massive Dirac disk](http://arxiv.org/abs/2612.46684v1)
+- **作者:** Klaus Ziegler, Roman Ya. Kezerashvili, Andrii Iurov, Ara Sedrakyan
+- **研究目的:** 研究二维大质量狄拉克圆盘系统中样品几何、边界条件和电子电流之间的相互作用。
+- **主要发现:** MIT 袋边界条件消除了角动量简并并支持有限数量的指数局域带隙边缘模，这些模在无外部电磁场时也可携带方位角电流，揭示了通过狄拉克质量符号和大小控制局域轨道电流的几何依赖机制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model](http://arxiv.org/abs/2612.46676v1)
+- **作者:** A. Ponticelli, L. Salasnich, A. De Candia, G. De Filippis, V. Cataudella, C. A. Perroni
+- **研究目的:** 研究 XY 双层模型中 Berezinskii-Kosterlitz-Thouless (BKT) 相变的性质，特别是拓扑激发的作用。
+- **主要发现:** 蒙特卡罗模拟支持由复合涡旋（跨层锁定的同号涡旋）解离驱动的相变，刚性模在每自旋归一化后的普适跃变是标准单层预测的一半。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Statistical ensembles as probability spaces and coarse graining](http://arxiv.org/abs/2612.46669v1)
+- **作者:** Semyon Potesnov
+- **研究目的:** 在测度论框架内回顾经典统计系综的基础。
+- **主要发现:** 利用最大熵原理构建微正则和正则系综，展示了正则系综的条件遍历分解，并通过粗粒化程序递归地关联不同系综。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design](http://arxiv.org/abs/2612.46612v1)
+- **作者:** Peixuan Yang, Haoran Wang, Zichen Yang, Ziyue Zeng, Hanfan Xie, Suting Hou, Shenjian Zhang, Yiwen Ma, Xinhong Chen, Chun Zhao, Jiaqi Liu
+- **研究目的:** 评估大型语言模型 (LLM) 在光子器件设计优化中的作用，比较 LLM 代理与经典优化器在有限模拟预算下的性能。
+- **主要发现:** 在搜索前调用一次 LLM 获取设计建议和参数范围，使贝叶斯优化器在 100 次模拟下的通过率从 62.5% 提升至 85.4%，相当于经典优化器 1,000 次模拟的水平，且无需实际制造验证。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Nonlinear matrix computation through linear photonic recurrence](http://arxiv.org/abs/2612.46594v1)
+- **作者:** Yang Shi, Hailing Liu, Lingzhi Luo, Kunyu Wu, Yizhi Wang, Tongyun Li, Chen Li, Xin Zhang, Chunhui Yao, Yaqian Zhao, Jianji Dong, Yu Yu, Ian White, Richard Penty, Qixiang Cheng
+- **研究目的:** 建立通过线性光子递推进行非线性矩阵计算的通用框架。
+- **主要发现:** 硅氮化物处理器实现了 >99% 的特征值提取精度和 >94% 的矩阵多项式评估精度，框架还扩展到逐元素 tanh 评估，并在图信号处理中展示了 50 倍于 CPU 算术基线的速度提升。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Measurable effects of the Stratton vector and identifiability of its axis in coherent light](http://arxiv.org/abs/2612.46583v1)
+- **作者:** Zhi-Juan Hu, Chun-Fang Li
+- **研究目的:** 研究自由电磁场傅里叶表示中常数 Stratton 向量的可测量效应及其轴的可识别性。
+- **主要发现:** 改变 Stratton 向量相当于在每重子空间中引起 Berry 规范变换，在四光束示例中，两条非平行偏振线可唯一确定公共无向轴候选，其他光束可独立测试预测的条纹可见度。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature](http://arxiv.org/abs/2612.46566v1)
+- **作者:** Kajal Sharma, Abir Mukherjee, Manoj Kumar Kumawat, Rajendra Singh, Dhiman Mallick, Samaresh Das
+- **研究目的:** 研究 TMDC 异质结构 (MoTe2/WSe2) 中室温下的共振隧道效应及其电压可调性。
+- **主要发现:** 静电栅调制实现了共振峰值电流 20% 的调节和 180 mV 的峰值电压偏移，非平衡量子输运框架表明栅极通过改变 MoTe2 中 1D 空穴态和 WSe2 中 3D 空穴态的耦合来调整能量对齐。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [FrugalEDA-installer: one tag, seven platforms for traceable scientific software suites](http://arxiv.org/abs/2612.46542v1)
+- **作者:** Pascal Febvre, Arsenii Serebriakov, Eric K. Herman
+- **研究目的:** 开发一个开源的持续集成和交付 (CI/CD) 管道，将多个科学软件组件组装为单个离线安装器。
+- **主要发现:** FrugalEDA-installer 在一个 git 标签下为七个平台生成安装器耗时仅 19 分钟，并提供了包含所有组件版本和校验和的物料清单，确保可追溯性。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Predicting Microwave Surface Roughness Losses Using Bruggeman's Effective Medium Theory](http://arxiv.org/abs/2612.46529v1)
+- **作者:** Jacob Lindahl, Jianyang Qi, Gagandeep Kaur, Junu Jeong
+- **研究目的:** 基于 Bruggeman 有效介质理论建立预测微波表面粗糙度损耗的电磁模型。
+- **主要发现:** 该模型无需经验拟合参数即可准确预测 15-GHz 蓝宝石加载腔在 300 K 和 4 K 下的微波损耗，并推导了高导电谐振器中表面粗糙度的解析近似和容差界限。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Resonance Fluorescence and Autler-Townes Spectra of a Bichromatically Driven Artificial Atom](http://arxiv.org/abs/2612.46485v1)
+- **作者:** V. V. Voskresenskii, A. Yu. Dmitriev, A. N. Bolgar, O. V. Astafiev, A. V. Vasenin
+- **研究目的:** 实验研究双色激励下超导人工原子的共振荧光 (RF) 和 Autler-Townes 谱。
+- **主要发现:** 非相干 RF 谱在双音调间隔大于自然线宽时呈现分辨出的边带，小于线宽时呈现连续带，双层模型加探测层描述这两种 regime。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases](http://arxiv.org/abs/2612.46479v1)
+- **作者:** Denis Gueyffier
+- **研究目的:** 在相同精度下，确定学习模型在长程相互作用问题上何时优于强化后的经典求解器。
+- **主要发现:** 当经典求解器可重用核时，学习模型至多快 2.6 倍；但当需重算非线性流动时（如圆柱组 Re=40），学习模型快约 700 倍，且在 Re=100 时结合非定常基础的学习模型快 5,000 至 10,000 倍。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Tensorial block models are typically overparameterized for bipartite networks](http://arxiv.org/abs/2612.46471v1)
+- **作者:** Tiago P. Peixoto
+- **研究目的:** 比较张量随机块模型 (SBM) 和二部 SBM 在二部网络建模中的描述长度和参数化程度。
+- **主要发现:** 张量模型通常是二部模型的特例，仅在超边远多于其可能群组合或重复时才有竞争力，在 593 个实证网络中，张量模型通常过参数化，更简单的二部 SBM 更优。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.chem-ph" data-topics="electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A theory of signal-to-background optimization in surface-enhanced Raman spectroscopy configurations](http://arxiv.org/abs/2612.46462v1)
+- **作者:** Aurelian Loirette-Pelous, Javier Aizpurua, Ruben Esteban
+- **研究目的:** 建立表面增强拉曼光谱 (SERS) 中信号与背景比的理论框架，考虑金属发光背景。
+- **主要发现:** 信号-背景比主要独立于等离子体纳米结构的共振，但受带间金属吸收开启和金属体内电场分布强烈影响，纳米间隙中紧密集中的电场可显著增强该比值。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Active Learning of Macromolecular Free-Energy Landscapes](http://arxiv.org/abs/2612.46449v1)
+- **作者:** Pietro Faccioli
+- **研究目的:** 开发一种无需偏置力或集体变量 (CV) 先验知识的主动学习方案，用于探索大分子自由能景观。
+- **主要发现:** 该方法通过 Intrinsic Map Dynamics 和贝叶斯分析推断自由能和扩散张量，统计误差不随能垒高度增加，用约 45 GPU 小时恢复了迷你蛋白的自由能景观，并在朊蛋白中识别出已知药物口袋的近天然亚稳态。
+### [Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators](http://arxiv.org/abs/2612.46436v1)
+- **作者:** Samane Kalhor, Mingqi Zhang, Kaveh Delfanazari
+- **研究目的:** 提出一种集成石墨烯、六方氮化硼和高温超导体BSCCO的混合纳米等离子体波导，以实现深亚波长尺度下对太赫兹波幅度和相位的电学控制。
+- **主要发现:** 该混合架构在10 K下实现了0.065 dB/μm的幅度调制效率和1.49 rad/mm的相位可调性，相比金基架构具有更低的传播损耗、更高的相位可调性（增强约10%）和更好的幅度调制品质因数（提升18%），为集成太赫兹纳米光子电路提供了新机遇。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds](http://arxiv.org/abs/2612.46419v1)
+- **作者:** Yuanming Su, Xin Liu
+- **研究目的:** 建立任意维数光滑紧致连通黎曼流形上Kohn-Sham反演的局部适定性理论。
+- **主要发现:** 证明在具有正费米能隙的参考势附近，Kohn-Sham映射 $\mathcal{F}:v\mapstoρ\_v$ 是局部实解析微分同胚，推导了双侧Lipschitz估计和显式的局部 $v$-可表征半径，并识别出逆响应算子的主符号，揭示了低密度区域和高频扰动下的敏感性。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Kinetic Analysis of Classical Molecular Dynamics using Quantum Monte Carlo](http://arxiv.org/abs/2612.46411v1)
+- **作者:** Luís Tadeu Nascimento Pires, Stefan Klus, Feliks Nüske
+- **研究目的:** 利用量子蒙特卡罗方法对经典分子动力学中的亚稳态系统动力学性质进行高效分析，以克服长时程模拟的困难。
+- **主要发现:** 通过将对阻尼分子动力学的生成子映射到量子哈密顿量（Witten拉普拉斯算子），并使用扩散蒙特卡罗采样构建Koopman生成子的数据驱动近似，成功仅利用平衡态样本恢复了亚稳态过程的弛豫时间尺度，展示了量子蒙特卡罗方法在分析经典随机动力学中的替代应用潜力。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Engineered line diffuser for shadow artifacts mitigation in light-sheet fluorescence microscopy](http://arxiv.org/abs/2612.46400v1)
+- **作者:** Akshay Kumar, Manish Kumar
+- **研究目的:** 提出两种利用 engineered line diffuser (ELD) 减少光片荧光显微镜 (LSFM) 中由生物样本吸收和散射中心引起阴影伪影的新方法。
+- **主要发现:** 结合光栅与ELD或双ELD的方法可同时产生多方向光片，有效缓解阴影伪影，其中仅光栅加ELD组合存在易通过扫描激光束消除的散斑伪影，并在基于琼脂的荧光样本中验证了其有效性。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [The material-time description of physical aging](http://arxiv.org/abs/2612.46360v1)
+- **作者:** Jeppe C. Dyre
+- **研究目的:** 概述玻璃物理老化的基本原理，并讨论基于“材料时间”描述的Tool-Narayanaswamy (TN) 形式体系及其理论物理基础。
+- **主要发现:** TN形式体系通过引入自身也会老化的“内部时钟”将高度非线性的老化现象线性化，材料时间反映了在构型空间中行进的距离，这解释了该描述在中小温度变化下最有效的原因，并讨论了其与Cugliandolo-Kurchan三角关系的联系。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Explainable and Reproducible Heat Transfer Models for Stacked Memory with Decentralized Topology](http://arxiv.org/abs/2612.46333v1)
+- **作者:** Musung Kang
+- **研究目的:** 开发一种可解释且可复现的热传递模型，用于分析具有去中心化拓扑的堆叠内存（如HBM）的热路径和热分布。
+- **主要发现:** 结构函数从测得的阶跃响应读取热路径，通过特定映射关系处理热阻和热容，该模型预测将固定功率内存布置在热流不会使其最热区域可降低冷却立方体半密度下的平均温升47%，以及在HBM堆栈中降低2-4%，并验证了viarrangement对峰值温度预测的影响。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Building Corner and Facade Effects on Medium-Wave Magnetic Field Responses near a High-Rise Building: Implications for Magnetic-Field-Based RF Energy Harvesting](http://arxiv.org/abs/2612.46325v1)
+- **作者:** Eiichi Shoji
+- **研究目的:** 利用HOOPRA射频能量收集器研究高层建筑（13层）附近中波广播信号的局部磁场响应，评估其对基于磁场的RF能量收集的影响。
+- **主要发现:** 发现了“建筑角落效应”和“建筑立面效应”，即在角落和立面处最大响应分别对应特定的旋转角度；927 kHz信号在角落处的最大整流开路谐振电压达8.9 V，远高于开阔环境估算值，强调了天线位置和方向在城市环境中RF能量收集的重要性。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Memory-efficient while accurate simulation of the Vlasov--Maxwell--BGK system](http://arxiv.org/abs/2612.46314v1)
+- **作者:** Rostislav-Paul Wilhelm, Georgii Oblapenko, Fabio Bacchini
+- **研究目的:** 扩展数值流迭代 (NuFI) 方法以模拟由Bhatnagar-Gross-Krook (BGK) 碰撞算子描述的碰撞性稀薄气体和等离子体流，同时保持内存效率。
+- **主要发现:** 该方法仅存储电磁场和时间演化矩量，按需通过特征线积分重建分布函数，通过指数积分碰撞项实现二阶时间一致性，并与Hamilton分裂耦合求解Vlasov-Maxwell方程，数值基准测试表明其精度高且可采用远超碰撞时间尺度的大时间步长。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Energy-spatial encoding and reconstruction of BNCT neutron beams using moderated neutrons in borated polyethylene](http://arxiv.org/abs/2612.46214v1)
+- **作者:** Caizhong Wang, Ziyao Liu, et al.
+- **研究目的:** 提出一种通过编码和重建掺硼聚乙烯慢化剂中慢化中子的空间分布，来实现加速器驱动硼中子俘获疗法 (AB-BNCT) 中子束流能量-空间分布的高分辨率表征方法。
+- **主要发现:** 将 $B\_4C$ 引入聚乙烯可显著改善空间分辨率，使慢化中子分布从近球形变为窄长形；开发的多参数Tikhonov正则化方法实现了子厘米级径向分辨率下总通量重建仅0.9%的相对偏差，为BNCT中子束流的高分辨率能量-空间编码与重建提供了框架。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [PredSAC: Predictive Tree-based Spectral- and Surface-Aware Geometry and Reflectance Compression for LiDAR Point Clouds](http://arxiv.org/abs/2612.46203v1)
+- **作者:** Chang Sun, Hui Yuan, Tian Guo, Zhengxin Li, Raouf Hamzaoui, Sam Kwong
+- **研究目的:** 提出PredSAC框架，利用频谱感知和表面感知的概率建模进行激光雷达点云的几何和反射率联合预测压缩。
+- **主要发现:** 在SemanticKITTI和Ford数据集上，PredSAC在几何压缩方面相比TMC13 v31.0分别实现了31.5%和11.5%的D1-PSNR BD-rate降低，在无损反射率压缩方面实现了26.68%和11.16%的码率降低，性能优于最新的基准测试模型和具有代表性的学习方法。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Universal coarse-grained models with equivariant tensor embeddings](http://arxiv.org/abs/2612.46201v1)
+- **作者:** Jingwoong Chae, Gihyeon Jeon, Sungwoo Kang
+- **研究目的:** 提出EquiCG，一种等变粗粒化架构，用于在保持预测精度的同时降低分子系统计算的参数量。
+- **主要发现:** EquiCG将刚性或半刚性原子组表示为单个晶粒，通过原子图神经网络编码内部结构并池化为张量值晶粒嵌入进行消息传递，在分子晶体性质预测、原子间势函数开发及结构生成任务中，EquiCG使用比最先进模型少约10-50倍的参数达到了匹配或超越的性能。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [A Tensorial Data-Driven Approach for Damage-Induced Anisotropy](http://arxiv.org/abs/2612.46138v1)
+- **作者:** Amirhossein Amiri-Hezaveh, Aryan Tyagi, Jan N. Fuhg, Adrian Buganza Tepole
+- **研究目的:** 提出一种新的数据驱动框架，利用二阶完整性张量描述损伤诱导的各向异性材料软化（如Mullins效应），并符合连续介质力学的本构建模原则。
+- **主要发现:** 该框架通过混合不变量和损伤流势构建，天然满足非负耗散率和不可逆条件，提出的解耦训练方案先学习Helmholtz自由能和潜在完整性历史，再加载函数和损伤流势，最后联合微调，在双网络水凝胶多轴循环实验数据和混合有限元分析中验证了模型的有效性。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [100% Meissner diamagnetism in zero-field cooled highly compressed Pr$\_4$Ni$\_3$O$\_{10}$](http://arxiv.org/abs/2612.46126v1)
+- **作者:** A. V. Korolev, E. F. Talantsev
+- **研究目的:** 重新评估高压 Pr$\_4$Ni$\_3$O$\_{10}$ 样品中零场冷却 (ZFC) 磁化率数据，以确定超导相体积分数的准确值并质疑现有的理论假设。
+- **主要发现:** 作者指出之前基于 $f=\|χ\_{in}\|$ 的假设缺乏严谨推导，通过计算理想超导样品的迈斯纳磁矩并与实验数据对比，得出结论认为 Pei et al. (2026) 实际上已观察到完全迈斯纳态（即100%超导相分数），并呼吁科学界明确磁化率测量方法的局限性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Annealed bonds double the cost of free vortices in the triangular Ising antiferromagnet](http://arxiv.org/abs/2612.46120v1)
+- **作者:** Jeehoon Choi, Suhwan Yoo, Chaeyeon Kim, Hee Young Kwon, Changyeon Won
+- **研究目的:** 研究三角形Ising反铁磁体 (TAFM) 中热力学选择受阻键对自由涡旋成本及有限温度物理性质的影响。
+- **主要发现:** 虽然零温基态不变，但孤立缺陷三角形（涡旋）的成本翻倍，模型表现为具有相同刚性但涡旋逸出几率平方的TAFM，导致零场关联长度随温度指数增长系数加倍（$e^{4J/T}$ vs $e^{2J/T}$），且场诱导有序转变温度升高，受阻三角形贡献了过渡时约一半的热容。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.str-el,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.str-el, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Hierarchical Self-Assembly of Patchy Ellipsoids into Bent-Core Liquid Crystalline Mesophases in Two and Three Dimensions](http://arxiv.org/abs/2612.46104v1)
+- **作者:** Anuj Kumar Singh, Arunkumar Bupathy, Gerhard Kahl, Varsha Banerjee
+- **研究目的:** 利用分子动力学模拟研究补丁椭圆单体在二维和三维空间中通过各向异性Gay-Berne势和表面补丁相互作用形成的层级自组装行为，及其对弯曲核液晶介晶相的影响。
+- **主要发现:** 方向性补丁吸引首先形成具有可调曲率的稳定弯曲核二聚体；在2D中驱动了向列-弯曲向列等相变，在3D中密度控制手性对称破缺，低密度下稳定手性扭曲-弯曲向列相 ($Sm\_{\rm TB}$)，高密度下形成具有混合扭曲-弯曲和发散的平板结构，展示了单体尺度几何编程如何指导介观复杂手性相的形成。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Adversarial-Only Super-Resolution Can Be Faithful to the Input](http://arxiv.org/abs/2612.45904v1)
+- **作者:** Dong-Wook Kim, Seung-Won Jung
+- **研究目的:** 探究仅使用对抗损失（移除L1和感知损失）训练生成对抗网络 (GANs) 进行超分辨率 (SR) 是否能保持对输入图像的忠实度。
+- **主要发现:** 对抗损失训练发散的原因在于判别器 (D) 无法看到生成器 (G) 的输出幅度且无其他约束；当让D看到低分辨率输入并限制G侧输出时，仅用对抗损失训练的模型在4x自然图像SR中与仅用L1训练的模型具有相同的输入一致性，且感知质量远优于L1-only模型，虽仍低于ESRGAN风格的全损失模型。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Minimal Quantum Geometry for Disordered Systems](http://arxiv.org/abs/2612.45867v1)
+- **作者:** Zachary Ducorsky, Jacob Shapiro
+- **研究目的:** 研究投影到时间反演相关平坦能带上的两个具有位点吸引电子的运动，并在无平移不变性假设下计算其Drude权重（量子几何张量）。
+- **主要发现:** 在假设局域性和均匀配对条件下，证明给定方向上的Drude权重与该方向上单电子量子几何的最小值成正比；对于无序平坦Chern能带，未修正的量子几何张量可能不变，但Drude张量的迹严格减小，且非零Chern数意味着各方向上Drude权重严格为正。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A thermally activated Josephson junction probabilistic bit and its computational applications](http://arxiv.org/abs/2612.45834v1)
+- **作者:** Xin Zhang, Yaqiang Chai, et al.
+- **研究目的:** 展示基于超导Al/AlOx/Al约瑟夫森结的热激活概率比特 (p-bit)，并将其应用于概率计算任务。
+- **主要发现:** 该器件利用热涨落驱动随机相位动力学，通过偏置电流连续调节状态占据概率（从0.0040到0.9938），并通过时分复用单个物理p-bit更新多个逻辑p-bit，实验演示了整数分解、泊松方程数值解和储层计算，建立了约瑟夫森结随机动力学与可编程概率计算之间的联系，为可扩展超导概率计算硬件提供了新路径。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-29" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Physics of interacting agents: fluctuation and phase transition](http://arxiv.org/abs/2612.45807v1)
+- **作者:** Haiping Huang
+- **研究目的:** 分析在包含退火对称Sherrington-Kirkpatrick (SK) 耦合和随机内禀场的波动扩展平均场方程下演化的 $N$ 个相互作用体的集体行为。
+- **主要发现:** 在静态耦合机制中，线性稳定性分析揭示了由Wigner半圆边缘驱动的精确分岔，分离了同质相和异质极化相；引入慢Hebbian耦合可塑性后，淬火无序指数衰减，波动方差在热力学极限下消失，稳态动力学坍缩为表现出鞍结分岔的确定性平均场方程，并推导了单主体约化生成泛函。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [X-Foam: Multi-Energy Computed Tomography with Voronoi Cells](http://arxiv.org/abs/2612.45742v1)
+- **作者:** Janith Senanayaka, Garner Thompson, Alex Hanson, Matthias Zwicker, Christopher Metzler
+- **研究目的:** 引入X-Foam框架，使用自适应3D Voronoi单元分割表示体积，以解决现有可微渲染逆问题中缺乏显式重构或依赖非物理重叠表示的问题。
+- **主要发现:** X-Foam将每个单元分配能量依赖性衰减剖面，相比体素表示大幅降低存储需求（从约500 MB降至10 MB），支持高效的图正则化；在含泊松噪声的实验光子计数CT数据中，图正则化X-Foam即使在每个轴扫描位置仅10个视角下也能恢复内部结构，且在严重噪声条件下性能优于基准模型。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-29" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Theory of Finite Vicsek Flocks: Underdamped Shape Oscillations and Boundary Fluctuations](http://arxiv.org/abs/2612.45741v1)
+- **作者:** Martino Brambati, Giovanni Baj, Francesco Ginelli
+- **研究目的:** 发展Vicsek群体的退火图理论，研究有限大小群体在弱吸引扭矩下的形状振荡和边界涨落特性。
+- **主要发现:** 尽管微观动力学是过阻尼的，但大群体显示出欠阻尼的形状振荡，因为自驱动将吸引力转化为恢复力；群体大小与振荡时间通过个体速度和平均极化相关联，且边界结构因子以 $m^{-3}$ 衰减，比平衡液滴更陡峭，数值模拟支持了这些预测。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-29" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-29</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Reentrance and temperature chaos in the infinite-range Potts gauge glass](http://arxiv.org/abs/2612.45672v1)
+- **作者:** Hidetoshi Nishimori
+- **研究目的:** 通过无穷范围 $q$-态 Potts 规范玻璃模型中的重入相变和温度混沌现象，验证关于自旋玻璃这两个非常规性质之间一般逻辑关系的近期提案。
+- **主要发现:** 使用一步副本对称性破缺，证明对于 $q>4$，三重节点位于Nishimori线上，铁磁-自旋玻璃边界在三重节点处具有平行于温度轴的切线且曲率与比热差成正比，证实了重入性；逻辑关系暗示自旋玻璃相中不同温度间的重叠消失，强烈建议存在温度混沌，且这在规范不变自旋玻璃中可由相图中的重入转变推断。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-28" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-28</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [CarbonMapper: A Domain-Adaptive Framework for Scalable Soil Carbon Monitoring and Policy Evaluation](http://arxiv.org/abs/2612.45658v1)
+- **作者:** Swati Sharma, Andrew L. Neal, et al.
+- **研究目的:** 引入CarbonMapper，一种结合卫星图像、稀疏土壤数据和因果建模的领域自适应框架，以最小化本地校准并跨区域泛化土壤有机碳 (SOC) 预测。
+- **主要发现:** 在美国数据上训练的CarbonMapper在英国草地SOC预测中比过程模型RothC错误率低46%；在加州健康土壤计划中检测到资助再生实践农场SOC平均增加3.2%，而未资助农场减少2.7%；仅使用小量非洲数据即优于全球SoilGrids土壤图，证明了其降低土壤碳监测成本和加速气候友好型农业实践采用的潜力。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-28" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-28</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [The ePIC Longitudinally-segmented Forward Hadronic Calorimeter](http://arxiv.org/abs/2612.45571v1)
+- **作者:** Emily G. Pottebaum
+- **研究目的:** 设计纵向分段前向强子量能器 (LFHCal) 以覆盖电子-离子对撞机 (EIC) ePIC探测器中的前向强子区域，满足对小块分数物理现象的强喷流重建需求。
+- **主要发现:** LFHCal由钢板和5×5 SiPM-on-scintillator瓦片交替层构成，实现了横向和纵向的精细分段；原型模块已在CERN PS和SPS束流线中通过HGCROC ASIC进行了测试，会议论文讨论了其设计、工程、生产计划及测试束活动细节。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-28" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-28</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Electronic echoes in two-dimensional Fermi liquids: Nonlinear response and Fermi-surface memory](http://arxiv.org/abs/2612.45568v1)
+- **作者:** Daniel G. Barci, Rui Aquino
+- **研究目的:** 研究二维费米液体中通过非线性密度光谱学恢复无碰撞相位混合期间保留在费米面变形角度结构中的初始密度扰动相位信息的“电子回声”现象。
+- **主要发现:** 利用非线性玻色化推导完全推迟的三点密度 susceptibility，发现其分解为非相互作用susceptibility和三个线性介电因子的乘积；识别出源自粒子-空穴激发再聚焦和零声模相干混合的两个非线性贡献，引入角度保真度量化初始费米面变形的重建，并展示了通过定制脉冲时间剖面选择性抑制集体贡献以受控恢复角度变形的能力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-28" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-28</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection](http://arxiv.org/abs/2612.45407v1)
+- **作者:** Vira Filatova, Sanjeev Bhagat, Valentyn Fedorov, Dmytro Filatov
+- **研究目的:** 通过比较非均匀重采样与相同计算预算下的较大均匀输入，评估小目标检测中“对象完整性”相对于“放大倍数”的重要性，并提出无切割分段重采样方法。
+- **主要发现:** 大多数现有方法在VisDrone上不如相同总成本的均匀输入；对象完整性是关键，被重采样地图撕裂的小目标即使放大两倍也仅在9%的情况下被检测到，而完整目标为56%；提出的无切割分段重采样在确切提示下以相同成本增加+1.95 AP，使用检测器自身输出作为免费提示在闭环静图中保持+1.2至+1.3 AP，并在第二个域（平板计数）中以+2.9 AP的增益验证了其通用性。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-28" markdown="1">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-28</span>
+</div>
+
+
+</section>
+
+---
+
+## 生成说明
+- 本报告由AI模型自动生成
+- 每篇论文的总结包含研究目的和主要发现
+- 如有错误或遗漏请以原文为准
+
+</section>
+
+<section class="summary-day" data-summary-date="2026-12-24" markdown="1">
+<header class="summary-day-header"><h2>2026-12-24 研究摘要</h2><a href="summary_20261224_095611.html">打开当日独立页面 →</a></header>
+
+## 基本信息
+- 生成时间：2026-12-24 17:59:28
+- 使用模型：agnes-2.5-flash
+- 论文数量：87 篇
+
+---
+
+## 论文总结
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Bond disorder and vacancies on hyperbolic lattices](http://arxiv.org/abs/2612.39763v1)
+- **作者:** Christopher A. Leong, Bitan Roy
+- **研究目的:** 研究在具有 BDI 对称性的双曲 $\{10, 3\}$ 格点中，引入保持手性对称性的键无序和空位时，密度态 (DOS) 在零能附近的发散行为。
+- **主要发现:** 核多项式方法数值计算显示零能附近的 DOS 发生发散，迹象表明存在类似 Gade 的奇异性，且该现象与过渡标度或渐近标度形式一致。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)
+- **作者:** Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou
+- **研究目的:** 利用 AI 代理团队发现并优化轨道基组，以收紧固氮酶铁钼辅因子 (FeMoCo) 76 轨道模型基态能量的变分上界。
+- **主要发现:** 通过响应压缩方法发现的轨道基组在更小的键维度下实现了新的变分记录，能量比此前最佳结果低 3.333 mHa，且计算效率显著高于已发表的局域轨道方案。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.99">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.99"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [The Edwards-Anderson model in large dimension](http://arxiv.org/abs/2612.39737v1)
+- **作者:** Enzo Marinari, Jean-Christophe Mourrat, Giorgio Parisi
+- **研究目的:** 比较高维离散环面上无外场 Edwards-Anderson 自旋玻璃模型与 Sherrington-Kirkpatrick (SK) 模型的自由能。
+- **主要发现:** 证明对于 $D \ge 3$ 的维数，两个模型的自由能之差由 $(\frac{3}{2} + 6 β^2) \sqrt{\log D/D}$ 统一限制；对于度为 $z$ 的有限顶点传递图，差值由 $(\frac{3}{2} + 4 β^2) \, z^{-1/5}$ 限制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Small polaron challenges in first-principles diagrammatic Monte Carlo](http://arxiv.org/abs/2612.39730v1)
+- **作者:** Moritz K. A. Baumgarten, Hamlin Wu, Joonho Lee
+- **研究目的:** 解决第一性原理图解蒙特卡罗 (FEP-DMC) 在处理强耦合小极子时出现的符号问题和收敛性问题，通过推导投影振幅的求和规则并引入新的参考态方法。
+- **主要发现:** 提出了 D2-DMC 方法，它围绕位移声子真空展开，缓解了符号问题并提高了计算效率，准确计算了 LiF 中穴极子的结合能为 $-1.94(1)$ eV。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$\_2$ and CuInS$\_2$](http://arxiv.org/abs/2612.39718v1)
+- **作者:** Jorge Serrano, Sandeep Kumar, Andrés Hidalgo, Ludger Wirtz
+- **研究目的:** 从区折叠 (zone-folding) 角度理解 CuInSe$\_2$ 和 CuInS$\_2$ 中黄铜矿 (CH) 相与 CuAu (CA) 相之间拉曼光谱差异的物理起源。
+- **主要发现:** 证明拉曼活性 $A\_1$ 模源自闪锌矿母体 (ZnSe, ZnS) 的区边界声子折叠，其频率差异主要源于阴离子的原子拉曼张量变化，并成功预测了 Ga 端成员更大的 CH-CA 频率间隔。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Anisotropic vortex pinning and depinning dynamics in nematic superconductors with columnar defects](http://arxiv.org/abs/2612.39714v1)
+- **作者:** F. Castillo Menegotto, V. I. Bekeris, G. Pasquini, G. S. Lozano
+- **研究目的:** 在适用于向列超导体的时变 Ginzburg-Landau (TDGL) 框架内，研究椭圆形涡旋与柱状缺陷之间的钉扎和去钉扎动力学及其各向异性特征。
+- **主要发现:** 量化了涡旋运动中的相互作用力，确定了去钉扎临界电流密度 $J\_c$ 和 Labusch 系数 $α\_L$ 的各向异性，并展示了向列-超导耦合导致的依赖各向异性的幂律涡旋轨迹。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Surface spin currents and the magnetoelectric effect](http://arxiv.org/abs/2612.39711v1)
+- **作者:** Pavel A. Andreev, V. Khvoshchinskaya
+- **研究目的:** 通过考虑额外的相对论效应，推广由自旋电流产生极化的自旋电流模型。
+- **主要发现:** 发现磁离子浓度梯度会产生一项新的贡献，该机制在表面或大缺陷附近（静态）及纵向声子传播时（动态）显著，可形成表面自旋电流或沿介观缺陷圆圈的自旋电流，从而产生电偶极矩。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Classical Simulation of Quantum Annealing via Coherent Cores](http://arxiv.org/abs/2612.39709v1)
+- **作者:** Federico Tomás B. Pérez, Pablo Bermejo, M. Cerezo
+- **研究目的:** 利用相干核模拟 (CCS) 方法研究 D-Wave Advantage2 处理器上实现的无序量子 Ising 磁体的动力学，以评估模拟量子退火的经典可行性。
+- **主要发现:** CCS 在笔记本电脑上即可高效运行，比之前的张量网络技术快达 184 倍，且其预测结果比 D-Wave 的测量结果更接近高保真度参考计算，表明 CCS 是模拟量子退火的有前景框架。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.88">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.88"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Polydispersity sets the yield threshold as activity carries it from glass to jamming](http://arxiv.org/abs/2612.39700v1)
+- **作者:** Amir Shee, Haicen Yue
+- **研究目的:** 探究在活性布朗混合物中，尺寸分布 (多分散性) 与活性如何共同决定材料从玻璃态到堵塞态的流变学行为。
+- **主要发现:** 尺寸分布主要通过非热堵塞密度影响屈服应力，而活性将屈服阈值从热玻璃转变推至非热堵塞点之外，并在 Péclet 数 $\mathrm{Pe}\_c \approx 4$ 处发生交叉，该行为可由微笼能量理论解释。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.99">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.99"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning](http://arxiv.org/abs/2612.39695v1)
+- **作者:** Ziyao Su, Johnny Eschbach, Enam A. Chowdhury
+- **研究目的:** 应用机器学习和多物理场仿真优化混合脉冲压缩光栅的几何结构，以平衡衍射效率 (DE) 与激光诱导损伤阈值 (LIDT) 之间的权衡。
+- **主要发现:** 优化揭示了 DE 和 LIDT 之间的 Pareto 前沿，对于 Xu 架构，LIDT 提高了 38%；对于 Guan 架构，在保持 LIDT 的同时将高效率带宽增加了 27%。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Clogging-free particle separation in a deterministic lateral displacement device](http://arxiv.org/abs/2612.39684v1)
+- **作者:** Vyacheslav R. Misko, Wim De Malsche, Marianne Fillet, Elahe Naghdi
+- **研究目的:** 通过修改确定性横向位移 (DLD) 装置中的柱设计，解决高浓度和高流速下颗粒堵塞导致分离效率降低的问题。
+- **主要发现:** 提出了一种修改的 DLD 柱阵列模型，通过数值求解朗之万运动方程证明该方法在保持高分辨率的同时显著降低了堵塞风险。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.96">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.96"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Complexity of Real-Time Quantum Impurity Dynamics](http://arxiv.org/abs/2612.39674v1)
+- **作者:** Aaron Trowbridge
+- **研究目的:** 确定量子杂质模型实时关联函数计算的经典复杂性边界，并开发相应的算法。
+- **主要发现:** 证明了对于关联热态中的实时关联函数，存在一个 $2^{O(\log^2((t+β)/δ))}$ 时间的算法，而对于时间无关哈密顿量的平衡格林函数，即使是单轨道 Anderson 模型也是 BQP-完全 的。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.94">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.94"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [The equilibrium shapes of drops on weakly curved fibers](http://arxiv.org/abs/2612.39673v1)
+- **作者:** Katie Wu, J. Pedro de Souza, Sanjay Kumar Keshava, Hemish Thakkar, Joshua Shaevitz, Sabine Petry, Howard A. Stone
+- **研究目的:** 研究弱弯曲纤维上桶状液滴的平衡形状和能量学，利用摄动分析预测液滴形状。
+- **主要发现:** 分析表明液滴向纤维曲率中心偏转，伴随有利的负表面能变化，且曲率效应主要由保角角关于纤维轴的一个模捕获，结果可用于被动液体传输和弹性质毛细变形等问题。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.75">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.75"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Coherence thresholding and normalization in the identification of one-dimensional KPZ scaling](http://arxiv.org/abs/2612.39672v1)
+- **作者:** Simon Widmann, Simon Betzold, Christian G. Mayer, Johannes Düreth, Siddhartha Dam, Sebastian Klembt, Sven Höfling
+- **研究目的:** 考察相干阈值化和多归一化对一维极子凝聚体中识别 Kardar-Parisi-Zhang (KPZ) 标度的影响。
+- **主要发现:** 发现通过选择特定的相干阈值并乘以常数 $\kappa$，即使时空高斯模型也能产生看似 KPZ 的标度塌缩，表明已发表的数据并不提供 KPZ 动力学的明确证据。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials](http://arxiv.org/abs/2612.39666v1)
+- **作者:** Henrie L. Küppers, Bernhard Putzer, Mathias S. Scheurer
+- **研究目的:** 系统研究由两种不同材料构成的莫尔超晶格的平带机会，包括任意扭转角和不同能带结构，并对平带机制进行分类。
+- **主要发现:** 区分了能量平带和几何平带两种机制，证明几何平带由晶格几何决定且可伴随非平凡量子几何，并识别了多种候选材料组合用于探索这些奇异平带莫尔系统。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Monopole Spin Current and Supercritical Spin Seebeck Effect in Spin Ice](http://arxiv.org/abs/2612.39662v1)
+- **作者:** Enze Lv, Yuan Gao, Wei Li
+- **研究目的:** 开发一种精确的多体方法来计算自旋冰中自旋塞贝克响应，以解析磁单极子分数化激发对自旋电流的贡献。
+- **主要发现:** 该方法重现了 Dy$\_2$Ti$\_2$O$\_7$ 实验中的双峰结构，预测在临界端点以上自旋电流呈现超临界标度，并揭示了由 3D Ising 指数控制的 Widom 线幂律行为。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Universal multi-time correlations in non-conventional fluctuating hydrodynamics](http://arxiv.org/abs/2612.39659v1)
+- **作者:** Arnau Lira-Solanilla, Leonardo Biagetti, Michael Knap, Silvia Pappalardi
+- **研究目的:** 直接从涨落流体力学推导非常规流体力学系统中时间有序多时间关联函数的普适衰减行为。
+- **主要发现:** 确定了守恒多极矩系统（如偶极和四极守恒）中局部电荷时间有序多时间累积量的普适衰减规律及三点关联函数的完整标度函数，并用自动机电路进行了验证。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Cooling the doped Hubbard model with fermionic tensor networks](http://arxiv.org/abs/2612.39653v1)
+- **作者:** Taige Wang
+- **研究目的:** 结合费米投影纠缠对态 (fPEPS) 和单层蒙特卡罗采样，研究掺杂 Hubbard 模型在低温下的基态和热态性质。
+- **主要发现:** fPEPS METTS 能够平滑冷却至 $T/t=1/16$，在 $U/t=8$ 时形成反相条纹，且局部 $d$ 波配对关联在条纹处峰值最高，低温下短程自旋-电荷关联发展而未出现扩展条纹有序。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](http://arxiv.org/abs/2612.39644v1)
+- **作者:** Vijay Vaiyadurai, Shrihari Sankarasubramanian
+- **研究目的:** 开发一种在宽温度范围 ($-40^\circ\mathrm{C}$ 至 $+80^\circ\mathrm{C}$) 内稳定工作的 Ag/AgCl 参考电极，用于极端环境和太空应用。
+- **主要发现:** Ag/AgCl \| 5.49 M LiCl 参考电极在全温度范围内表现出稳定和可重现的性能，其开路电位显示出理想的 Nernst 响应 ($\sim$60 mV/pH)，理论值与实验值高度一致。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Full Phase Space Unfolding with Reweighting Adversarial Networks](http://arxiv.org/abs/2612.39643v1)
+- **作者:** Umar Sohail Qureshi, Benjamin Nachman, Jesse Thaler
+- **研究目的:** 引入 OmniRAN，将重加权对抗网络 (RAN) 方法扩展至全相空间，以实现高维粒子物理观测量的无直方图展开。
+- **主要发现:** OmniRAN 在多种基准测试中匹配或超越了最先进方法的准确性，同时减少了计算开销，且其截面残差误差与基于分类器的方法系统性去相关，为全相空间测量提供了有力补充。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.96">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.96"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Disorder-driven emergence of spin glass states in ZnFe$\_{2}$O$\_{4}$ particles](http://arxiv.org/abs/2612.39641v1)
+- **作者:** M. Viswanathan, D. Venkateswarlu, F. Stromberg, J. Landers, W. Keune, H. Wende, P. S. Anil Kumar
+- **研究目的:** 研究纳米晶 ZnFe$\_{2}$O$\_{4}$ 中无序如何驱动自旋玻璃态的出现，并分析其与微晶形式在磁有序行为上的差异。
+- **主要发现:** $H/T$ 标度分析和 AC 磁化率测量确认纳米晶样本表现出自旋玻璃行为而非超顺磁性，Mössbauer 光谱研究佐证了自旋倾斜和阳离子分布与自旋玻璃行为涌现之间的联系。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration](http://arxiv.org/abs/2612.39621v1)
+- **作者:** Chenyu Wang, Xuanyu Zhou, Luke Suter, Zubaida Younus, Quanxi Jia, Matthias Muehle, Jung-Hun Seo
+- **研究目的:** 通过逐步刻蚀自由态多晶金刚石 (PCD) 膜的成核侧，研究其对暴露晶粒结构和异质界面电学性能的影响。
+- **主要发现:** 刻蚀 5 分钟后，晶粒尺寸接近生长表面水平，方块电阻保持相当而接触电阻减半；基于刻蚀 PCD 膜的 Si/PCD 异质结表现出更高的电流和更弱的频率色散，证明了该方案在高质量异质集成中的实用性。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Enhanced Fluorescence using 2D hBN-Photonic Crystals for Single-Molecule Detection](http://arxiv.org/abs/2612.39614v1)
+- **作者:** Isabelle Block, Daria Orekhova, Lucas Norder, Kenji Watanabe, Takashi Taniguchi, Richard A. Norte, Sabina Caneva
+- **研究目的:** 集成光子晶体 (PhC) 和六方氮化硼 (hBN) 叠层，构建混合光子平台以增强水溶液中单个生物分子的荧光信号。
+- **主要发现:** 该平台实现了 3-6 倍的荧光增强，单个薄片上最高可达 10 倍，hBN 提供了超平坦、非荧光且非猝灭的表面，使 DNA 分子能在保持横向移动性的同时吸附，适用于大尺度单分子研究。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](http://arxiv.org/abs/2612.39561v1)
+- **作者:** Muhittin Mungan, Damien Vandembroucq
+- **研究目的:** 研究非晶固体弹性塑性模型在剪切应变加载变化下的应力松弛，特别是与 Kovacs 效应相关的非单调行为。
+- **主要发现:** 应变加载变化引发的热雪崩触发了塑性事件，并改变局部加载条件，这种共演化编码了变形历史的记忆，体现了定向老化 (directed aging) 的特征。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.93">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.93"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Wilson Loops of the Paramagnetic Velocity in Density Functional Theory](http://arxiv.org/abs/2612.39552v1)
+- **作者:** Stefano Pittalis, Jacques K. Desmarais
+- **研究目的:** 证明实空间拓扑（威尔逊环）进入电流密度泛函理论中的交换-关联 (xc) 能量，并建立精确的规范不变表示。
+- **主要发现:** 密度和完整的威尔逊环族决定了参数电流，在阿哈罗诺夫-博姆气体中，半通量下的交换能低于零通量，但相关性能抵消这一减少，使 xc 能量在半通量处更高；威尔逊环可替代涡旋实现自洽计算。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Subsystem $\mathbb{Z}\_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](http://arxiv.org/abs/2612.39546v1)
+- **作者:** Jing-Hao Jin, Jin Chen, Qiang Jia
+- **研究目的:** 构造具有 $\mathbb Z\_N$ 行和列对称性的 $(2+1)$d 时钟模型的 Fradkin-Kadanoff 映射，并研究由此产生的 Kramers-Wannier 对偶及非可逆缺陷。
+- **主要发现:** 推导了非可逆算符和缺陷的融合规则，分析了格点模型的对偶自对偶性，并指出在特定拓扑场论中，Kramers-Wannier 对偶改变了对称性边界，而 Fradkin-Kadanoff 边界态再现了晶格配分函数关系。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A relativistic origin of chirality](http://arxiv.org/abs/2612.39542v1)
+- **作者:** Yilin Han, Chaoxi Cui, Zhi-Ming Yu, Yugui Yao
+- **研究目的:** 展示自旋-轨道耦合（一种相对论相互作用）如何在晶体结构和自旋构型均非手性的共线磁体中诱导电子手性。
+- **主要发现:** 识别了 27 种允许相对论手性的共线自旋点群，首原理计算揭示了 CaFeO$\_2$ 中的固有相对论手性以及 PtMnSb 中通过旋转磁化反转手性的能力，高通量筛选发现超过 400 种候选材料。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.88">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.88"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [A straw tracker for the FCC-ee experiments](http://arxiv.org/abs/2612.39533v1)
+- **作者:** Can Suslu
+- **研究目的:** 开发适用于 FCC-ee 实验的薄壁秸秆探测器，以结合精确动量测量、粒子识别和低物质预算。
+- **主要发现:** 模拟和测试束/宇宙射线测量结果证明了秸秆探测器在动量分辨率、簇计数性能及快速低噪声读出电子学方面的潜力，作为 FCC-ee 实验的竞争性选项。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.94">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.94"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays](http://arxiv.org/abs/2612.39514v1)
+- **作者:** Trideb Shit, Sebabrata Mukherjee
+- **研究目的:** 在飞秒激光刻写的方波光波导晶格中实现 Harper-Hofstadter 模型，并通过合成磁通生成拓扑边缘态。
+- **主要发现:** 通过圆形弯曲波导轨迹和周期性折射率调制产生复值耦合，实现了每格点 $\pi/2$ 的合成磁通，并利用相位可调输入态调节并成像两个不同准能隙中反向传播的拓扑边缘态。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity](http://arxiv.org/abs/2612.39495v1)
+- **作者:** Katrina Howard, Zuhawn Sung, Wieslawa Dziedzic-Misiewicz, Young-Kee Kim, Daniel Bafia
+- **研究目的:** 结合射频测量和材料表征，确定控制低剩余电阻率 (RRR) 铌 SRF 腔体磁通排出效率的材料参数。
+- **主要发现:** 发现 $\Delta\kappa$ 钉扎强度的降低与晶格应变和晶向偏差减少相关；1200 $^{\circ}$C 退火使低 RRR 腔体实现完全磁通排出并降低剩余电阻，同时保持低 BCS 电阻和机械强度。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](http://arxiv.org/abs/2612.39471v1)
+- **作者:** Andrea Mattioni, Jake Iles-Smith, Ahsan Nazir, Nicholas F. Chilton
+- **研究目的:** 开发基于 Padé 展开的时间无关四阶 (TCL4) 量子主方程，以实现分子自旋弛豫动力学的从头算模拟。
+- **主要发现:** 该方法首次实现了数千振动模式耦合的复杂分子自旋的 TCL4 模拟，恢复了单声子和双声子动力学的竞争，预测的基态退相干速率比基于 Fermi 黄金规则的估算更慢且温度依赖性不同。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.93">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.93"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Magnetic texture enables cooperative switching in multicore nanoparticles for magnetic particle imaging](http://arxiv.org/abs/2612.39468v1)
+- **作者:** Jonathan G. Coldstream, Andrey A. Kuznetsov, Deniz Mostarac, Carlos M. Rinaldi-Ramos, Sofia S. Kantorovich
+- **研究目的:** 研究多核纳米颗粒中的磁织构（晶粒易轴共享取向）如何增强其作为协作开关的性能，用于磁粒子成像。
+- **主要发现:** 平行织构提高了磁化率并产生双峰微分磁化率，交流场中响应峰值更高且更窄；在模拟中，织构将所需场梯度减半以提高图像精度。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.70">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.70"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures](http://arxiv.org/abs/2612.39460v1)
+- **作者:** João F. C. Mota, Shubham Saxena, Filipe Vilela
+- **研究目的:** 分析图像最优测量在测量物理参数时丢失 Fisher 信息的原因，并设计最优编码曝光策略。
+- **主要发现:** 图像最优测量保留的空间频率与参数信息所在区域不匹配；最佳编码是二进制掩模，能根据响应选择像素和时间，比视频帧和图像最优编码保留更多的单参数信息。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.97">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.97"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A Chip-Scale Quantum-Anchored Laser Powered by a MEMS Microcell](http://arxiv.org/abs/2612.39437v1)
+- **作者:** Suyang Wei, Zheng Xiao, Xiaomin Qin, Bowei An, Shuo Jia, Jifeng Qu, Wengao Lu, Wei Wang, Tiantian Shi, Jingbiao Chen
+- **研究目的:** 演示一种由微机电系统 (MEMS) 微细胞驱动的芯片级量子锚定激光器，实现与原子跃迁频率对齐。
+- **主要发现:** 该激光器通过亚 1 mL 的法拉第反常色散光学滤波器自主对齐铯 D$\_2$ 线，作为紧凑型光学频率标准本振时，达到了 $2.30\times10^{-13}/\sqrtτ$ 的先进频率稳定性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb$\_{1-x}$Sn$\_x$Se](http://arxiv.org/abs/2612.39436v1)
+- **作者:** Seokjin Bae, Arjun Raghavan, Miles Knudtson, Rajeshkumar Ulaganathan, Raman Sankar, Vidya Madhavan
+- **研究目的:** 使用超快扫描隧道显微镜 (USTM) 研究拓扑晶态绝缘体 Pb$\_{1-x}$Sn$\_x$Se 边缘模式对近红外光响应的原子尺度可视化。
+- **主要发现:** 在非平凡相 (x=0.3) 的台阶边缘观察到皮秒内衰减的边缘增强瞬态电流，而在平凡相中完全消失，表明该效应与边缘态存在相关，机制可能源于体到界面的光激载流子扩散。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,cond-mat.soft,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, cond-mat.soft, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting](http://arxiv.org/abs/2612.39421v1)
+- **作者:** River B. Carson, W. Cade Reinberger, Hantao Li, James Fang, Reilly P. Lynch, Thomas J. Ugras, Kam C. Ng, Steven J. Weinstein, Richard D. Robinson
+- **研究目的:** 开发预测模型以控制弯液面引导沉积过程中纤维魔法尺寸团簇的手性形成。
+- **主要发现:** 建立了连接沉积膜几何手性与纤维取向、流体涡量和沉积速率的定量关系，设计出的修改刀片涂布几何产生了面积达 70 mm$^2$ 的单手性畴，g 因子高达 0.15。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Topological Phase Slips Destroy Long-Range Order in a XY Model with Phase-Conserved Noise](http://arxiv.org/abs/2612.39385v1)
+- **作者:** Zhu-Qin Li, Yu-Qiang Ma, Qun-Li Lei
+- **研究目的:** 研究由波动 Dzyaloshinskii-Moriya (DM) 相互作用引起的相位守恒噪声驱动的两维 XY 模型中长程有序 (LRO) 的稳定性。
+- **主要发现:** 尽管线性理论预测 LRO 稳定，但热力学极限下任意非零噪声强度均无 LRO；涡旋包围晶格位点产生 $2π$ 相位滑移，诱导非守恒噪声和方向扩散，导致 BKT 转变和准长程序。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.99">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.99"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Symplectic Kernel Polynomial Method for Large Polaritonic Systems](http://arxiv.org/abs/2612.39368v1)
+- **作者:** Tuan H. Nguyen, Kaihong Sun, Enes Suyabatmaz, Raphael F. Ribeiro
+- **研究目的:** 引入辛核多项式方法 (Symp-KPM) 以高效计算大型二次玻色子系统的光子极化激元谱学观测量。
+- **主要发现:** Symp-KPM 结合非均匀快速傅里叶变换实现了准线性计算成本和线性内存扩展，在 35 分钟内解决了 60 万个振动模式与 60 万个光子模式耦合系统的光子极化激元带解析。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Josephson Spin Resonance: dc Detection of Single-Spin Coherence Driven by the ac Josephson Effect](http://arxiv.org/abs/2612.39365v1)
+- **作者:** Tomás M. Sintes-Pineda, Christian R. Ast, Juan Carlos Cuevas
+- **研究目的:** 预测超导隧道结中单自旋吸收交流约瑟夫森场产生直流信号（约瑟夫源自旋共振，JSR）的现象。
+- **主要发现:** 当交流约瑟夫森频率匹配自旋跃迁频率时，库珀对隧穿驱动自旋相干性并将约瑟夫森电流整流为直流信号，其峰值宽度和高度分别由自旋相干时间 $T\_2$ 和拉比频率决定。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](http://arxiv.org/abs/2612.39362v1)
+- **作者:** Francisco A. Delesma, Moritz Leucke, Patrick Rinke, Dorothea Golze
+- **研究目的:** 开发一种低扩展性的随机相位近似 (RPA) 实现方法，应用于有限大体系，特别是共价有机框架 (COF)。
+- **主要发现:** 基于时空方法和实空间幺正分解 (RI-RS) 的实现方法在大于 1000 原子的体系中确认了 $\mathcal{O}(N^3)$ 扩展性，强扩展可达 $\sim$50,000 CPU 核心，并为 COF-1 的双层模型提供了低扩展 RPA 参考能量。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Measuring chirality and chiral domains in superconductors by diode effects](http://arxiv.org/abs/2612.39361v1)
+- **作者:** Ziyang Ding, Quanxin Hu, Guoliang Guo, Hong Ding, Noah F. Q. Yuan
+- **研究目的:** 提议使用约瑟夫二极管效应作为探测多能带超导体中自发时间反演对称性破缺（手性）的相位敏感探针。
+- **主要发现:** 多能带凝聚中不同能带库珀对隧穿过程的干涉产生二极管效应，由于二极管效率在手性畴壁两侧反号，扫描尖端测量可映射手性畴结构。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Optimal Josephson diode effect due to thermal fluctuations](http://arxiv.org/abs/2612.39350v1)
+- **作者:** Ziyang Ding, Noah F. Q. Yuan
+- **研究目的:** 理论研究约瑟夫二极管效应的温度依赖性及其由热涨落引起的非单调行为。
+- **主要发现:** 热涨落导致二极管效率在低温增强而在高温受抑，在中间温度出现最优效率，该行为与材料无关，并提出了基于铁基超导体和非对称 SQUID 的实验候选方案。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials](http://arxiv.org/abs/2612.39340v1)
+- **作者:** Kim Q. Tran, Kalyan Nandigama, Thoi V. Duong, Naheen Ibn Akbar, Tien-Dat Hoang, Nandika Anne Dsouza, Golden Kumar, H. Nguyen-Xuan
+- **研究目的:** 提出一个基于有限元分析 (FEA) 的统一均质化框架，用于计算立方对称生物灵感三次周期最小曲面 (TPMS) 元材料的等效属性。
+- **主要发现:** 该框架生成了包含 2,600 个均质化案例的公共数据库，并推导了杨氏模量、剪切模量和泊松比关于相对密度和母材泊松比的闭式公式，误差小于 0.7%。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Photon-correlation nanoscopy with multicore fibre bundles](http://arxiv.org/abs/2612.39338v1)
+- **作者:** Ayo Fadahunsi, Oliver Kirkpatrick, Qiang Sun, Shuo Li, Bill Moran, Allison N. Kealy, Andrew D. Greentree
+- **研究目的:** 研究多芯光纤成像中分配探测器给额外纤芯还是现有纤芯上的 Hanbury Brown and Twiss (HBT) 测量的权衡。
+- **主要发现:** 对于两个未分辨单光子发射体，将光纤束从 7 芯增加到 19 芯阈值探测器可将几何平均定位宽度减少约 56-60%，而增加 HBT 探测器带来的额外收益较小 (1.7-5.0%)。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset](http://arxiv.org/abs/2612.39286v1)
+- **作者:** Zhuoyu Wu, Wenhui Ou, Qinchen Wu, Mingze Sun, Pei-Sze Tan, Wenqi Fang, Raphaël C. -W. Phan
+- **研究目的:** 提出 MEPVA 框架，将静态息肉图像-掩膜对转换为掩膜一致的短伪视频片段，以解决内镜息肉分割模型在视频风格故障上的泛化问题。
+- **主要发现:** 在 Kvasir-SEG 上训练并在外部基准零样本评估，MEPVA 将退化集 Dice 分数从 0.652 提高至 0.725，且在数据稀缺情况下依然有效，无需增加测试时参数或计算成本。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection](http://arxiv.org/abs/2612.39259v1)
+- **作者:** Yusuf Talha Başak, Mehmet Ozan Ünal, Metin Ertaş, İsa Yıldırım
+- **研究目的:** 开发 VICTRE-Paired 数据集，提供不同剂量水平的乳腺断层合成 (DBT) 投影数据及对应的全剂量参考图像，用于低剂量重建和去噪方法研究。
+- **主要发现:** 该数据集包含 2,993 个虚拟乳房模型的 50%、25% 和 10% 剂量模拟投影及全剂量参考体积，为开发比较常规、监督及自监督 DBT 重建方法提供了公共框架。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis](http://arxiv.org/abs/2612.39244v1)
+- **作者:** Fanbo Gao, Huichao Liu, Yilun Liu, Yan Chen
+- **研究目的:** 提出 Buckling-PIKAN，一种基于可训练正弦边函数的能量基 Kolmogorov-Arnold 网络，用于后屈曲分析。
+- **主要发现:** Buckling-PIKAN 在 45 次运行中检测首模屈曲起点的误差小于 0.625%，在代表性路径上的载荷与有限元误差小于 0.10%，并能解析二维和三维结构中的多种屈曲形态。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Luttinger's theorem and bipolaron phase separation in the adiabatic Holstein model](http://arxiv.org/abs/2612.39216v1)
+- **作者:** Matheus de Sousa
+- **研究目的:** 研究当强电子-声子耦合形成双极子时，剩余电子形成的费米表面与 Luttinger 定理的关系，以及 Holstein 模型选择的结构。
+- **主要发现:** 低密度二维 Holstein 模型的最低状态是费米液体与绝缘双极子晶体或密集液滴之间的相分离，Luttinger 计数在每个相中均满足；声子频率 $\omega\_0=0.1t$ 时双极子晶体中的缺陷运动极慢。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Atomic-scale alignment with optical Fisher information routers](http://arxiv.org/abs/2612.39203v1)
+- **作者:** Lipeng Wan, Zhuang Ye, Benquan Wang, Maximilian Weimar, Ziyang Chen, Daomu Zhao, Stefan Rotter, Yijie Shen, Tianbao Yu
+- **研究目的:** 演示使用双层纳米标记物（衍射层和硅纳米散射体）实现原子尺度光学对准计量。
+- **主要发现:** 层间光学相互作用将相对偏移编码到信息丰富的通道中，通过捕获路由的 Fisher 信息响应，实验实现了 72 pm（玻尔半径量级）的硬件级对准误差，推动了 3D 纳米集成向原子尺度发展。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Scaling Properties of Fisher Information in COVID-19 Time Series](http://arxiv.org/abs/2612.39168v1)
+- **作者:** Hrvoje Stefancic, Heriberto Cabezas
+- **研究目的:** 利用公开的 COVID-19 时间序列计算 Fisher 信息，探究其标度特性以揭示复杂系统动力学的普适性。
+- **主要发现:** 世界及多个国家的 Fisher 信息被积分的累积概率分布显示出显著的数学形式相似性，均包含指数在 -0.2 到 -0.3 之间的幂律段。
+以下是为您生成的37篇论文总结：
+
+### [Propagation of correlations in quantum magnets at infinite temperature](http://arxiv.org/abs/2612.39142v1)
+- **作者:** Timo Gräßer, Matthias Ernst, Götz S. Uhrig
+- **研究目的:** 介绍一种基于局部自能和Mori-Zwanzig形式主义扩展的局部自旋动力学平均场理论（spinDMFT），以高效计算无限温度下自旋相关性的传播。
+- **主要发现:** 该方法能高效计算高维海森堡顺磁体的动态结构因子和扩散常数，并在CaF$\_2$中成功计算了核磁共振谱和自旋扩散，与实验数据高度吻合。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.other,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.other, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Cavity-enhanced optical spectroscopy of magnon dynamic in YIG-film-based Fabry-Pérot cavities](http://arxiv.org/abs/2612.39114v1)
+- **作者:** Junming Wu, Maximo Dipreta, Nathaniel Atticus Irwin, Bo-Rung Chen, Zhixin Zhang, Shihao Zhou, Andrew Christy, Yin Lyu, Brandon M. Stone, Frank Tsui, Rene Lopez, James F. Cahoon, Axel Hoffmann, Christopher P. Anderson, Valentine Novosad, Wei Zhang, Yi Li
+- **研究目的:** 在基于钇铁石榴石（YIG）薄膜的法布里-佩罗腔中演示腔增强光学光谱学，以研究由微波驱动的马格诺激发引起的动态光偏振调制。
+- **主要发现:** 观察到腔共振频率随外加磁场调节的马格诺共振诱导的光偏振动态调制，以及正交光偏振腔共振之间最大约5 GHz的交替频率分裂，确立了薄膜平台在腔光学马格诺学中的应用潜力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Fast multi-GPU time integration for finite-difference and finite-element micromagnetics: stray-field extrapolation and a matrix-free implicit solver in JAX](http://arxiv.org/abs/2612.39112v1)
+- **作者:** Dieter Suess, Robert Kraft, Florian Bruckner, Claas Abert
+- **研究目的:** 提出两种基于JAX框架的GPU微磁学时间积分方法，包括显式积分中的杂散场线性外推和隐式积分中的无矩阵求解器。
+- **主要发现:** 显式后端将杂散场计算次数从每步7次减少到1次，比mumax3快2.5倍；隐式后端在处理刚性问题时比显式更快，结合块雅可比预条件子后，滞回扫描速度比mumax3快32倍，且可扩展至$10^9$个单元。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems](http://arxiv.org/abs/2612.39075v1)
+- **作者:** Yu-Li Lee, Yu-Wen Lee
+- **研究目的:** 利用多分量Ginzburg-Landau理论研究巡游多轨道系统中均匀铁磁序与轨道交错交替磁序之间的非线性竞争机制。
+- **主要发现:** 混合四次耦合决定了两种磁序是互斥还是共存，二次响应判据不足以确定热力学稳定相，非线性耦合在确定磁结构和相变中起关键作用。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design](http://arxiv.org/abs/2612.39015v1)
+- **作者:** Marcel König, Franziska S. -C. Lissel, Kristian Kersting, Michael A. Kraus, Dominik L. Michels
+- **研究目的:** 开发FoME框架，利用多个大语言模型专家协同优化分子太阳能热能存储中光开关的多目标量子化学性质。
+- **主要发现:** 迭代微调使专有和开源模型的中位激发屏障分别提高2.95和5.65 kcal/mol，FoME能在数据稀缺且评估昂贵的情况下生成多样化的候选分子并粗略引导帕累托前沿。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Simultaneous Parameter Estimation and Unbinned Unfolding without Iterating](http://arxiv.org/abs/2612.38980v1)
+- **作者:** Umar Sohail Qureshi, Benjamin Nachman, Ayodele Ore, Tilman Plehn
+- **研究目的:** 探索一种基于非迭代解缠方法的互补策略，实现粒子水平分布和探测器响应参数的同时估计。
+- **主要发现:** 引入的Profile RAN和Profile AUSSIE将噪声参数作为可训练变量与分布联合优化，在探测器响应错误指定时相比固定响应方法有显著改进，扩展了高维截面测量的方法工具包。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Structural transmutations in liquid-crystal colloids under an external electric field](http://arxiv.org/abs/2612.38948v1)
+- **作者:** A. Rebesh, B. Lev
+- **研究目的:** 理论研究生成外部电场下分散在液晶中的固体胶体颗粒的行为及其新结构的形成。
+- **主要发现:** 外部电场在颗粒中诱导偶极矩，导致在各向同性相中形成三维晶体结构，在向列相中形成细胞状或链状结构，提出了描述这一非平凡集体行为的简单理论模型。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Effect of Relaxation Time on Nonlinear Energy Absorption During FLASH-Like Deposition](http://arxiv.org/abs/2612.38904v1)
+- **作者:** Bo-Rong Lin
+- **研究目的:** 通过引入能量弛豫扩展最小扩散-吸收模型，研究FLASH放疗中延迟材料响应如何影响能量沉积过程中的空间能量分布。
+- **主要发现:** 弛豫时间显著改变能量传输，在阈值依赖的Sigmoid模型中增加弛豫时间通常降低相对能量减少，而在非单调的指数峰值模型中，中等弛豫时间通过防止快速过冲产生最高的相对能量减少。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [JaxPeakFit : Accelerated Multi-Peak Fitting with JAX](http://arxiv.org/abs/2612.38894v1)
+- **作者:** Eric Freiermuth, Carlo Seppi, Francesco Boschetto, Peter Wahl, Philippe C. Cattin, Ferda Canbaz
+- **研究目的:** 介绍基于JAX自动微分和Adam优化器的JaxPeakFit，以加速一维数据上的多峰拟合过程。
+- **主要发现:** 与lmfit等基准相比，JaxPeakFit在保持可比精度的同时具有更高的稳定性，并在CPU和GPU上运行时间大幅缩短，100个峰的谱图拟合在1秒内完成，支持实时拟合。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Ab initio study of collective dynamics in molten CuCl](http://arxiv.org/abs/2612.38893v1)
+- **作者:** T. Bryk, A. P. Seitsonen
+- **研究目的:** 通过从头算模拟分析773 K下熔融CuCl的集体动力学性质，比较不同交换关联近似对静态和动态特性的影响。
+- **主要发现:** 泛梯度近似PBE显示电子态密度中几乎消失的带隙，而混合泛函HSE06产生约0.2 eV的小带隙，两种近似下声学支和光学支色散的对比揭示了交换关联效应的重要性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier](http://arxiv.org/abs/2612.38855v1)
+- **作者:** Chuan Zhong, Winnie N. Ye, Frédéric Grillot, Frank H. Peters, Alina Karabchevsky, Nicolás Abadía
+- **研究目的:** 首次研究利用量子点作为光子移相器活性介质的可行性，对比非故意掺杂（NID）和p型掺杂势垒的InAs/In(Ga)As量子点电折色效应性能。
+- **主要发现:** p型掺杂势垒样品结合量子限制斯塔克效应和载流子耗尽效应，在O波段低吸收区域使有效折射率变化增加2.2倍至6.8倍，最大$\Delta n\_{eff}$约为$1.7 \times 10^{-4}$，且在波长大于1340 nm时品质因数（FoM）提高2.2倍以上。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,cond-mat.mtrl-sci,cond-mat.other,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, cond-mat.mtrl-sci, cond-mat.other, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [On polynomial mappings and spectral measures supported on multiple disjoint intervals: operator growth and adiabatic gauge potential](http://arxiv.org/abs/2612.38839v1)
+- **作者:** Ankit Gill, Kunal Pal, Kuntal Pal
+- **研究目的:** 利用多项式映射理论计算并关联一类算子的兰绍斯系数（算子增长）与绝热气规范势范数，针对本征态对哈密顿量微扰的敏感度。
+- **主要发现:** 在具有间隙闭合相变的一参数局部随机矩阵模型中，兰绍斯系数的交错闭合和绝热气规范势范数的发散分别捕捉了谱中的相变，展示了两者在描述算子增长和规范势上的对应关系。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [How Much of Nature Is Outside Our Equation? A Relative Complexity Measure and a Decision Map for Open-Equation Simulation, Neural Residual Correction, and an Explicit Error Term](http://arxiv.org/abs/2612.38822v1)
+- **作者:** Soegianto Soelistiono
+- **研究目的:** 定义相对复杂度度量 $K\_{RANN} = \sqrt{A^2 + D^2}$，以分析自然现象中多少部分在所选开放方程之外，并建立决策地图以选择模拟策略。
+- **主要发现:** $K\_{RANN}$ 与最大李雅普诺夫指数等混沌指标相关，且依赖于所选方程、时间跨度和数据协议；在自由落体到弹跳骰子的案例中，该方法能明确区分仅需方程、需方程加神经网络或存在可预测性极限的情形。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Superconducting CISS effect: Hidden nonreciprocity in chiral ferromagnet/superconductor junctions](http://arxiv.org/abs/2612.38788v1)
+- **作者:** Andreas Costa, Jaroslav Fabian
+- **研究目的:** 识别超导体终端如何打破双端导体中的互易性约束，从而在环向铁磁体/超导体结中产生隐藏的互向不对称性（CISS效应）。
+- **主要发现:** 当电子、空穴和准粒子三个“隐藏”通道均开启时，结的导数可在磁化强度和偏压上表现为奇函数，尤其在超导体能隙边缘附近最显著，且该效应要求自旋轨道场与交换场非共线。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Overview of GPU kernel splitting developments in MadGraph](http://arxiv.org/abs/2612.38741v1)
+- **作者:** Andrea Valassi
+- **研究目的:** 概述MadGraph事件生成器中CUDACPP插件的三个额外“内核拆分”增强功能：螺旋度流、BLAS颜色求和和费曼图拆分。
+- **主要发现:** 这些增强功能通过数据并行方法加速领头阶矩阵元计算，提升了GPU和向量CPU上的性能，并具有更广泛的通用背景意义。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](http://arxiv.org/abs/2612.38734v1)
+- **作者:** Lukas Wittmann
+- **研究目的:** 提出Hermite密度网格Ewald（HDME）方法，一种基于高斯基组的全电子分子静电学方案，旨在线性标度下快速计算库仑矩阵。
+- **主要发现:** HDME-J使大系统的四中心积分库仑矩阵计算成为可能，RI-HDME-J在超过24个原子时比密度拟合和多重展开方法快1-2个数量级，内存和时间线性扩展至50万原子。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph,cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph, cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A comparative study of the three-band Emery and one-band Hubbard models for cuprates](http://arxiv.org/abs/2612.38677v1)
+- **作者:** Ping Xu, Xiaodong Wang, Shao-Hang Shi, Hui-Ke Jin, Kun Jiang, Zi-Xiang Li, Mingpu Qin
+- **研究目的:** 通过DMRG和DQMC方法直接比较二维三能带Emery模型和单能带Hubbard模型的基态性质及有限温度谱函数。
+- **主要发现:** 两个模型在空穴和电子掺杂区域均表现出定性一致的电荷、自旋和配对关联，包括部分填充条纹序和Neel反铁磁关联，证实了它们在低能物理上的相似性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A low-precision method for chemical kinetics of combustion simulations on GPUs](http://arxiv.org/abs/2612.38612v1)
+- **作者:** Surya Neelakandan, Aswin Kumar Arumugam, Manikandan Nishanth Muthukumaran, Surya Datta Sudhakar, Subhajit Safui, Ramsatish Kaluri, Konduri Aditya
+- **研究目的:** 开发一种低精度化学动力学框架，利用FP16执行超过80%的浮点运算以减少数据移动并提高GPU吞吐率。
+- **主要发现:** 通过动态缩放策略，该方法在氢、乙烯和正庚烷机制中保持高精度（最大偏差<1%或几K），在NVIDIA A100上比FP64快2.13倍，比FP32快1.67倍。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Holographic Casimir Energy: An Area Formula and O(N) Correspondence](http://arxiv.org/abs/2612.38569v1)
+- **作者:** Rong-Xin Miao
+- **研究目的:** 探索Casimir能量在AdS/CFT对应中的面积公式，并证明最小张力AdS/BCFT与弱耦合O(N)模型的对应关系。
+- **主要发现:** Casimir能量可从AdS/CFT中的超曲面面积导出，两个对偶理论产生相同的归一化对数配分函数，且在最小张力极限下满足强次加性，暗示星形物体间的吸引力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Surface participation of superconducting circuits from two capacitance calculations](http://arxiv.org/abs/2612.38566v1)
+- **作者:** Joseph Yaker, Nicolas Dirnegger
+- **研究目的:** 通过电容对金属边缘微小位移的敏感度推断超导电路中的表面参与比，避免直接解析纳米级特征。
+- **主要发现:** 通过扩展和收缩金属图案各约1微米进行两次电容计算，预测的金属-基底参与比与边界元计算结果误差在4%以内，方法仅需约一分钟，且可用于预测过蚀刻引起的频率偏移。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A low-storage compact finite volume method on unstructured grids with ensemble Kalman inversion-based optimization](http://arxiv.org/abs/2612.38513v1)
+- **作者:** Yanqing Shi, Qian Wang
+- **研究目的:** 提出一种低存储变分有限体积（VFV）方法用于非结构化网格上的可压缩流，并使用集合卡尔曼逆运算（EKI）优化导数权重。
+- **主要发现:** 三维六面体网格上重构矩阵存储减少多达$85.7\%$，优化后的VFV方法在准确性和计算成本之间取得比参考方案更佳的平衡，且无额外计算开销。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Spectral optimization of variational reconstruction weights for viscous vortex transport on triangular meshes](http://arxiv.org/abs/2612.38509v1)
+- **作者:** Chong-Bo Zhou
+- **研究目的:** 通过横向频谱分析推导有限时间目标函数，联合优化三角形网格上粘性涡旋传输的变分重构权重。
+- **主要发现:** 优化后的权重使线性化动量误差相对于谱权重和Taylor权重分别减少超过27.5%和30.5%，在非线性紧凑涡旋比较中中位数误差减少达48.22%和54.56%。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Imagining: Text-Only Training for Streaming Omni-Modal Interaction](http://arxiv.org/abs/2612.38500v1)
+- **作者:** Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen, Dongchao Yang, Ziyue Jiang, Qize Yang, Hangrui Hu, Yunfei Chu, Qiuqiang Kong
+- **研究目的:** 提出Imagining方法，仅使用文本数据训练流式全模态交互模型（SOIM），使其学会在长间隔保持沉默并主动响应。
+- **主要发现:** 通过36,000个纯文本对话微调Qwen3-Omni的语言组件，所得模型在六个基准中的五个上优于四个开源SOIM。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Spin-wave-driven skyrmions in $d$-wave altermagnets](http://arxiv.org/abs/2612.38471v1)
+- **作者:** Minghao Cong, Nicolai Timon Bechler, Jilei Chen, Haiming Yu, Sai Li, Jan Masell, Weisheng Zhao
+- **研究目的:** 研究$d$-波交替磁体中自旋波驱动的斯格明子动力学，特别是各向异性磁刚度对两个磁亚晶格马格诺的影响。
+- **主要发现:** 马格诺线性动量转移的不平衡导致横向斯格明子运动，偏转角度随到马格诺源的距离线性变化并可在补偿点反向，为基于位置信息的低功耗自旋电子器件提供了基础。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.dis-nn,cond-mat.mtrl-sci,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.dis-nn, cond-mat.mtrl-sci, cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Rate-Enabled Access to Restabilized States through Sequential Bifurcations](http://arxiv.org/abs/2612.38384v1)
+- **作者:** Weicheng Huang, Michael Gomez, Mingchao Liu
+- **研究目的:** 证明在通过两个顺序分岔失去并重获稳定性的系统中，有限速率加载可以绕过准静态加载的限制，访问再稳定状态。
+- **主要发现:** 超过临界加载速率时，系统在扰动显著增长前穿过不稳定区间，临界缺陷幅值随加载速率的倒数呈指数依赖，该策略可用于设计通过加载幅值和速率编程不同状态的功能机械系统。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Joint neural operator for efficient geothermal forecasting and inference under uncertainty](http://arxiv.org/abs/2612.38372v1)
+- **作者:** Yulong Liu, Jonah Botvinick-Greenhouse, Yunan Yang, Chloé Arson
+- **研究目的:** 引入GeoUNO神经算子，在不确定性下进行联合温度-压力预测、推理和设计，以支持地热开发。
+- **主要发现:** GeoUNO在10年轨迹中实现了最低的均方根误差（温度0.336 K，压力0.432 MPa），结合局部渗透率测量和观测数据可将压力预测误差降低97%，温度降低45%。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats](http://arxiv.org/abs/2612.38326v1)
+- **作者:** Haruki Fukuda, Tadashi Hosoya
+- **研究目的:** 提出4D-CTBakeGS，将4D CT数据转换为共享固定位置的高斯泼溅集合，仅重新烘焙属性以支持连续播放。
+- **主要发现:** 共享泼溅集合在前景PSNR上损失最多0.14 dB，通过利用子单元格运动矩和无阴影烘焙颜色修正，在宽视图和切割视图中分别提高1.7 dB和7.3 dB，转换10个相位仅需3-4分钟。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps](http://arxiv.org/abs/2612.38267v1)
+- **作者:** Yi-Fan Zheng, Jin-Ming Cui, Yun-Feng Huang, Chuan-Feng Li, Guang-Can Guo
+- **研究目的:** 设计一种紧凑的中空圆柱形射频谐振器，用于低温离子阱，通过热隔离减少射频诱导加热对捕获区的影响。
+- **主要发现:** 该谐振器在5 K附近加载品质因数从室温的199增加至848（无负载）或677（有电容负载），有效热隔离使阱级温度仅升高1.48 K，证明其适用于低温环境。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Electromagnetic Sensing of Soil Moisture and Salinity for Precision Agriculture: A Review of Principles, Models, Sensors, and Future Directions](http://arxiv.org/abs/2612.38253v1)
+- **作者:** Javad Jafaryahya, Rasool Keshavarz, Taro Kikuchi, David W. Lamb, Negin Shariati
+- **研究目的:** 综述基于土壤介电常数和电导率的电磁原位测量方法在精准农业中用于测量土壤水分和盐分的原则、模型和传感器。
+- **主要发现:** 这些非破坏性技术提供快速可靠的测量，但模型精度受温度影响，未来方向是开发准确、多参数且可田间部署的土壤传感系统。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Monolithic 2-$\mu$m Distributed Feedback Laser Based on a Phase-Shift-Engineered Waveguide Bragg Grating in Fluoride Glass](http://arxiv.org/abs/2612.38179v1)
+- **作者:** T Toney Fernandez, Jeswin Jacob, Ori Henderson-Sapir, Dale E Otten, Heike Ebendorff-Heidepriem, David Lancaster
+- **研究目的:** 演示在Ho$^{3+}$掺杂氟化物玻璃中基于相位移动工程设计波导布拉格光栅的单片分布式反馈（DFB）激光器。
+- **主要发现:** 3$\pi$相位移动器件实现单频2-$\mu$m激光，阈值约65 mW，最大输出功率37 mW，通过扫描法布里-佩罗干涉仪验证了单频操作。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.other" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Universality and Equivalence Classes in Machine Learning Dynamics](http://arxiv.org/abs/2612.38108v1)
+- **作者:** Chan Li, Nigel Goldenfeld
+- **研究目的:** 分析非线性随机特征模型的有效动态配分函数，建立动态对应状态定律并揭示临界普适性在机器学习动力学中的层级结构。
+- **主要发现:** 具有相同无量纲控制参数的不同学习系统遵循相同的约化动态轨迹，而在双下降转变附近，随机特征模型和各向同性线性回归属于同一临界普适类，具有相同的临界指数。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Bound states, resonances and scattering phase shifts in real-time quantum simulations](http://arxiv.org/abs/2612.38001v1)
+- **作者:** Peng Guo, Anto Shibu
+- **研究目的:** 探索在实时量子模拟中利用积分关联函数方法提取束缚态、共振和散射相移的成本和可行性。
+- **主要发现:** 采用$1+1$D费米子场论模型，讨论了从含2%随机噪声的合成数据中提取散射相移、束缚态和共振峰数值技术的有效性和限制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-22" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-22</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Solar photovoltaic modules as optical sensors for lightning detection](http://arxiv.org/abs/2612.37816v1)
+- **作者:** Rafael Barmak, Hannes Kohlmann, Hamidreza Karami, Mario Paolone, Davide Pavanello, Dongshuai Li, Wolfgang Schulz, Francesco Mondada, Marcos Rubinstein, Farhad Rachidi
+- **研究目的:** 演示常规太阳能光伏（PV）模块可作为闪电光学探测器的可行性，利用全球光伏基础设施作为分布式行星尺度闪电感测阵列。
+- **主要发现:** 单晶硅PV模块对约100 $\mu$s的光学瞬态响应灵敏，能区分闪电的快速和慢速组分，并解析标记持续电流的M组分脉冲，这些脉冲是野火点火的关键机制。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-22" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-22</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Fast Machine Learning for Science: A Community Vision](http://arxiv.org/abs/2612.37467v2)
+- **作者:** Javier Duarte, Ryan Kastner, Thea Aarrestad, et al.
+- **研究目的:** 基于第七届快速机器学习科学会议的贡献，展望5-10年内快速机器学习在科学实验中的应用愿景和挑战。
+- **主要发现:** 领域正从粒子物理扩展到聚变能、量子计算等领域，焦点从快速推理转向自适应闭环科学仪器，提出了在高效算法、硬件、传感器智能等方面的共享里程碑。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det,physics.data-an" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-22" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det, physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-22</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](http://arxiv.org/abs/2612.39480v1)
+- **作者:** L. Shoen, L. Lewis, J. Remy, Y. Tong, R. Vidrio, J. T. Choy, L. R. Cao
+- **研究目的:** 研究中子辐照下富氮金刚石中氮-空位（NV）中心的形成及其光致发光（PL）响应，用于被动中子注量传感。
+- **主要发现:** PL响应随中子注量呈幂律依赖，两个辐照位置的拟合指数分别为0.315和1.075，EPR测量证实NV$^{-}$浓度随中子注量线性增加，PL强度的变化与位移产生计算一致。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,physics.app-ph,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, physics.app-ph, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-21</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Closed-Form Physics-Based Estimation of Galactic Cosmic Ray-Induced Single-Event Latchup Rates in Digital Electronics](http://arxiv.org/abs/2612.35565v1)
+- **作者:** G. I. Zebrev, N. N. Samotaev, R. G. Useinov, A. A. Mateiko, G. A. Mashentsev, A. S. Rodin
+- **研究目的:** 提出一种基于物理的解析方法，用于闭式估算数字CMOS集成电路在银河宇宙线重子辐照下的单事件闩锁（SEL）速率。
+- **主要发现:** 通过角度平均和功率律LET近似，获得了轨道SEL速率的闭式估计，并引入有效SEL截面作为仅由电路特征决定的参数，将器件敏感度与外部辐射环境解耦。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-21</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Precision Measurements of the Firn Refractive Index Profile at Radio Frequencies near Summit Station, Greenland](http://arxiv.org/abs/2612.34360v1)
+- **作者:** S. Agarwal, J. A. Aguilar, N. Alden, et al.
+- **研究目的:** 使用新颖的邻孔天线对共降法，精确测量格陵兰岛Summit Station附近冰芯（firn）的折射率剖面，无需依赖密度数据。
+- **主要发现:** 测定了不同信号极化和不同地点的折射率剖面，推导出包含不确定性的参数化模型，并发现折射率与冰芯密度在$200\,\mathrm{kg\,m^{-3}}$至$917\,\mathrm{kg\,m^{-3}}$之间存在小的但显著的偏离线性关系。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-21</span>
+</div>
+
+
+</section>
+
+---
+
+## 生成说明
+- 本报告由AI模型自动生成
+- 每篇论文的总结包含研究目的和主要发现
+- 如有错误或遗漏请以原文为准
+</section>
+
+<section class="summary-day" data-summary-date="2026-12-25" markdown="1">
+<header class="summary-day-header"><h2>2026-12-25 研究摘要</h2><a href="summary_20261225_095845.html">打开当日独立页面 →</a></header>
+
+## 基本信息
+- 生成时间：2026-12-25 18:00:50
+- 使用模型：agnes-2.5-flash
+- 论文数量：76 篇
+
+---
+
+## 论文总结
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Nonlinearity-induced active cooling](http://arxiv.org/abs/2612.41444v1)
+- **作者:** Ruicheng Bao, Yijia Cheng, Jing-Bo Zeng, Mengkai Feng, Zhonghuai Hou
+- **研究目的:** 探讨自驱动浴中探针的温度行为，特别是非线性力如何改变通常预期的加热效应。
+- **主要发现:** 证明了非线性力结合固定结构破坏平移对称性时，活动浴可以通过相同接触面泵出热量，实现无反馈的自主主动冷却，将探针保持在溶剂温度以下。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy](http://arxiv.org/abs/2612.41426v1)
+- **作者:** Ekaterina Vlasiuk, Alex Gomez-Salvador, Eugene Demler
+- **研究目的:** 利用二维光谱技术分离并探测Higgs模式向赝Goldstone粒子对共振衰变的通道。
+- **主要发现:** 展示了通过特征的重相位回波隔离该衰变通道的方法，并证明该方案可通过回波峰的不对称性区分Higgs衰变与其他展宽机制，从而获取模式间的耦合强度。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Continuous Symmetry Breaking and Multi-partite Entanglement Witness](http://arxiv.org/abs/2612.41417v1)
+- **作者:** Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
+- **研究目的:** 研究自发打破连续对称性基态中量子费雪信息（QFI）的性质及其与Goldstone模色散的关系。
+- **主要发现:** 推导了QFI的严格下界并将其与Goldstone模色散直接关联，展示了一种系统化寻找最大化归一化QFI的局域观测量方法，并讨论了其在有序量子材料光谱实验及量子处理器中的应用潜力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](http://arxiv.org/abs/2612.41411v1)
+- **作者:** Po-Shen Hsin, Ryohei Kobayashi, Guanyu Zhu
+- **研究目的:** 通过上同调运算和拓扑学发展量子低密度奇偶校验（qLDPC）码中常深度逻辑门（非Clifford门）的分类方法。
+- **主要发现:** 提出了一种基于对称积码的方案，使得在单个码块上的常深度电路能够实现Clifford层级中第 $k+1$ 级对角门，从而生成完整的对角Clifford层级，并展示了其在 $T$、$CS$ 和 $CCZ$ 门上的具体参数。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian](http://arxiv.org/abs/2612.41373v1)
+- **作者:** Alexander Seidel, Xiang Tang
+- **研究目的:** 引入旁观者振荡子形式化方法来解决分数量子霍尔父哈密顿量（特别是玻色子Moore-Read态）的光谱间隙问题。
+- **主要发现:** 利用多体波函数的排列对称性建立光谱间隙的下界，在平面上及大球面上以三粒子间隙为单位获得 $2/15$ 的下界，并讨论了该不等式对Moore-Read态屏蔽效应及非阿贝尔编织统计的启示。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Complete photonic band gap in silica glass](http://arxiv.org/abs/2612.41370v1)
+- **作者:** Hyoseok Park
+- **研究目的:** 计算二氧化硅玻璃光子晶体中的完全光子带隙，以探索实现低折射率完全带隙的可能性。
+- **主要发现:** 在折射率为1.444的二氧化硅和空气组成的光子晶体中计算出0.31%频率范围的完全带隙，并表明在弱对比度下，带隙宽度最多为对比度的平方量级。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra](http://arxiv.org/abs/2612.41360v1)
+- **作者:** Andrea Bianchi, Julien Bloino
+- **研究目的:** 建立一个统一的时间依赖框架，以便在谐和近似下高效模拟线性和非线性振动电子光谱。
+- **主要发现:** 提出了开源包ARIES，通过解析核贡献并使用高斯生成函数，无需推导特定响应表达式即可模拟多种光谱（如OPA、RR、CARS、SRS、2DES），在保留所有振动模式的情况下对不同光谱实验进行了统一验证。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,physics.chem-ph,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, physics.chem-ph, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids](http://arxiv.org/abs/2612.41319v1)
+- **作者:** Sai Srivatsa Kumar Ganugapati, George K. Herring, Laurel Kroo
+- **研究目的:** 引入一种实验方法，通过透明锥形界面在转剪流变仪中同时探测复杂流体在大幅值变形和高应变率下的多尺度结构演化及总主应力响应。
+- **主要发现:** 展示了该流变光学仪器可以避免高应变率下胶体溶液中的介观样本突变，并能定量关联聚合物溶液的光学响应与力响应，从而量化半稀释聚异丁烯中随时间演化的纳米级构象变化（线圈-拉伸转变）。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra](http://arxiv.org/abs/2612.41313v1)
+- **作者:** Louis Sharma, Olivier Parcollet, Michel Ferrero
+- **研究目的:** 实现二维Hubbard模型原子极限附近的Metzner强耦合展开，并在热力学极限下获得巨势和格林函数的级数系数。
+- **主要发现:** 在 $U/t=8$ 时，定密度重求和至12阶可重现数值链簇展开的状态方程；该方法还允许提取实轴谱函数，并在高温下验证了双粒子关联函数（如电导率）与有限温度Lanczos方法的一致性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models](http://arxiv.org/abs/2612.41290v1)
+- **作者:** Luiz Eduardo F. C. Lopes, Giovanni Micaroni, Pedro Henrique Machado Zanineli, Marcelo Archanjo, Bruno Focassio, Gabriel R. Schleder
+- **研究目的:** 引入基于大语言模型（LLM）的框架，将文献中报道的傅里叶变换红外（FTIR）光谱知识转化为结构化、可追溯的信息。
+- **主要发现:** 从7907篇开放获取PDF中提取了65,595个数值FTIR观测值，建立了针对碳基纳米材料的结构化数据库，并提供公共网页界面供研究人员比较实验光谱与文献分配，为基于证据的光谱解释提供可扩展基础。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes](http://arxiv.org/abs/2612.41289v1)
+- **作者:** Md Majharul Islam, Aireen Amir Jalal, Priyam Saha, Kevin Chen, Zakia Sultana, Abu Shahir Md Khalid Hasan, Peter Reid Wilson, Homer A. Mantooth
+- **研究目的:** 开发一种基于表面势的解析模型，以容纳碳化硅（SiC）MOS电容中的各种非理想效应。
+- **主要发现:** 该模型阐明了界面态密度、固定氧化物电荷、终端阻抗和少子产生寿命对电容-电压（C-V）特性的影响，并开发了交互式可视化工具以辅助SiC MOS器件的分析、设计和优化。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [A hidden stage of magnetic recovery revealed by the transition profile](http://arxiv.org/abs/2612.41281v1)
+- **作者:** Danilo Comini, Omar Abdul-Aziz, Paul H. M. van Loosdrecht, Hamoon Hedayat
+- **研究目的:** 通过在不同泵浦-探针延迟下扫描温度，时间分辨地研究范德华反铁磁体FePSe$\_3$中有序相从光激发中恢复的过程。
+- **主要发现:** 发现过渡边缘在纳秒尺度上虽然幅度恢复但保持展宽，直到微秒尺度才变尖锐，这种持续展宽是锯齿状反铁磁畴墙抑制有序的特征，揭示了单温度测量中隐藏的马磁恢复阶段。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer](http://arxiv.org/abs/2612.41265v1)
+- **作者:** Armando Genco, Charles J. Sayers, David A. Ruiz-Tijerina, Alessandro Baserga, Charalambos Louca, Xuerong Hu, Daniel J. Gillard, Astrid Weston, Matthew J. Hamer, Kenji Watanabe, Takashi Taniguchi, Daniel Wolverson, Roman Gorbachev, Giulio Cerullo, Alexander I. Tartakovskii, Stefano Dal Conte
+- **研究目的:** 利用宽带瞬态反射光谱研究摩尔é异双层结构中高能摩尔é混合激子对超快响应的调制机制。
+- **主要发现:** 观察到由层呼吸模（LBM）引起的相干振荡调制混合层间激子信号达25%，并揭示了层内和层间激子分支相反方向的能量移动，证实了相干层间晶格运动与激子混合之间的微观联系，暗示了全光学控制摩尔é激子的途径。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](http://arxiv.org/abs/2612.41232v1)
+- **作者:** Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov
+- **研究目的:** 利用由11个原子级线图神经网络组成的集成模型筛选Alexandria数据库，以发现具有优良综合性能的新型二阶非线性光学（NLO）晶体。
+- **主要发现:** 构建了预测系数对带隙的Pareto前沿，确认了23种从未研究过SHG响应的结构（如Na2HfWN4、Be(GaS2)2等）是有前景的中红外和紫外NLO材料，并通过第一性原理计算验证了其带隙和双折射等关键参数。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Classical and quantum feature maps as implicit integrators for non-global logarithms](http://arxiv.org/abs/2612.41224v1)
+- **作者:** Tariq Mahmooda, Aftab Ahmadb, Alfredo Raya, HassabAlla M. A. Mahmoud
+- **研究目的:** 展示物理感知神经网络和变分量子电路在求解非全局对数重整化方程时，实际上充当了隐式Runge-Kutta方法。
+- **主要发现:** 证明了当特征固定且读出由最小二乘法拟合时，这些网络隐式地实现了Runge-Kutta方法，且基于阶条件设计的电路可显著改进测量精度，同时揭示了时间网格细化无效的原因及恢复一致性的条件。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Exact realization of all seven fundamental localization spectra in quasiperiodic lattices](http://arxiv.org/abs/2612.41185v1)
+- **作者:** Yudong Wei, Bing-chen Yao, Xiong-jun Liu
+- **研究目的:** 提出一种可精确求解的一维多频准周期（QP）晶格模型，以统一实现所有七种基本局域化谱。
+- **主要发现:** 通过重正化群分析揭示了非平凡量子干涉效应，并建立了一个指标变换，连接了三种纯谱和四种混合谱的参数区域，给出了所有七种谱及其移动边界的精确相图，为准周期局域化提供了统一的精确求解框架。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Axicon ray transfer matrices](http://arxiv.org/abs/2612.41184v1)
+- **作者:** Lukas Leczek, JÖrg Schmiedmayer, Rugway Wu
+- **研究目的:** 推导更精确的轴锥透镜光线传递矩阵。
+- **主要发现:** 通过直接比较光线追踪结果和精确解析计算，展示了新矩阵相比之前矩阵的改进。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell](http://arxiv.org/abs/2612.41179v1)
+- **作者:** Hanglong Wu, Prabhat K. Jandhyala, Paul A. Miller, Andrzej Żak, Yeji Kim, Polina Anikeeva, Stas Dogel, Frances M. Ross
+- **研究目的:** 描述并演示一种“半开放”气体池设计，使透射电子显微镜（TEM）能在接近大气压的压力下进行二级电子（SE）和STEM成像。
+- **主要发现:** 该设计在样品位置实现了比显微镜柱远场压力高五个数量级的增强，观察到了赤铁矿还原和磁铁矿氧化中仅在低压下不发生的现象，扩展了压力范围以重现更接近真实世界条件的转化过程。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography](http://arxiv.org/abs/2612.41174v1)
+- **作者:** Fabian Drexel, Maren Frederike Stumpf, Xiufeng Yang, Louca Malerba, Somesh Mehra, Sebastian Ziegelmayer, Daniel Rueckert, Lisa Adams, Keno Bressem
+- **研究目的:** 引入CT-JEM目标，通过由CT采集物理定义的视图对，在标记级别对齐扫描，以改善3D CT编码器对局灶性发现的表征。
+- **主要发现:** 在142,326个公开CT体素上的预训练结果显示，CT-JEM在腹部标记级别（器官Dice和病灶AP）和扫描级别（宏观AUPRC及外部胸部迁移）上均优于对比方法，证明了获取物理定义的视图差异提供了主要学习信号。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric](http://arxiv.org/abs/2612.41167v1)
+- **作者:** Edoardo M. Zatterin, Stéphane Labat, Dong Jik Kim, Catherine Dubourdieu, Olivier Thomas, Tobias U. Schülli, Thomas W. Cornelius
+- **研究目的:** 利用高分辨率扫描X射线衍射显微术成像周期极化一致LiNbO3晶体中铁电畴及畴墙附近的应变场。
+- **主要发现:** 获得了空间分辨的应变张量和旋转张量分量，可视化了畴墙附近约250 nm范围内的晶格变形，并表明非均匀应变场源自缺陷堆积和内部畴墙结构引起的局域充电及内部电场。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Mesoscopic irreversible thermodynamics: Microscopic foundations, macroscopic correspondence, and tests of coherent dynamics](http://arxiv.org/abs/2612.41166v1)
+- **作者:** Giorgio Sonnino
+- **研究目的:** 探究介观不可逆热力学中规范对易关系和无维度量化系数的微观基础、物理解释及实验后果。
+- **主要发现:** 在特定条件下实现了规范代数，确定了材料依赖系数 $\beta\_T$，展示了相干熵速率算子的校准动能性质，并通过非线性能带中的干涉相位提供了对提出的闭合方案的定量测试。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Flip-chip hybridisation at 25 um-pitch using ENIG bumping and anisotropic conductive films](http://arxiv.org/abs/2612.41161v1)
+- **作者:** Ahmet Lale, Giovanni Calderini, Dominik Dannheim, Moritz Lauser, Yahya Khwaira, Mateus Vicente Barreto Pinto, Bianca Raciti, Eushra Shaheen, Neil Wood
+- **研究目的:** 开发结合无电镍化学镀金（ENIG）凸块和异性导电膜（ACF）的倒装混合工艺，用于25 μm间距的单芯片应用。
+- **主要发现:** 展示了在石英基底测试芯片上的工艺实现，通过优化凸块高度匹配ACF厚度，评估了互联良率，并证明了ENIG-ACF互联在CERN质子辐照下的高剂量稳定性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Ubiquitous domain-wall magnetization in altermagnets](http://arxiv.org/abs/2612.41159v1)
+- **作者:** Jannik Gondolf, Mercè Roig, Andreas Kreisel, Daniel F. Agterberg, Brian M. Andersen
+- **研究目的:** 结合自洽微观计算和无拟合参数的Ginzburg-Landau理论，研究d波交替磁体（altermagnets）畴壁中的磁化行为。
+- **主要发现:** 证明了d波交替磁体的畴壁普遍带有净磁矩：(100)壁由非相对论耦合产生旋转平面内的磁矩，而(110)壁由相对论起源且法向于平面的磁矩产生，这为检测和控制中心磁畴提供了途径。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Lattice-preserving polarization rotation in $β''$-In$\_2$Se$\_3$ under electric field and interlayer sliding](http://arxiv.org/abs/2612.41092v1)
+- **作者:** Rong-Hao Shi
+- **研究目的:** 利用密度泛函理论和分子动力学研究铁电 $β''$-In$\_2$Se$\_3$ 在电场或层间滑动驱动下，极化旋转与晶格损伤之间的先后顺序。
+- **主要发现:** 发现在无缺陷晶体中，极化旋转先于晶格损伤发生，且在驱动强度达到改变极化的水平时，In晶格保持有序，中心Se原子的移动导致极化旋转而晶格完整。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?](http://arxiv.org/abs/2612.41083v1)
+- **作者:** Owaiss Talbi,  Rishabh, Hadi Zadeh-Haghighi, Christoph Simon
+- **研究目的:** 评估视网膜隐花色素4a（CRY4a）的吸收是否足以支持候鸟在无月夜内数分钟内检测地球磁场。
+- **主要发现:** 模拟显示在标准黄嘌呤-色氨酸自由基对机制下，CRY4a形成的自由基对信号产率随磁场方向变化不足0.25%，且所需CRY4a浓度远超目前测量值，使得该机制难以调和候鸟快速定向的能力，除非体内敏感性高于体外数据。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, cond-mat.mtrl-sci, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Transport closures for charged porous materials](http://arxiv.org/abs/2612.41062v1)
+- **作者:** Ankur Gupta, Karthik R. Narasimhan
+- **研究目的:** 结合大规模GPU有限元模拟和渐近分析，建立带电多孔材料中纳观/微观结构与宏观性质之间的显式Onsager闭式关系。
+- **主要发现:** 揭示了输运行为由两个无量纲长度比和Dukhin数控制的五个区域，提供了预测完整Onsager矩阵的半解析闭式表达式，并验证了其在电极逆向设计、地下岩石表征和植物木质部输运中的应用。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Computationally Efficient Metal-Oxide Interface Modeling for Multiphysics Phase Field Analysis of Memristive Thin Films](http://arxiv.org/abs/2612.41058v1)
+- **作者:** John F. Sevic
+- **研究目的:** 扩展多物理场相场方法，引入变分界面态占据模型以高效模拟忆阻器薄膜中金属-氧化物界面的能垒调制。
+- **主要发现:** 该方法在统一变分框架内捕捉界面能垒调制，无需显式的原子级或局域态密度计算，从而保持了计算连续性的可扩展性并延长了现有方法的计算效率。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Order-to-disorder crossover in stacks of sequentially deposited tortuous rods](http://arxiv.org/abs/2612.41056v1)
+- **作者:** Emerson M. Alves, Juliana M. L. Rangel, Apiano F. Morais
+- **研究目的:** 研究蜿蜒杆在重力下顺序沉积形成的有序堆叠中，有序性如何随蜿蜒度损失。
+- **主要发现:** 发现实心分数 $f$ 的相对下降是横向位移量 $x = (S/D)\sqrt{τ- 1}$ 的单一函数，且没有阈值，即使极小的蜿蜒度过量也会导致有序破坏，表现为线接触断裂为点接触。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade](http://arxiv.org/abs/2612.41036v1)
+- **作者:** Florian Sammüller
+- **研究目的:** 统一阐述自动微分技术在经典密度泛函理论中的应用，展示其变分结构如何与现代可微编程范式结合。
+- **主要发现:** 论证了自动微分作为评估泛函和参数导数的通用框架的优势，展示了其在直接关联函数、Ornstein-Zernike方程结构及统计力学规范不变性求和规则中的应用，并提供了实现指南。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Thermoelectric Transport and Fano Resonance in a Quantum Dot Coupled to Majorana Zero Modes](http://arxiv.org/abs/2612.41027v1)
+- **作者:** Wei Wang, Zhen-Gang Zhu, Gang Su
+- **研究目的:** 系统研究耦合到马约拉纳零模和有限Kitaev链的单能级量子点的电荷和热电输运性质。
+- **主要发现:** 发现量子点与马约拉纳零模的耦合导致低能电导抗共振和异常塞贝克响应，而两个零模之间的有限耦合引入Fano干涉结构，其中依赖于磁通相位的干涉项导致电导和塞贝克系数的 $4π$ 周期性调制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Geometrically induced heavy fermions in a kagome-derived mosaic lattice](http://arxiv.org/abs/2612.41006v1)
+- **作者:** Matteo Crispino, Ludovica Zullo, Arka Bandyopadhyay, Federico Mazzola, Domenico Di Sante, Giorgio Sangiovanni, Niklas Witt
+- **研究目的:** 探究新合成的kagome衍生马赛克晶格化合物Cs$\_3$V$\_9$Te$\_{13}$中巨大Sommerfeld系数（重电子质量）的微观机制。
+- **主要发现:** 结合DFT和slave-spin平均场计算揭示出显著的轨道选择性，其中单个V-$3d$轨道因马赛克晶格几何及其对称性限制而发展出强重整化准粒子，确立了晶格几何作为工程化轨道选择性关联的途径。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Geometric-phase-induced breakdown of microresonators at fiber intersections](http://arxiv.org/abs/2612.40987v1)
+- **作者:** M. Sumetsky
+- **研究目的:** 解释两根交叉接触的光纤形成的微谐振器随交叉角度 $α$ 增加而失效的物理机制。
+- **主要发现:** 证明失效是由光纤耦合的几何相位引起的，该相位沿光纤线性增长，对于常规光纤在 $α\sim 20$ mrad时变得显著，导致谱带宽缩小、模式泄漏甚至消失再出现，与实验观察一致。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [DFT-level continuum solvation from small molecules to proteins with an equivariant neural network](http://arxiv.org/abs/2612.40956v1)
+- **作者:** Yue Yang, Hsuan-Hao Hsu, Shiang-Tai Lin
+- **研究目的:** 开发一个等变神经网络（CosMACE），从冻结的MACE-OMol特征中学习溶质腔上的静电势，以替代耗时的DFT计算。
+- **主要发现:** CosMACE比参考DFT方法快86倍，可处理多达10,357原子的蛋白质，其预测的σ分布与参考值误差为1-3%，且COSMO-SAC在CosMACE和DFT表面上预测的相平衡几乎相同。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Breakdown of return-point memory in the nonreciprocal random-field Blume--Capel model](http://arxiv.org/abs/2612.40921v1)
+- **作者:** Xudong Wu, Zihua Liu
+- **研究目的:** 研究三维双组分随机场Blume-Capel模型中非互易耦合导致的返回点记忆失效机制。
+- **主要发现:** 发现精确返回的概率依赖于更新顺序和场历史，在正磁化率下先更新组分A则76%实现精确返回，先更新B则为0%，并推导了导致局部振荡中断场扫过的阈值条件。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A liquid-resolved SPH framework with lumped vapour modelling for heat-flux-driven phase change and conjugate heat transfer](http://arxiv.org/abs/2612.40875v1)
+- **作者:** Samuel Akatchi Ahizi, Miguel Alfonso Mendez
+- **研究目的:** 提出一种混合拉格朗日框架，利用弱可压缩光滑粒子流体动力学（SPH）解析液体流动和共轭传热，同时用集总热力学模型描述蒸气。
+- **主要发现:** 该框架通过饱和界面的能量平衡确定相变速率并均匀分配质量变化，在多个基准案例中验证了精度，包括将液氮储罐实验的最终压力RMS误差降至0.54 kPa。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Reverse-mode gradients of particle simulations with discrete random events and a shared field: beam-beam collisions and an agent-based epidemic](http://arxiv.org/abs/2612.40844v1)
+- **作者:** Yiğitali Karaca
+- **研究目的:** 提出一种针对包含离散随机事件和共享场的粒子模拟的一阶反向模式梯度估计器，以解决自动微分在随机事件处的失效问题。
+- **主要发现:** 该估计器在束束碰撞模拟中比自动微分准确得多，且在基于智能体的流行病模型中，其耦合项贡献了梯度的86-93%，在计算时间和准确性之间取得了优于中心差分法的平衡。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models](http://arxiv.org/abs/2612.40828v1)
+- **作者:** Axel Larsson, Seung Whan Chung, Youngsoo Choi, Sigrid Adriaenssens
+- **研究目的:** 利用不连续Galerkin域分解降阶模型（DGDD-ROM）加速大规模弹性晶格结构的全域行为模拟。
+- **主要发现:** 在四个示例问题中，该方法在1%相对位移误差下实现了数量级的加速，且能泛化到未见过的边界条件和系统级拓扑，同时显著摊销了数据生成和训练成本。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission](http://arxiv.org/abs/2612.40808v1)
+- **作者:** Gianluca Balestra, Sergio Balestrieri, Laura Polimeno, David Maria Tobaldi, Iolena Tarantini, Massimo Cuscunà, Gianluigi Zito, Marco Esposito
+- **研究目的:** 开发基于对称性的分析逆向设计框架，利用连续谱束缚态（BICs）和动量锁定谷发射来实现最大手性辐射工程。
+- **主要发现:** 在单块银元表面中实现了共极辐射幅度和扩展的互补圆辐射区域，通过光谱对齐单层WS$\_2$的A激子，在室温光致发光中产生了局域不对称性接近理论极限2的动量锁定圆发射。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Quantum Geometric Bound in 3D Class-AII Topological Insulators](http://arxiv.org/abs/2612.40804v1)
+- **作者:** Wenyun Wu, Zhongbo Yan
+- **研究目的:** 为三维Class-AII拓扑绝缘体的强 $\mathbb{Z}\_2$ 拓扑建立量子体积下界，弥补现有Kahler和校准几何方法的不足。
+- **主要发现:** 建立了具有两个价带和两个导带的3D Class-AII绝缘体量子体积下界 $\mathcal{V}\_Q\geq(π^2/\sqrt{2})\,ν\_0$，证明了该界可以被饱和，并将其扩展至一类轴子绝缘体。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Continuous twist engineering of moiré photonic bilayers](http://arxiv.org/abs/2612.40801v1)
+- **作者:** Rafael Luque Merino, Nicolò Galizia, Juan J. Alvarez-Serrano, Thomas Pucher, Juan Ramón Deop-Ruano, Alejandro Manjavacas, Álvaro Blanco, Andres Castellanos-Gomez
+- **研究目的:** 引入一个平台，通过原位监测双层光学响应来实现摩尔é光子晶体的连续扭转控制。
+- **主要发现:** 反射光谱揭示了随扭转角度色散、交叉和重组的光学共振景观，动量折叠模型表明摩尔é超晶格充当连续可调的动量耦合器，且近对齐时的响应强烈依赖于注册度，一致于准束缚态。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1)
+- **作者:** Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, Hitoshi Sai, Takumi Oka, Takashi Koida, Manuela Schiek, Akihiro Baba, Sota Kikuchi, Kosei Kushida, Issei Watanabe, Shunsuke Banno, Tomoya Ohashi, Jiro Nishinaga, Jyunya Takashima, Takuji Maekawa, Hitoshi Tampo, Takayuki Nagai, Kota Hanzawa, Hidenori Hiramatsu, Hideo Hosono, Hiroyuki Fujiwara
+- **研究目的:** 报告一个完全自主的闭环AI科学家，利用经验数据库和四维oracle解决光谱椭偏术中的逆问题。
+- **主要发现:** 该AI科学家在118个真实样品上达到了专家级的通过率，将分析时间减半并优于经验较少的人类分析师，证明通过大规模经验可将解决正问题的能力转化为解决其逆问题的能力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Magnetic exchange and moment stability in FeO: Orbital contributions and carrier occupation](http://arxiv.org/abs/2612.40785v1)
+- **作者:** Shiya Chen, Yang Sun, Vladimir Antropov
+- **研究目的:** 计算铁空位引入的孔洞分布如何影响FeO中的磁交换和矩稳定性。
+- **主要发现:** 在Quantum ESPRESSO Wannier模型中，少数自旋$t\_{2g}$态的孔洞在冷却至零电子温度时几乎抵消了$e\_{g}$反铁磁超交换，但没有任何孔洞分布能同时解释测量的交换及其对组成的弱依赖性。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph,cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph, cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A Three-Dimensional Level-Set Framework for Stress-Coupled Thermal Oxidation of Silicon](http://arxiv.org/abs/2612.40772v1)
+- **作者:** Lado Filipovic
+- **研究目的:** 在ViennaPS模拟器中呈现一个应力耦合的硅热氧化模型，在笛卡尔水平集网格上求解氧化剂扩散和力学问题。
+- **主要发现:** 该模型在LOCOS和3D模拟中重现了测量结果，显示氧化物在氮化物岛角下比直边更厚，且自适应时间步长减少了计算步数，GPU模拟速度比集群节点快1.8倍。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [An Event-based Interpretation of the Strain Driven Kovacs Effect in Disordered Materials](http://arxiv.org/abs/2612.40744v1)
+- **作者:** Antoine Faulconnier, Jules Chamoy, Noé Baup, Natan Janke, Muhittin Mungan, Damien Vandembroucq, Audrey Steinberger, Caroline Crauste-Thibierge
+- **研究目的:** 对无序材料中应变驱动的Kovacs效应进行微观力学分析，解释非单调应力松弛现象。
+- **主要发现:** 提出了一个简单的介观弹塑性模型，揭示应变步导致加载方向能量屏障老化和相反方向更新的机制，表明基于事件的模型无需温度或屏障穿越时间即可重现实验观察到的非单调松弛。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Coherence-Induced Entanglement in Ideal Dicke Superradiance](http://arxiv.org/abs/2612.40739v1)
+- **作者:** Stephan Hartmann
+- **研究目的:** 研究理想集体（Dicke）衰变如何从相干乘积制备中生成对纠缠。
+- **主要发现:** 证明了对于任何有限 $N\ge2$ 和激发概率 $0<p<1$，同一动力学过程都会产生对纠缠，且部分转置本征值恰好与横向自旋方差不成比例，数值结果显示峰值对否定性随 $1/N$ 近似下降。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Reciprocity in space- and time-variant materials](http://arxiv.org/abs/2612.40725v1)
+- **作者:** Kees Wapenaar, Joeri Brackenhoff
+- **研究目的:** 推导同时具有空间和时间变性的材料的源-接收器互易关系。
+- **主要发现:** 派生的关系与静止空间变性和均匀时间变性的极限情况一致，为将高级波场方法（如时间反转成像）推广到各向异性时空变化材料奠定了基础。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Low-frequency vortex pairs as topological markers of nonphononic dynamics in amorphous active granular matter](http://arxiv.org/abs/2612.40676v1)
+- **作者:** Cunyuan Jiang
+- **研究目的:** 通过动力学矩阵分解和拓扑缠绕数分析，识别非晶活性颗粒物质中非声子动力学的拓扑标记。
+- **主要发现:** 识别出具有相反缠绕数的低频本征模涡旋对，作为非声子本征模的经验拓扑特征，并发现非晶相中涡旋数衰减更慢，其平均净涡旋数差在长观测时间内接近 $+1$。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](http://arxiv.org/abs/2612.40667v1)
+- **作者:** Rann Shikler, Menahem Krief, Yinon Ashkenazy
+- **研究目的:** 从非应变晶体的单个平衡轨迹中，通过嵌入原子方法（EAM）计算多组分合金的完整弹性张量。
+- **主要发现:** 该估计器对于给定势是精确的，无需应变构型和拟合，计算成本随系统规模线性扩展，在α黄铜中重现了实测的成分和温度趋势，且统计散度远低于实验偏差。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A Quenched Theory of Multi-Overlap Gaps](http://arxiv.org/abs/2612.40596v1)
+- **作者:** Enrico M. Malatesta, Gianmarco Perrupato
+- **研究目的:** 在对称二元感知器中开发多重叠间隙（$m$-OGP）的淬灭理论，以定位其起始点。
+- **主要发现:** 展示了典型解是冻结的，而子群空间表现出随机一阶转变的现象学，预测阈值在有限子群尺寸处达到大 $m$ 极限，且该预测可严格低于退火界限，提供更锐的算法性能基准。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.88">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.88"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission](http://arxiv.org/abs/2612.40593v1)
+- **作者:** Ke Wang, Ruikang Zhai, Qingjun Zhang, Zhibin Wang, Jian Chen, Weirong Chen, Yuxiao Qin
+- **研究目的:** 利用两条根元素数据和实际SAR观测，系统评估LuTan-4（LT-4）准天顶卫星的重复路径干涉能力。
+- **主要发现:** 开发了针对GEO SAR的新型干涉处理算法，显著改善了城市地区的干涉相干性，并在大同和朔州地区的地矿区生成了覆盖约200 km的干涉图，证实了LT-4在监测异常地表形变方面的潜力。
+### [An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module](http://arxiv.org/abs/2612.40572v1)
+- **作者:** Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou, Fang-Hao Hsu, Tien-Yu Chang, Hsin-Piao Lin, Yang-Lang Chang, Shih-Hsuan Yang
+- **研究目的:** 在具有飞行代表性的双INT8深度处理器单元（DPU）的1U立方星遥感仪器处理模块上部署并验证五阶段在轨处理链。
+- **主要发现:** 建立了一套适用于固定操作符加速器的两部分准入测试，并在双核心模块上测量到追踪流水线在DPU占用每帧1/5时间下达到74.07的MOTA跟踪精度和1.74帧/秒的吞吐量。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Linear and Nonlinear Thermal Diffusion in Networks: A Metric Graph Approach](http://arxiv.org/abs/2612.40570v1)
+- **作者:** K. Sabirov, J. Matrasulov, Kh. Matyokubov
+- **研究目的:** 基于度量图上的热方程模型，研究分支系统或网络中的线性和非线性热扩散问题。
+- **主要发现:** 通过度量图非线性热方程的显式解析解计算了温度分布和热流的演化，并发现非线性状态下的热扩散比线性情况更为剧烈。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction](http://arxiv.org/abs/2612.40511v1)
+- **作者:** Hao Wang, Song Hou, Zhaoying Bian, Jianhua Ma, Dong Zeng
+- **研究目的:** 开发一种名为NeuRadon的三阶段神经算子，旨在解决稀疏视图CT重建中几何适应性与学习去伪影之间的挑战。
+- **主要发现:** NeuRadon在保持训练几何一致性的同时，无需微调即可泛化至未见过的DeepLesion扫描几何，将PSNR从38.82提升至44.05 dB，并将RMSE从35.96降低至19.49 HU。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Existence of a Spin-Glass Phase in Ising Spin Glasses with Long-Range Interactions in Arbitrary Dimensions](http://arxiv.org/abs/2612.40486v1)
+- **作者:** Manaka Okuyama, Masayuki Ohzeki
+- **研究目的:** 证明在任意维度 $d\geq1$ 且长程相互作用满足 $d<\alpha<2d$ 的Ising自旋玻璃模型中，低温下存在自旋玻璃相。
+- **主要发现:** 通过受Dyson分析启发的层次化分解方法，证明了该模型在零外场下所有足够低的温度均表现出长程自旋玻璃有序。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding](http://arxiv.org/abs/2612.40480v1)
+- **作者:** Wencheng Zhao, Jiajun Ren, Wei-Hai Fang
+- **研究目的:** 开发一种结合伪模式嵌入和Stinespring膨胀的量子算法，以高效模拟非马尔可夫开放量子动力学。
+- **主要发现:** 该算法无需后选择即可传播扩大系统的Lindblad动力学，且对于固定的系统算符和环境通道数，所需样本数量独立于传播步骤数，实现了非马尔可夫动力学的系统性量子模拟框架。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [PALE: a monolithic phase-field ALE method for capillary breakup, steady flows and global linear stability](http://arxiv.org/abs/2612.40469v1)
+- **作者:** Alfonso Miguel Gañán-Calvo, José María López-Herrera, Miguel Ángel Herrada
+- **研究目的:** 提出一种名为PALE的整体相场任意拉格朗日-欧拉（ALE）方法，结合体积分数法（VOF）和雅可比解析法（JAM）的优点以计算毛细两相流。
+- **主要发现:** PALE方法在液桥断裂和悬挂滴模拟中，界面形状与参考值匹配直至颈半径降至约两个界面厚度，且其全局不稳定射流的稳态主导特征值与JAM方法在2%以内吻合。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Geometry-Consistent Multimodal Abdominal Image Registration with Structural-Prior-Guided Pre-alignment](http://arxiv.org/abs/2612.40438v1)
+- **作者:** Quanhai Bai, Lihui Wang, Kunheng Fan, Qing Lu, Mingzhi Chen
+- **研究目的:** 提出一种两阶段多模态可变形配准框架，利用器官概率图作为结构先验进行刚体预配准，并估计高分辨率残差形变。
+- **主要发现:** 该框架在内部CT-MR腹部数据集和Learn2Reg数据集上实现了更准确的器官及内部病灶配准，并在未重新训练的情况下直接迁移至多个Learn2Reg器官，展示了良好的跨器官泛化能力。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic](http://arxiv.org/abs/2612.40433v1)
+- **作者:** Xiaoyong Zhang, Xiyan Liu, Guoyong Mao
+- **研究目的:** 解决腿式机器人一阶强化学习中通过硬接触事件计算准确梯度的关键挑战，提出DiffTau算法以计算接触事件发生时间及其随状态的变化。
+- **主要发现:** DiffTau生成的跳变矩阵为actor和critic提供精确梯度，在HalfCheetah环境中达到8114的回报，相比PPO减少了99%的误差并仅用12倍更少的样本和35%的时间达到PPO的最终回报。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Stochastic variance reduction methods for bilevel learning in inverse problems](http://arxiv.org/abs/2612.40397v1)
+- **作者:** Andrea Ebener, Mathias Staudigl, Quoc Tran-Dinh, Simon Weißmann
+- **研究目的:** 研究逆问题变分方法中数据驱动的正则化参数选择，提出两种方差缩减零阶近端方法BiLZOSVRG和BiLZOSPIDER。
+- **主要发现:** 对于平滑上层损失，这两种方法在相同的下层求解预算下比调整过的零阶随机梯度法达到更高精度；对于非平滑损失，SVRG变体保留优势，而递归变体则没有。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes](http://arxiv.org/abs/2612.40375v1)
+- **作者:** Jinwon Jun, Kwangmo Yang, Ingyu Woo, Jaesang Lee
+- **研究目的:** 开发单次光谱分解（S3D）方法，通过调节载流子传输层厚度来非侵入性地重建有机发光二极管（OLED）中的发光区（EZ）。
+- **主要发现:** S3D方法在蓝色热激活延迟荧光OLED中通过与传感层法交叉验证其有效性，并在顶发射、串联、红色磷光及窄带OLED中展示了应用潜力，为微腔电致发光器件中的激发态映射提供了非侵入平台。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Non-Equilibrium Generative Mechanics of Earthquake Networks](http://arxiv.org/abs/2612.40323v1)
+- **作者:** Mrinal S. Dursun
+- **研究目的:** 引入离散非平衡生成网络模型 $AS(N,\alpha)$，以捕获构造应力机制并解释地震网络的无标度和小世界拓扑。
+- **主要发现:** 模型参数 $\alpha$ 在均匀随机和纯优先连接之间连续插值，当优先余震占主导（$\alpha < 0.5$）时，网络从标准小世界对数标度转变为超小世界状态，其特征为亚对数路径长度和升高的全局聚类系数。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval](http://arxiv.org/abs/2612.40312v1)
+- **作者:** Aditya Teja Bhimavarapu
+- **研究目的:** 比较四种水印和六种指纹在识别游戏资产版本和源家族方面的表现，特别是在不同分辨率和导出格式下的精确版本检索。
+- **主要发现:** 在128像素WebP 75设置下，PDQ和SSCD能恢复大多数家族但无法恢复精确版本，而原型混合指纹在主要WebP对比中恢复了153/240的版本，略低于其纯指纹版本，且选择性标记未能在主要确认效用上击败等预算随机标记。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Fractal geometries of matter-wave interference in driven atomic collisions](http://arxiv.org/abs/2612.40307v1)
+- **作者:** Yuqi Liu, Tongkang Wang, Zeyuan Wang, Wenlan Chen, Zhendong zhang, Jiazhong Hu
+- **研究目的:** 展示简单的正弦调制如何通过量子干涉产生两种不同的分形几何，并在铯玻色-爱因斯坦凝聚体中实验映射此分形网络。
+- **主要发现:** 周期性驱动将干涉零点和Floquet共振组织成盒计数维度为3/2的层级，其交叉点形成维度为4/3的嵌套分形集，为研究驱动量子物质中分形与量子干涉、简并及拓扑的相互作用提供了见解。
+</section>
+
+<section class="paper-summary" data-categories="physics.atm-clus" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.atm-clus</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits](http://arxiv.org/abs/2612.40218v1)
+- **作者:** Yuya Nishio, Donglai Zhong, Rohith Soman, Jaeyong Ahn, Kyun Kyu Kim, Jeong-kyu Kim, Jerika Chiong, Hao Lyu, Hyukmin Kweon, Myeong-ho Kim, Muhammad Khatib, Jeffrey B. -H. Tok, Srabanti Chowdhury, Boris Murmann, Zhenan Bao
+- **研究目的:** 报告首类在超低功耗亚阈值和射频范围内均能工作的本征可拉伸晶体管和集成电路。
+- **主要发现:** 双栅晶体管架构使晶体管从接触电阻主导转变为沟道电阻主导，实现了110 mV皮瓦特级逻辑、26.3 MHz开关频率的环形振荡器以及截止频率超过536 MHz/1.2 GHz的可拉伸射频晶体管。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Fast Wavefront Sensing using Digital Holography](http://arxiv.org/abs/2612.40190v1)
+- **作者:** Sherman J. Kisner, Casey J. Pellizzari, Dominic A. Flowers, Tyler J. Hardy, Gregery T. Buzzard, Charles A. Bouman
+- **研究目的:** 开发并验证Fast DH-MBIR，一种高吞吐量的数字全息模型基迭代重建算法，用于实时自适应光学中的波前传感。
+- **主要发现:** 通过动态状态初始化、代理函数更新和多流GPU实现，该算法将每次测量所需的期望最大化迭代次数从数百或数千降至一到两次，在NVIDIA RTX 6000 Ada GPU上实现了高达20 kHz的处理速率。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV,physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV, physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Chiral brightness enhancement of circularly polarized luminescence by silicon metasurfaces](http://arxiv.org/abs/2612.40140v1)
+- **作者:** Tom T. C. Sistermans, Artemijs Krimovs, Robert Pal, Alberto G. Curto
+- **研究目的:** 展示非手性硅超表面如何增强手性铕配合物中检测到的手性亮度，以解决圆偏振发光信号弱和偏振对比度低的问题。
+- **主要发现:** 精心设计的结构可使薄膜中手性分子的手性亮度增加5.5倍，通过全Stokes偏振显微术和偏振波形分析识别了来自超表面缺陷的线性偏振伪影，并发现将发射引导至窄角度锥体可避免强外在圆偏振从而隔离固有的分子响应。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Weak pairing from altermagnetic spin fluctuations in compressed MnB$\_4$](http://arxiv.org/abs/2612.40134v1)
+- **作者:** Shiya Chen, Yang Sun, Vladimir Antropov
+- **研究目的:** 估算受压MnB$\_4$中替代磁自旋相互作用的强度，以检验其是否能解释观测到的超导电性。
+- **主要发现:** 计算表明MnB$\_4$的自旋相互作用强度不足以解释其14 K的超导转变温度，仅靠自旋涨落无法解释其超导性，且区中心附近的低能涨落主要处于同相位并反对符号变化的单重态能隙。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-24</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [High-$T\_c$ Superfluidity of Repulsive Multicomponent Fermions in Optical Lattices](http://arxiv.org/abs/2612.40089v1)
+- **作者:** Chan Lin, Qing Sun, Wéi Wú
+- **研究目的:** 介绍一种多组分、对称破坏的 $\mathrm{SU}^\dagger(N)$ 费米-哈伯德模型，通过大库仑 $U$ 下的强配对吸引实现抗排斥费米子的超流性。
+- **主要发现:** 在三维光晶格中，通过 $^{173}$Yb原子实现 $\mathrm{SU}^\dagger(6)$ 模型的协议估计临界温度为 $T\_c\sim 0.1t - 0.2t$，建立了在光晶格中实现高 $T\_c$ 抗排斥费米子超流体的可行途径。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Influence of Spatially Correlated Disorder on Topological Phase Transitions and Edge-State Transport in Two-Dimensional Chern Insulators](http://arxiv.org/abs/2612.40042v1)
+- **作者:** Zoran Milosavljevic
+- **研究目的:** 研究二维Qi-Wu-Zhang陈绝缘体中高斯相关标量无序对拓扑相变和边缘态传输的影响。
+- **主要发现:** 增加相关长度可抑制初始平凡质量附近的无序诱导非平凡Bott指标，但在初始拓扑质量附近可能有利于其保留；在 $40\times20$ 器件中，增加 $\xi/a$ 在某些参数下降低了平均无量纲电导，而在其他参数下则增加了电导，区分了相关增强传输和清洁边缘限制的恢复。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Advanced microwave control of the V2 center in 4H-SiC: multiphoton ladders, Floquet resonances and dark states](http://arxiv.org/abs/2612.40018v1)
+- **作者:** Adalbert Tibiássy, Roland Weiszmüller, László Oroszlány, Viktor Ivády
+- **研究目的:** 系统研究低磁场 regime 下微波驱动的碳化硅 V2 中心的性质，重点关注非传统驱动路径。
+- **主要发现:** 开发了超越旋转波近似的预测数值模拟，识别了由线性塞项驱动的单量子跃迁、由非线性塞项开启的双量子跃迁，以及在高微波功率下发现的多光子驱动机制、零光子Floquet共振和相干布居 trapping。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.other</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Dynamic catalysis is the opposite of kinetic proofreading](http://arxiv.org/abs/2612.39970v1)
+- **作者:** James B Wang, Akshit Goyal, Avi I. Flamholz
+- **研究目的:** 展示微观催化剂如何通过随机、不协调的构象转变进行动态催化，从而提高周转率而不依赖外部振荡驱动。
+- **主要发现:** 动态催化剂通过“无效循环”消耗生物化学能量来提高周转率，但其选择性不能超过平衡限制，这与将能量消耗与改善催化选择性相结合的动态证明读相反。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Inverse design of a nanophotonic atom-cavity interface for photonic entanglement links](http://arxiv.org/abs/2612.39961v1)
+- **作者:** Nathaniel Morrison, Ian Christen, Runjiu Jiang, Makayla Hu, Xujia He, Aziza Suleymanzade, Eric Y. Ma
+- **研究目的:** 通过考虑热扩散、多激发事件和探测器门控等实际因素，利用高自由度逆向设计优化纳米光束腔以增强双光子干涉联锁纠缠协议的性能。
+- **主要发现:** 在可见度目标0.95至0.99之间，逆向设计比手工调谐的传统腔体将光子对产生速率提高23%-34%；在速率目标 $10^{4}$ 至 $10^{5}$ 对/秒之间，将 $1-\bar{V}$ 降低15%-35%。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph,physics.comp-ph,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph, physics.comp-ph, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Autoencoders Unlock Hidden Thermodynamic Structure from Nanodiffraction Images of Amorphous Metals](http://arxiv.org/abs/2612.39916v1)
+- **作者:** Rahul Meena, Wenjiang Huang, Spencer Fajardo, Po-Cheng Kung, Abner Peralta, Suzanne LoTiempo, Katharine Flores, Paul M. Voyles, Michael L. Falk, Michael D. Shields
+- **研究目的:** 开发一种变分自编码器（VAE），将金属玻璃的电子纳米衍射图案压缩到低维潜空间，以提取隐藏的热力学结构信息。
+- **主要发现:** VAE潜空间中的纳米衍射图案根据随冷却速率变化的势能源聚类，且线性回归模型能直接从VAE潜表示预测结构的势能源，而其他结构度量指标不具备相同的预测能力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [A Low Radioactive Background Design Implementation Framework](http://arxiv.org/abs/2612.39909v1)
+- **作者:** John L. Orrell
+- **研究目的:** 提出一个面向过程的低放射性背景仪器设计实施框架，强调将物理目标转化为设计、制造和施工中的定量约束。
+- **主要发现:** 该框架旨在提供实用且可转让的方法论，以设计能够揭示下一代粒子状暗物质搜索和无中子双β衰变中前景的低背景系统。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [The Andreev Singlet-Triplet Qubit](http://arxiv.org/abs/2612.39892v1)
+- **作者:** Markus Plautz, William Samuelson, Martin Leijnse, Jeroen Danon
+- **研究目的:** 提出安第斯单重态-三重态（AST）量子比特，其中两个量子点串联连接在超导引线之间形成约瑟夫森结。
+- **主要发现:** 在自旋-轨道耦合存在下，交叉安第斯反射产生相位依赖的有效场耦合单重态和三重态，AST量子比特可在固定相位差下作为常规单重态-三重态量子比特操作，并利用有效场的电可调性实现选择性双量子比特门控。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries](http://arxiv.org/abs/2612.39805v1)
+- **作者:** Nai Chao Hu
+- **研究目的:** 展示点群对称性如何精确移除数值基态混合简并拓扑扇区的歧义，从而固定环面上的拓扑纠缠熵。
+- **主要发现:** 将单个波函数投影到合适的对称性扇区可固定混合校正，使有效拓扑纠缠熵取由任意子统计决定的普适值；通过比较对称性等价切割可在单一系统尺寸下准确获得混合校正，并通过精确对角化基准测试确认了该方法对有限尺寸效应的稳健性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-23</span>
+</div>
+
+
+</section>
+
+---
+
+## 生成说明
+- 本报告由AI模型自动生成
+- 每篇论文的总结包含研究目的和主要发现
+- 如有错误或遗漏请以原文为准
+</section>
+
 <section class="summary-day" data-summary-date="2026-12-29" markdown="1">
 <header class="summary-day-header"><h2>2026-12-29 研究摘要</h2><a href="summary_20261229_103147.html">打开当日独立页面 →</a></header>
 
@@ -1199,1160 +4369,6 @@ title: ArXiv Summary Daily
 - 本报告由AI模型自动生成
 - 每篇论文的总结包含研究目的和主要发现
 - 如有错误或遗漏请以原文为准
-
-</section>
-
-<section class="summary-day" data-summary-date="2026-12-24" markdown="1">
-<header class="summary-day-header"><h2>2026-12-24 研究摘要</h2><a href="summary_20261224_095611.html">打开当日独立页面 →</a></header>
-
-## 基本信息
-- 生成时间：2026-12-24 17:59:28
-- 使用模型：agnes-2.5-flash
-- 论文数量：87 篇
-
----
-
-## 论文总结
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Bond disorder and vacancies on hyperbolic lattices](http://arxiv.org/abs/2612.39763v1)
-- **作者:** Christopher A. Leong, Bitan Roy
-- **研究目的:** 研究在具有 BDI 对称性的双曲 $\{10, 3\}$ 格点中，引入保持手性对称性的键无序和空位时，密度态 (DOS) 在零能附近的发散行为。
-- **主要发现:** 核多项式方法数值计算显示零能附近的 DOS 发生发散，迹象表明存在类似 Gade 的奇异性，且该现象与过渡标度或渐近标度形式一致。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)
-- **作者:** Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou
-- **研究目的:** 利用 AI 代理团队发现并优化轨道基组，以收紧固氮酶铁钼辅因子 (FeMoCo) 76 轨道模型基态能量的变分上界。
-- **主要发现:** 通过响应压缩方法发现的轨道基组在更小的键维度下实现了新的变分记录，能量比此前最佳结果低 3.333 mHa，且计算效率显著高于已发表的局域轨道方案。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.99">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.99"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [The Edwards-Anderson model in large dimension](http://arxiv.org/abs/2612.39737v1)
-- **作者:** Enzo Marinari, Jean-Christophe Mourrat, Giorgio Parisi
-- **研究目的:** 比较高维离散环面上无外场 Edwards-Anderson 自旋玻璃模型与 Sherrington-Kirkpatrick (SK) 模型的自由能。
-- **主要发现:** 证明对于 $D \ge 3$ 的维数，两个模型的自由能之差由 $(\frac{3}{2} + 6 β^2) \sqrt{\log D/D}$ 统一限制；对于度为 $z$ 的有限顶点传递图，差值由 $(\frac{3}{2} + 4 β^2) \, z^{-1/5}$ 限制。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Small polaron challenges in first-principles diagrammatic Monte Carlo](http://arxiv.org/abs/2612.39730v1)
-- **作者:** Moritz K. A. Baumgarten, Hamlin Wu, Joonho Lee
-- **研究目的:** 解决第一性原理图解蒙特卡罗 (FEP-DMC) 在处理强耦合小极子时出现的符号问题和收敛性问题，通过推导投影振幅的求和规则并引入新的参考态方法。
-- **主要发现:** 提出了 D2-DMC 方法，它围绕位移声子真空展开，缓解了符号问题并提高了计算效率，准确计算了 LiF 中穴极子的结合能为 $-1.94(1)$ eV。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$\_2$ and CuInS$\_2$](http://arxiv.org/abs/2612.39718v1)
-- **作者:** Jorge Serrano, Sandeep Kumar, Andrés Hidalgo, Ludger Wirtz
-- **研究目的:** 从区折叠 (zone-folding) 角度理解 CuInSe$\_2$ 和 CuInS$\_2$ 中黄铜矿 (CH) 相与 CuAu (CA) 相之间拉曼光谱差异的物理起源。
-- **主要发现:** 证明拉曼活性 $A\_1$ 模源自闪锌矿母体 (ZnSe, ZnS) 的区边界声子折叠，其频率差异主要源于阴离子的原子拉曼张量变化，并成功预测了 Ga 端成员更大的 CH-CA 频率间隔。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Anisotropic vortex pinning and depinning dynamics in nematic superconductors with columnar defects](http://arxiv.org/abs/2612.39714v1)
-- **作者:** F. Castillo Menegotto, V. I. Bekeris, G. Pasquini, G. S. Lozano
-- **研究目的:** 在适用于向列超导体的时变 Ginzburg-Landau (TDGL) 框架内，研究椭圆形涡旋与柱状缺陷之间的钉扎和去钉扎动力学及其各向异性特征。
-- **主要发现:** 量化了涡旋运动中的相互作用力，确定了去钉扎临界电流密度 $J\_c$ 和 Labusch 系数 $α\_L$ 的各向异性，并展示了向列-超导耦合导致的依赖各向异性的幂律涡旋轨迹。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Surface spin currents and the magnetoelectric effect](http://arxiv.org/abs/2612.39711v1)
-- **作者:** Pavel A. Andreev, V. Khvoshchinskaya
-- **研究目的:** 通过考虑额外的相对论效应，推广由自旋电流产生极化的自旋电流模型。
-- **主要发现:** 发现磁离子浓度梯度会产生一项新的贡献，该机制在表面或大缺陷附近（静态）及纵向声子传播时（动态）显著，可形成表面自旋电流或沿介观缺陷圆圈的自旋电流，从而产生电偶极矩。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Classical Simulation of Quantum Annealing via Coherent Cores](http://arxiv.org/abs/2612.39709v1)
-- **作者:** Federico Tomás B. Pérez, Pablo Bermejo, M. Cerezo
-- **研究目的:** 利用相干核模拟 (CCS) 方法研究 D-Wave Advantage2 处理器上实现的无序量子 Ising 磁体的动力学，以评估模拟量子退火的经典可行性。
-- **主要发现:** CCS 在笔记本电脑上即可高效运行，比之前的张量网络技术快达 184 倍，且其预测结果比 D-Wave 的测量结果更接近高保真度参考计算，表明 CCS 是模拟量子退火的有前景框架。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.88">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.88"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Polydispersity sets the yield threshold as activity carries it from glass to jamming](http://arxiv.org/abs/2612.39700v1)
-- **作者:** Amir Shee, Haicen Yue
-- **研究目的:** 探究在活性布朗混合物中，尺寸分布 (多分散性) 与活性如何共同决定材料从玻璃态到堵塞态的流变学行为。
-- **主要发现:** 尺寸分布主要通过非热堵塞密度影响屈服应力，而活性将屈服阈值从热玻璃转变推至非热堵塞点之外，并在 Péclet 数 $\mathrm{Pe}\_c \approx 4$ 处发生交叉，该行为可由微笼能量理论解释。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.99">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.99"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning](http://arxiv.org/abs/2612.39695v1)
-- **作者:** Ziyao Su, Johnny Eschbach, Enam A. Chowdhury
-- **研究目的:** 应用机器学习和多物理场仿真优化混合脉冲压缩光栅的几何结构，以平衡衍射效率 (DE) 与激光诱导损伤阈值 (LIDT) 之间的权衡。
-- **主要发现:** 优化揭示了 DE 和 LIDT 之间的 Pareto 前沿，对于 Xu 架构，LIDT 提高了 38%；对于 Guan 架构，在保持 LIDT 的同时将高效率带宽增加了 27%。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Clogging-free particle separation in a deterministic lateral displacement device](http://arxiv.org/abs/2612.39684v1)
-- **作者:** Vyacheslav R. Misko, Wim De Malsche, Marianne Fillet, Elahe Naghdi
-- **研究目的:** 通过修改确定性横向位移 (DLD) 装置中的柱设计，解决高浓度和高流速下颗粒堵塞导致分离效率降低的问题。
-- **主要发现:** 提出了一种修改的 DLD 柱阵列模型，通过数值求解朗之万运动方程证明该方法在保持高分辨率的同时显著降低了堵塞风险。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.96">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.96"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Complexity of Real-Time Quantum Impurity Dynamics](http://arxiv.org/abs/2612.39674v1)
-- **作者:** Aaron Trowbridge
-- **研究目的:** 确定量子杂质模型实时关联函数计算的经典复杂性边界，并开发相应的算法。
-- **主要发现:** 证明了对于关联热态中的实时关联函数，存在一个 $2^{O(\log^2((t+β)/δ))}$ 时间的算法，而对于时间无关哈密顿量的平衡格林函数，即使是单轨道 Anderson 模型也是 BQP-完全 的。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.94">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.94"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [The equilibrium shapes of drops on weakly curved fibers](http://arxiv.org/abs/2612.39673v1)
-- **作者:** Katie Wu, J. Pedro de Souza, Sanjay Kumar Keshava, Hemish Thakkar, Joshua Shaevitz, Sabine Petry, Howard A. Stone
-- **研究目的:** 研究弱弯曲纤维上桶状液滴的平衡形状和能量学，利用摄动分析预测液滴形状。
-- **主要发现:** 分析表明液滴向纤维曲率中心偏转，伴随有利的负表面能变化，且曲率效应主要由保角角关于纤维轴的一个模捕获，结果可用于被动液体传输和弹性质毛细变形等问题。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.75">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.75"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Coherence thresholding and normalization in the identification of one-dimensional KPZ scaling](http://arxiv.org/abs/2612.39672v1)
-- **作者:** Simon Widmann, Simon Betzold, Christian G. Mayer, Johannes Düreth, Siddhartha Dam, Sebastian Klembt, Sven Höfling
-- **研究目的:** 考察相干阈值化和多归一化对一维极子凝聚体中识别 Kardar-Parisi-Zhang (KPZ) 标度的影响。
-- **主要发现:** 发现通过选择特定的相干阈值并乘以常数 $\kappa$，即使时空高斯模型也能产生看似 KPZ 的标度塌缩，表明已发表的数据并不提供 KPZ 动力学的明确证据。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials](http://arxiv.org/abs/2612.39666v1)
-- **作者:** Henrie L. Küppers, Bernhard Putzer, Mathias S. Scheurer
-- **研究目的:** 系统研究由两种不同材料构成的莫尔超晶格的平带机会，包括任意扭转角和不同能带结构，并对平带机制进行分类。
-- **主要发现:** 区分了能量平带和几何平带两种机制，证明几何平带由晶格几何决定且可伴随非平凡量子几何，并识别了多种候选材料组合用于探索这些奇异平带莫尔系统。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Monopole Spin Current and Supercritical Spin Seebeck Effect in Spin Ice](http://arxiv.org/abs/2612.39662v1)
-- **作者:** Enze Lv, Yuan Gao, Wei Li
-- **研究目的:** 开发一种精确的多体方法来计算自旋冰中自旋塞贝克响应，以解析磁单极子分数化激发对自旋电流的贡献。
-- **主要发现:** 该方法重现了 Dy$\_2$Ti$\_2$O$\_7$ 实验中的双峰结构，预测在临界端点以上自旋电流呈现超临界标度，并揭示了由 3D Ising 指数控制的 Widom 线幂律行为。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [Universal multi-time correlations in non-conventional fluctuating hydrodynamics](http://arxiv.org/abs/2612.39659v1)
-- **作者:** Arnau Lira-Solanilla, Leonardo Biagetti, Michael Knap, Silvia Pappalardi
-- **研究目的:** 直接从涨落流体力学推导非常规流体力学系统中时间有序多时间关联函数的普适衰减行为。
-- **主要发现:** 确定了守恒多极矩系统（如偶极和四极守恒）中局部电荷时间有序多时间累积量的普适衰减规律及三点关联函数的完整标度函数，并用自动机电路进行了验证。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Cooling the doped Hubbard model with fermionic tensor networks](http://arxiv.org/abs/2612.39653v1)
-- **作者:** Taige Wang
-- **研究目的:** 结合费米投影纠缠对态 (fPEPS) 和单层蒙特卡罗采样，研究掺杂 Hubbard 模型在低温下的基态和热态性质。
-- **主要发现:** fPEPS METTS 能够平滑冷却至 $T/t=1/16$，在 $U/t=8$ 时形成反相条纹，且局部 $d$ 波配对关联在条纹处峰值最高，低温下短程自旋-电荷关联发展而未出现扩展条纹有序。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](http://arxiv.org/abs/2612.39644v1)
-- **作者:** Vijay Vaiyadurai, Shrihari Sankarasubramanian
-- **研究目的:** 开发一种在宽温度范围 ($-40^\circ\mathrm{C}$ 至 $+80^\circ\mathrm{C}$) 内稳定工作的 Ag/AgCl 参考电极，用于极端环境和太空应用。
-- **主要发现:** Ag/AgCl \| 5.49 M LiCl 参考电极在全温度范围内表现出稳定和可重现的性能，其开路电位显示出理想的 Nernst 响应 ($\sim$60 mV/pH)，理论值与实验值高度一致。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Full Phase Space Unfolding with Reweighting Adversarial Networks](http://arxiv.org/abs/2612.39643v1)
-- **作者:** Umar Sohail Qureshi, Benjamin Nachman, Jesse Thaler
-- **研究目的:** 引入 OmniRAN，将重加权对抗网络 (RAN) 方法扩展至全相空间，以实现高维粒子物理观测量的无直方图展开。
-- **主要发现:** OmniRAN 在多种基准测试中匹配或超越了最先进方法的准确性，同时减少了计算开销，且其截面残差误差与基于分类器的方法系统性去相关，为全相空间测量提供了有力补充。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.96">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.96"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Disorder-driven emergence of spin glass states in ZnFe$\_{2}$O$\_{4}$ particles](http://arxiv.org/abs/2612.39641v1)
-- **作者:** M. Viswanathan, D. Venkateswarlu, F. Stromberg, J. Landers, W. Keune, H. Wende, P. S. Anil Kumar
-- **研究目的:** 研究纳米晶 ZnFe$\_{2}$O$\_{4}$ 中无序如何驱动自旋玻璃态的出现，并分析其与微晶形式在磁有序行为上的差异。
-- **主要发现:** $H/T$ 标度分析和 AC 磁化率测量确认纳米晶样本表现出自旋玻璃行为而非超顺磁性，Mössbauer 光谱研究佐证了自旋倾斜和阳离子分布与自旋玻璃行为涌现之间的联系。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration](http://arxiv.org/abs/2612.39621v1)
-- **作者:** Chenyu Wang, Xuanyu Zhou, Luke Suter, Zubaida Younus, Quanxi Jia, Matthias Muehle, Jung-Hun Seo
-- **研究目的:** 通过逐步刻蚀自由态多晶金刚石 (PCD) 膜的成核侧，研究其对暴露晶粒结构和异质界面电学性能的影响。
-- **主要发现:** 刻蚀 5 分钟后，晶粒尺寸接近生长表面水平，方块电阻保持相当而接触电阻减半；基于刻蚀 PCD 膜的 Si/PCD 异质结表现出更高的电流和更弱的频率色散，证明了该方案在高质量异质集成中的实用性。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Enhanced Fluorescence using 2D hBN-Photonic Crystals for Single-Molecule Detection](http://arxiv.org/abs/2612.39614v1)
-- **作者:** Isabelle Block, Daria Orekhova, Lucas Norder, Kenji Watanabe, Takashi Taniguchi, Richard A. Norte, Sabina Caneva
-- **研究目的:** 集成光子晶体 (PhC) 和六方氮化硼 (hBN) 叠层，构建混合光子平台以增强水溶液中单个生物分子的荧光信号。
-- **主要发现:** 该平台实现了 3-6 倍的荧光增强，单个薄片上最高可达 10 倍，hBN 提供了超平坦、非荧光且非猝灭的表面，使 DNA 分子能在保持横向移动性的同时吸附，适用于大尺度单分子研究。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.97">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.97"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](http://arxiv.org/abs/2612.39561v1)
-- **作者:** Muhittin Mungan, Damien Vandembroucq
-- **研究目的:** 研究非晶固体弹性塑性模型在剪切应变加载变化下的应力松弛，特别是与 Kovacs 效应相关的非单调行为。
-- **主要发现:** 应变加载变化引发的热雪崩触发了塑性事件，并改变局部加载条件，这种共演化编码了变形历史的记忆，体现了定向老化 (directed aging) 的特征。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.93">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.93"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Wilson Loops of the Paramagnetic Velocity in Density Functional Theory](http://arxiv.org/abs/2612.39552v1)
-- **作者:** Stefano Pittalis, Jacques K. Desmarais
-- **研究目的:** 证明实空间拓扑（威尔逊环）进入电流密度泛函理论中的交换-关联 (xc) 能量，并建立精确的规范不变表示。
-- **主要发现:** 密度和完整的威尔逊环族决定了参数电流，在阿哈罗诺夫-博姆气体中，半通量下的交换能低于零通量，但相关性能抵消这一减少，使 xc 能量在半通量处更高；威尔逊环可替代涡旋实现自洽计算。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Subsystem $\mathbb{Z}\_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](http://arxiv.org/abs/2612.39546v1)
-- **作者:** Jing-Hao Jin, Jin Chen, Qiang Jia
-- **研究目的:** 构造具有 $\mathbb Z\_N$ 行和列对称性的 $(2+1)$d 时钟模型的 Fradkin-Kadanoff 映射，并研究由此产生的 Kramers-Wannier 对偶及非可逆缺陷。
-- **主要发现:** 推导了非可逆算符和缺陷的融合规则，分析了格点模型的对偶自对偶性，并指出在特定拓扑场论中，Kramers-Wannier 对偶改变了对称性边界，而 Fradkin-Kadanoff 边界态再现了晶格配分函数关系。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A relativistic origin of chirality](http://arxiv.org/abs/2612.39542v1)
-- **作者:** Yilin Han, Chaoxi Cui, Zhi-Ming Yu, Yugui Yao
-- **研究目的:** 展示自旋-轨道耦合（一种相对论相互作用）如何在晶体结构和自旋构型均非手性的共线磁体中诱导电子手性。
-- **主要发现:** 识别了 27 种允许相对论手性的共线自旋点群，首原理计算揭示了 CaFeO$\_2$ 中的固有相对论手性以及 PtMnSb 中通过旋转磁化反转手性的能力，高通量筛选发现超过 400 种候选材料。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.88">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.88"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [A straw tracker for the FCC-ee experiments](http://arxiv.org/abs/2612.39533v1)
-- **作者:** Can Suslu
-- **研究目的:** 开发适用于 FCC-ee 实验的薄壁秸秆探测器，以结合精确动量测量、粒子识别和低物质预算。
-- **主要发现:** 模拟和测试束/宇宙射线测量结果证明了秸秆探测器在动量分辨率、簇计数性能及快速低噪声读出电子学方面的潜力，作为 FCC-ee 实验的竞争性选项。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.94">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.94"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays](http://arxiv.org/abs/2612.39514v1)
-- **作者:** Trideb Shit, Sebabrata Mukherjee
-- **研究目的:** 在飞秒激光刻写的方波光波导晶格中实现 Harper-Hofstadter 模型，并通过合成磁通生成拓扑边缘态。
-- **主要发现:** 通过圆形弯曲波导轨迹和周期性折射率调制产生复值耦合，实现了每格点 $\pi/2$ 的合成磁通，并利用相位可调输入态调节并成像两个不同准能隙中反向传播的拓扑边缘态。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity](http://arxiv.org/abs/2612.39495v1)
-- **作者:** Katrina Howard, Zuhawn Sung, Wieslawa Dziedzic-Misiewicz, Young-Kee Kim, Daniel Bafia
-- **研究目的:** 结合射频测量和材料表征，确定控制低剩余电阻率 (RRR) 铌 SRF 腔体磁通排出效率的材料参数。
-- **主要发现:** 发现 $\Delta\kappa$ 钉扎强度的降低与晶格应变和晶向偏差减少相关；1200 $^{\circ}$C 退火使低 RRR 腔体实现完全磁通排出并降低剩余电阻，同时保持低 BCS 电阻和机械强度。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](http://arxiv.org/abs/2612.39471v1)
-- **作者:** Andrea Mattioni, Jake Iles-Smith, Ahsan Nazir, Nicholas F. Chilton
-- **研究目的:** 开发基于 Padé 展开的时间无关四阶 (TCL4) 量子主方程，以实现分子自旋弛豫动力学的从头算模拟。
-- **主要发现:** 该方法首次实现了数千振动模式耦合的复杂分子自旋的 TCL4 模拟，恢复了单声子和双声子动力学的竞争，预测的基态退相干速率比基于 Fermi 黄金规则的估算更慢且温度依赖性不同。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.93">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.93"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Magnetic texture enables cooperative switching in multicore nanoparticles for magnetic particle imaging](http://arxiv.org/abs/2612.39468v1)
-- **作者:** Jonathan G. Coldstream, Andrey A. Kuznetsov, Deniz Mostarac, Carlos M. Rinaldi-Ramos, Sofia S. Kantorovich
-- **研究目的:** 研究多核纳米颗粒中的磁织构（晶粒易轴共享取向）如何增强其作为协作开关的性能，用于磁粒子成像。
-- **主要发现:** 平行织构提高了磁化率并产生双峰微分磁化率，交流场中响应峰值更高且更窄；在模拟中，织构将所需场梯度减半以提高图像精度。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.70">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.70"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [When Image-Optimal Measurements Discard Physics: Separation and Optimal Coded Exposures](http://arxiv.org/abs/2612.39460v1)
-- **作者:** João F. C. Mota, Shubham Saxena, Filipe Vilela
-- **研究目的:** 分析图像最优测量在测量物理参数时丢失 Fisher 信息的原因，并设计最优编码曝光策略。
-- **主要发现:** 图像最优测量保留的空间频率与参数信息所在区域不匹配；最佳编码是二进制掩模，能根据响应选择像素和时间，比视频帧和图像最优编码保留更多的单参数信息。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.97">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.97"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [A Chip-Scale Quantum-Anchored Laser Powered by a MEMS Microcell](http://arxiv.org/abs/2612.39437v1)
-- **作者:** Suyang Wei, Zheng Xiao, Xiaomin Qin, Bowei An, Shuo Jia, Jifeng Qu, Wengao Lu, Wei Wang, Tiantian Shi, Jingbiao Chen
-- **研究目的:** 演示一种由微机电系统 (MEMS) 微细胞驱动的芯片级量子锚定激光器，实现与原子跃迁频率对齐。
-- **主要发现:** 该激光器通过亚 1 mL 的法拉第反常色散光学滤波器自主对齐铯 D$\_2$ 线，作为紧凑型光学频率标准本振时，达到了 $2.30\times10^{-13}/\sqrtτ$ 的先进频率稳定性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb$\_{1-x}$Sn$\_x$Se](http://arxiv.org/abs/2612.39436v1)
-- **作者:** Seokjin Bae, Arjun Raghavan, Miles Knudtson, Rajeshkumar Ulaganathan, Raman Sankar, Vidya Madhavan
-- **研究目的:** 使用超快扫描隧道显微镜 (USTM) 研究拓扑晶态绝缘体 Pb$\_{1-x}$Sn$\_x$Se 边缘模式对近红外光响应的原子尺度可视化。
-- **主要发现:** 在非平凡相 (x=0.3) 的台阶边缘观察到皮秒内衰减的边缘增强瞬态电流，而在平凡相中完全消失，表明该效应与边缘态存在相关，机制可能源于体到界面的光激载流子扩散。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,cond-mat.soft,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, cond-mat.soft, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting](http://arxiv.org/abs/2612.39421v1)
-- **作者:** River B. Carson, W. Cade Reinberger, Hantao Li, James Fang, Reilly P. Lynch, Thomas J. Ugras, Kam C. Ng, Steven J. Weinstein, Richard D. Robinson
-- **研究目的:** 开发预测模型以控制弯液面引导沉积过程中纤维魔法尺寸团簇的手性形成。
-- **主要发现:** 建立了连接沉积膜几何手性与纤维取向、流体涡量和沉积速率的定量关系，设计出的修改刀片涂布几何产生了面积达 70 mm$^2$ 的单手性畴，g 因子高达 0.15。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [Topological Phase Slips Destroy Long-Range Order in a XY Model with Phase-Conserved Noise](http://arxiv.org/abs/2612.39385v1)
-- **作者:** Zhu-Qin Li, Yu-Qiang Ma, Qun-Li Lei
-- **研究目的:** 研究由波动 Dzyaloshinskii-Moriya (DM) 相互作用引起的相位守恒噪声驱动的两维 XY 模型中长程有序 (LRO) 的稳定性。
-- **主要发现:** 尽管线性理论预测 LRO 稳定，但热力学极限下任意非零噪声强度均无 LRO；涡旋包围晶格位点产生 $2π$ 相位滑移，诱导非守恒噪声和方向扩散，导致 BKT 转变和准长程序。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.99">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.99"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Symplectic Kernel Polynomial Method for Large Polaritonic Systems](http://arxiv.org/abs/2612.39368v1)
-- **作者:** Tuan H. Nguyen, Kaihong Sun, Enes Suyabatmaz, Raphael F. Ribeiro
-- **研究目的:** 引入辛核多项式方法 (Symp-KPM) 以高效计算大型二次玻色子系统的光子极化激元谱学观测量。
-- **主要发现:** Symp-KPM 结合非均匀快速傅里叶变换实现了准线性计算成本和线性内存扩展，在 35 分钟内解决了 60 万个振动模式与 60 万个光子模式耦合系统的光子极化激元带解析。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Josephson Spin Resonance: dc Detection of Single-Spin Coherence Driven by the ac Josephson Effect](http://arxiv.org/abs/2612.39365v1)
-- **作者:** Tomás M. Sintes-Pineda, Christian R. Ast, Juan Carlos Cuevas
-- **研究目的:** 预测超导隧道结中单自旋吸收交流约瑟夫森场产生直流信号（约瑟夫源自旋共振，JSR）的现象。
-- **主要发现:** 当交流约瑟夫森频率匹配自旋跃迁频率时，库珀对隧穿驱动自旋相干性并将约瑟夫森电流整流为直流信号，其峰值宽度和高度分别由自旋相干时间 $T\_2$ 和拉比频率决定。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](http://arxiv.org/abs/2612.39362v1)
-- **作者:** Francisco A. Delesma, Moritz Leucke, Patrick Rinke, Dorothea Golze
-- **研究目的:** 开发一种低扩展性的随机相位近似 (RPA) 实现方法，应用于有限大体系，特别是共价有机框架 (COF)。
-- **主要发现:** 基于时空方法和实空间幺正分解 (RI-RS) 的实现方法在大于 1000 原子的体系中确认了 $\mathcal{O}(N^3)$ 扩展性，强扩展可达 $\sim$50,000 CPU 核心，并为 COF-1 的双层模型提供了低扩展 RPA 参考能量。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Measuring chirality and chiral domains in superconductors by diode effects](http://arxiv.org/abs/2612.39361v1)
-- **作者:** Ziyang Ding, Quanxin Hu, Guoliang Guo, Hong Ding, Noah F. Q. Yuan
-- **研究目的:** 提议使用约瑟夫二极管效应作为探测多能带超导体中自发时间反演对称性破缺（手性）的相位敏感探针。
-- **主要发现:** 多能带凝聚中不同能带库珀对隧穿过程的干涉产生二极管效应，由于二极管效率在手性畴壁两侧反号，扫描尖端测量可映射手性畴结构。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Optimal Josephson diode effect due to thermal fluctuations](http://arxiv.org/abs/2612.39350v1)
-- **作者:** Ziyang Ding, Noah F. Q. Yuan
-- **研究目的:** 理论研究约瑟夫二极管效应的温度依赖性及其由热涨落引起的非单调行为。
-- **主要发现:** 热涨落导致二极管效率在低温增强而在高温受抑，在中间温度出现最优效率，该行为与材料无关，并提出了基于铁基超导体和非对称 SQUID 的实验候选方案。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials](http://arxiv.org/abs/2612.39340v1)
-- **作者:** Kim Q. Tran, Kalyan Nandigama, Thoi V. Duong, Naheen Ibn Akbar, Tien-Dat Hoang, Nandika Anne Dsouza, Golden Kumar, H. Nguyen-Xuan
-- **研究目的:** 提出一个基于有限元分析 (FEA) 的统一均质化框架，用于计算立方对称生物灵感三次周期最小曲面 (TPMS) 元材料的等效属性。
-- **主要发现:** 该框架生成了包含 2,600 个均质化案例的公共数据库，并推导了杨氏模量、剪切模量和泊松比关于相对密度和母材泊松比的闭式公式，误差小于 0.7%。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Photon-correlation nanoscopy with multicore fibre bundles](http://arxiv.org/abs/2612.39338v1)
-- **作者:** Ayo Fadahunsi, Oliver Kirkpatrick, Qiang Sun, Shuo Li, Bill Moran, Allison N. Kealy, Andrew D. Greentree
-- **研究目的:** 研究多芯光纤成像中分配探测器给额外纤芯还是现有纤芯上的 Hanbury Brown and Twiss (HBT) 测量的权衡。
-- **主要发现:** 对于两个未分辨单光子发射体，将光纤束从 7 芯增加到 19 芯阈值探测器可将几何平均定位宽度减少约 56-60%，而增加 HBT 探测器带来的额外收益较小 (1.7-5.0%)。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset](http://arxiv.org/abs/2612.39286v1)
-- **作者:** Zhuoyu Wu, Wenhui Ou, Qinchen Wu, Mingze Sun, Pei-Sze Tan, Wenqi Fang, Raphaël C. -W. Phan
-- **研究目的:** 提出 MEPVA 框架，将静态息肉图像-掩膜对转换为掩膜一致的短伪视频片段，以解决内镜息肉分割模型在视频风格故障上的泛化问题。
-- **主要发现:** 在 Kvasir-SEG 上训练并在外部基准零样本评估，MEPVA 将退化集 Dice 分数从 0.652 提高至 0.725，且在数据稀缺情况下依然有效，无需增加测试时参数或计算成本。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection](http://arxiv.org/abs/2612.39259v1)
-- **作者:** Yusuf Talha Başak, Mehmet Ozan Ünal, Metin Ertaş, İsa Yıldırım
-- **研究目的:** 开发 VICTRE-Paired 数据集，提供不同剂量水平的乳腺断层合成 (DBT) 投影数据及对应的全剂量参考图像，用于低剂量重建和去噪方法研究。
-- **主要发现:** 该数据集包含 2,993 个虚拟乳房模型的 50%、25% 和 10% 剂量模拟投影及全剂量参考体积，为开发比较常规、监督及自监督 DBT 重建方法提供了公共框架。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis](http://arxiv.org/abs/2612.39244v1)
-- **作者:** Fanbo Gao, Huichao Liu, Yilun Liu, Yan Chen
-- **研究目的:** 提出 Buckling-PIKAN，一种基于可训练正弦边函数的能量基 Kolmogorov-Arnold 网络，用于后屈曲分析。
-- **主要发现:** Buckling-PIKAN 在 45 次运行中检测首模屈曲起点的误差小于 0.625%，在代表性路径上的载荷与有限元误差小于 0.10%，并能解析二维和三维结构中的多种屈曲形态。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Luttinger's theorem and bipolaron phase separation in the adiabatic Holstein model](http://arxiv.org/abs/2612.39216v1)
-- **作者:** Matheus de Sousa
-- **研究目的:** 研究当强电子-声子耦合形成双极子时，剩余电子形成的费米表面与 Luttinger 定理的关系，以及 Holstein 模型选择的结构。
-- **主要发现:** 低密度二维 Holstein 模型的最低状态是费米液体与绝缘双极子晶体或密集液滴之间的相分离，Luttinger 计数在每个相中均满足；声子频率 $\omega\_0=0.1t$ 时双极子晶体中的缺陷运动极慢。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Atomic-scale alignment with optical Fisher information routers](http://arxiv.org/abs/2612.39203v1)
-- **作者:** Lipeng Wan, Zhuang Ye, Benquan Wang, Maximilian Weimar, Ziyang Chen, Daomu Zhao, Stefan Rotter, Yijie Shen, Tianbao Yu
-- **研究目的:** 演示使用双层纳米标记物（衍射层和硅纳米散射体）实现原子尺度光学对准计量。
-- **主要发现:** 层间光学相互作用将相对偏移编码到信息丰富的通道中，通过捕获路由的 Fisher 信息响应，实验实现了 72 pm（玻尔半径量级）的硬件级对准误差，推动了 3D 纳米集成向原子尺度发展。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Scaling Properties of Fisher Information in COVID-19 Time Series](http://arxiv.org/abs/2612.39168v1)
-- **作者:** Hrvoje Stefancic, Heriberto Cabezas
-- **研究目的:** 利用公开的 COVID-19 时间序列计算 Fisher 信息，探究其标度特性以揭示复杂系统动力学的普适性。
-- **主要发现:** 世界及多个国家的 Fisher 信息被积分的累积概率分布显示出显著的数学形式相似性，均包含指数在 -0.2 到 -0.3 之间的幂律段。
-以下是为您生成的37篇论文总结：
-
-### [Propagation of correlations in quantum magnets at infinite temperature](http://arxiv.org/abs/2612.39142v1)
-- **作者:** Timo Gräßer, Matthias Ernst, Götz S. Uhrig
-- **研究目的:** 介绍一种基于局部自能和Mori-Zwanzig形式主义扩展的局部自旋动力学平均场理论（spinDMFT），以高效计算无限温度下自旋相关性的传播。
-- **主要发现:** 该方法能高效计算高维海森堡顺磁体的动态结构因子和扩散常数，并在CaF$\_2$中成功计算了核磁共振谱和自旋扩散，与实验数据高度吻合。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.other,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.other, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Cavity-enhanced optical spectroscopy of magnon dynamic in YIG-film-based Fabry-Pérot cavities](http://arxiv.org/abs/2612.39114v1)
-- **作者:** Junming Wu, Maximo Dipreta, Nathaniel Atticus Irwin, Bo-Rung Chen, Zhixin Zhang, Shihao Zhou, Andrew Christy, Yin Lyu, Brandon M. Stone, Frank Tsui, Rene Lopez, James F. Cahoon, Axel Hoffmann, Christopher P. Anderson, Valentine Novosad, Wei Zhang, Yi Li
-- **研究目的:** 在基于钇铁石榴石（YIG）薄膜的法布里-佩罗腔中演示腔增强光学光谱学，以研究由微波驱动的马格诺激发引起的动态光偏振调制。
-- **主要发现:** 观察到腔共振频率随外加磁场调节的马格诺共振诱导的光偏振动态调制，以及正交光偏振腔共振之间最大约5 GHz的交替频率分裂，确立了薄膜平台在腔光学马格诺学中的应用潜力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Fast multi-GPU time integration for finite-difference and finite-element micromagnetics: stray-field extrapolation and a matrix-free implicit solver in JAX](http://arxiv.org/abs/2612.39112v1)
-- **作者:** Dieter Suess, Robert Kraft, Florian Bruckner, Claas Abert
-- **研究目的:** 提出两种基于JAX框架的GPU微磁学时间积分方法，包括显式积分中的杂散场线性外推和隐式积分中的无矩阵求解器。
-- **主要发现:** 显式后端将杂散场计算次数从每步7次减少到1次，比mumax3快2.5倍；隐式后端在处理刚性问题时比显式更快，结合块雅可比预条件子后，滞回扫描速度比mumax3快32倍，且可扩展至$10^9$个单元。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems](http://arxiv.org/abs/2612.39075v1)
-- **作者:** Yu-Li Lee, Yu-Wen Lee
-- **研究目的:** 利用多分量Ginzburg-Landau理论研究巡游多轨道系统中均匀铁磁序与轨道交错交替磁序之间的非线性竞争机制。
-- **主要发现:** 混合四次耦合决定了两种磁序是互斥还是共存，二次响应判据不足以确定热力学稳定相，非线性耦合在确定磁结构和相变中起关键作用。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design](http://arxiv.org/abs/2612.39015v1)
-- **作者:** Marcel König, Franziska S. -C. Lissel, Kristian Kersting, Michael A. Kraus, Dominik L. Michels
-- **研究目的:** 开发FoME框架，利用多个大语言模型专家协同优化分子太阳能热能存储中光开关的多目标量子化学性质。
-- **主要发现:** 迭代微调使专有和开源模型的中位激发屏障分别提高2.95和5.65 kcal/mol，FoME能在数据稀缺且评估昂贵的情况下生成多样化的候选分子并粗略引导帕累托前沿。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Simultaneous Parameter Estimation and Unbinned Unfolding without Iterating](http://arxiv.org/abs/2612.38980v1)
-- **作者:** Umar Sohail Qureshi, Benjamin Nachman, Ayodele Ore, Tilman Plehn
-- **研究目的:** 探索一种基于非迭代解缠方法的互补策略，实现粒子水平分布和探测器响应参数的同时估计。
-- **主要发现:** 引入的Profile RAN和Profile AUSSIE将噪声参数作为可训练变量与分布联合优化，在探测器响应错误指定时相比固定响应方法有显著改进，扩展了高维截面测量的方法工具包。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Structural transmutations in liquid-crystal colloids under an external electric field](http://arxiv.org/abs/2612.38948v1)
-- **作者:** A. Rebesh, B. Lev
-- **研究目的:** 理论研究生成外部电场下分散在液晶中的固体胶体颗粒的行为及其新结构的形成。
-- **主要发现:** 外部电场在颗粒中诱导偶极矩，导致在各向同性相中形成三维晶体结构，在向列相中形成细胞状或链状结构，提出了描述这一非平凡集体行为的简单理论模型。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Effect of Relaxation Time on Nonlinear Energy Absorption During FLASH-Like Deposition](http://arxiv.org/abs/2612.38904v1)
-- **作者:** Bo-Rong Lin
-- **研究目的:** 通过引入能量弛豫扩展最小扩散-吸收模型，研究FLASH放疗中延迟材料响应如何影响能量沉积过程中的空间能量分布。
-- **主要发现:** 弛豫时间显著改变能量传输，在阈值依赖的Sigmoid模型中增加弛豫时间通常降低相对能量减少，而在非单调的指数峰值模型中，中等弛豫时间通过防止快速过冲产生最高的相对能量减少。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [JaxPeakFit : Accelerated Multi-Peak Fitting with JAX](http://arxiv.org/abs/2612.38894v1)
-- **作者:** Eric Freiermuth, Carlo Seppi, Francesco Boschetto, Peter Wahl, Philippe C. Cattin, Ferda Canbaz
-- **研究目的:** 介绍基于JAX自动微分和Adam优化器的JaxPeakFit，以加速一维数据上的多峰拟合过程。
-- **主要发现:** 与lmfit等基准相比，JaxPeakFit在保持可比精度的同时具有更高的稳定性，并在CPU和GPU上运行时间大幅缩短，100个峰的谱图拟合在1秒内完成，支持实时拟合。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Ab initio study of collective dynamics in molten CuCl](http://arxiv.org/abs/2612.38893v1)
-- **作者:** T. Bryk, A. P. Seitsonen
-- **研究目的:** 通过从头算模拟分析773 K下熔融CuCl的集体动力学性质，比较不同交换关联近似对静态和动态特性的影响。
-- **主要发现:** 泛梯度近似PBE显示电子态密度中几乎消失的带隙，而混合泛函HSE06产生约0.2 eV的小带隙，两种近似下声学支和光学支色散的对比揭示了交换关联效应的重要性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier](http://arxiv.org/abs/2612.38855v1)
-- **作者:** Chuan Zhong, Winnie N. Ye, Frédéric Grillot, Frank H. Peters, Alina Karabchevsky, Nicolás Abadía
-- **研究目的:** 首次研究利用量子点作为光子移相器活性介质的可行性，对比非故意掺杂（NID）和p型掺杂势垒的InAs/In(Ga)As量子点电折色效应性能。
-- **主要发现:** p型掺杂势垒样品结合量子限制斯塔克效应和载流子耗尽效应，在O波段低吸收区域使有效折射率变化增加2.2倍至6.8倍，最大$\Delta n\_{eff}$约为$1.7 \times 10^{-4}$，且在波长大于1340 nm时品质因数（FoM）提高2.2倍以上。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,cond-mat.mtrl-sci,cond-mat.other,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, cond-mat.mtrl-sci, cond-mat.other, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [On polynomial mappings and spectral measures supported on multiple disjoint intervals: operator growth and adiabatic gauge potential](http://arxiv.org/abs/2612.38839v1)
-- **作者:** Ankit Gill, Kunal Pal, Kuntal Pal
-- **研究目的:** 利用多项式映射理论计算并关联一类算子的兰绍斯系数（算子增长）与绝热气规范势范数，针对本征态对哈密顿量微扰的敏感度。
-- **主要发现:** 在具有间隙闭合相变的一参数局部随机矩阵模型中，兰绍斯系数的交错闭合和绝热气规范势范数的发散分别捕捉了谱中的相变，展示了两者在描述算子增长和规范势上的对应关系。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [How Much of Nature Is Outside Our Equation? A Relative Complexity Measure and a Decision Map for Open-Equation Simulation, Neural Residual Correction, and an Explicit Error Term](http://arxiv.org/abs/2612.38822v1)
-- **作者:** Soegianto Soelistiono
-- **研究目的:** 定义相对复杂度度量 $K\_{RANN} = \sqrt{A^2 + D^2}$，以分析自然现象中多少部分在所选开放方程之外，并建立决策地图以选择模拟策略。
-- **主要发现:** $K\_{RANN}$ 与最大李雅普诺夫指数等混沌指标相关，且依赖于所选方程、时间跨度和数据协议；在自由落体到弹跳骰子的案例中，该方法能明确区分仅需方程、需方程加神经网络或存在可预测性极限的情形。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Superconducting CISS effect: Hidden nonreciprocity in chiral ferromagnet/superconductor junctions](http://arxiv.org/abs/2612.38788v1)
-- **作者:** Andreas Costa, Jaroslav Fabian
-- **研究目的:** 识别超导体终端如何打破双端导体中的互易性约束，从而在环向铁磁体/超导体结中产生隐藏的互向不对称性（CISS效应）。
-- **主要发现:** 当电子、空穴和准粒子三个“隐藏”通道均开启时，结的导数可在磁化强度和偏压上表现为奇函数，尤其在超导体能隙边缘附近最显著，且该效应要求自旋轨道场与交换场非共线。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Overview of GPU kernel splitting developments in MadGraph](http://arxiv.org/abs/2612.38741v1)
-- **作者:** Andrea Valassi
-- **研究目的:** 概述MadGraph事件生成器中CUDACPP插件的三个额外“内核拆分”增强功能：螺旋度流、BLAS颜色求和和费曼图拆分。
-- **主要发现:** 这些增强功能通过数据并行方法加速领头阶矩阵元计算，提升了GPU和向量CPU上的性能，并具有更广泛的通用背景意义。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](http://arxiv.org/abs/2612.38734v1)
-- **作者:** Lukas Wittmann
-- **研究目的:** 提出Hermite密度网格Ewald（HDME）方法，一种基于高斯基组的全电子分子静电学方案，旨在线性标度下快速计算库仑矩阵。
-- **主要发现:** HDME-J使大系统的四中心积分库仑矩阵计算成为可能，RI-HDME-J在超过24个原子时比密度拟合和多重展开方法快1-2个数量级，内存和时间线性扩展至50万原子。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph,cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph, cond-mat.mtrl-sci, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A comparative study of the three-band Emery and one-band Hubbard models for cuprates](http://arxiv.org/abs/2612.38677v1)
-- **作者:** Ping Xu, Xiaodong Wang, Shao-Hang Shi, Hui-Ke Jin, Kun Jiang, Zi-Xiang Li, Mingpu Qin
-- **研究目的:** 通过DMRG和DQMC方法直接比较二维三能带Emery模型和单能带Hubbard模型的基态性质及有限温度谱函数。
-- **主要发现:** 两个模型在空穴和电子掺杂区域均表现出定性一致的电荷、自旋和配对关联，包括部分填充条纹序和Neel反铁磁关联，证实了它们在低能物理上的相似性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A low-precision method for chemical kinetics of combustion simulations on GPUs](http://arxiv.org/abs/2612.38612v1)
-- **作者:** Surya Neelakandan, Aswin Kumar Arumugam, Manikandan Nishanth Muthukumaran, Surya Datta Sudhakar, Subhajit Safui, Ramsatish Kaluri, Konduri Aditya
-- **研究目的:** 开发一种低精度化学动力学框架，利用FP16执行超过80%的浮点运算以减少数据移动并提高GPU吞吐率。
-- **主要发现:** 通过动态缩放策略，该方法在氢、乙烯和正庚烷机制中保持高精度（最大偏差<1%或几K），在NVIDIA A100上比FP64快2.13倍，比FP32快1.67倍。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Holographic Casimir Energy: An Area Formula and O(N) Correspondence](http://arxiv.org/abs/2612.38569v1)
-- **作者:** Rong-Xin Miao
-- **研究目的:** 探索Casimir能量在AdS/CFT对应中的面积公式，并证明最小张力AdS/BCFT与弱耦合O(N)模型的对应关系。
-- **主要发现:** Casimir能量可从AdS/CFT中的超曲面面积导出，两个对偶理论产生相同的归一化对数配分函数，且在最小张力极限下满足强次加性，暗示星形物体间的吸引力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Surface participation of superconducting circuits from two capacitance calculations](http://arxiv.org/abs/2612.38566v1)
-- **作者:** Joseph Yaker, Nicolas Dirnegger
-- **研究目的:** 通过电容对金属边缘微小位移的敏感度推断超导电路中的表面参与比，避免直接解析纳米级特征。
-- **主要发现:** 通过扩展和收缩金属图案各约1微米进行两次电容计算，预测的金属-基底参与比与边界元计算结果误差在4%以内，方法仅需约一分钟，且可用于预测过蚀刻引起的频率偏移。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A low-storage compact finite volume method on unstructured grids with ensemble Kalman inversion-based optimization](http://arxiv.org/abs/2612.38513v1)
-- **作者:** Yanqing Shi, Qian Wang
-- **研究目的:** 提出一种低存储变分有限体积（VFV）方法用于非结构化网格上的可压缩流，并使用集合卡尔曼逆运算（EKI）优化导数权重。
-- **主要发现:** 三维六面体网格上重构矩阵存储减少多达$85.7\%$，优化后的VFV方法在准确性和计算成本之间取得比参考方案更佳的平衡，且无额外计算开销。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Spectral optimization of variational reconstruction weights for viscous vortex transport on triangular meshes](http://arxiv.org/abs/2612.38509v1)
-- **作者:** Chong-Bo Zhou
-- **研究目的:** 通过横向频谱分析推导有限时间目标函数，联合优化三角形网格上粘性涡旋传输的变分重构权重。
-- **主要发现:** 优化后的权重使线性化动量误差相对于谱权重和Taylor权重分别减少超过27.5%和30.5%，在非线性紧凑涡旋比较中中位数误差减少达48.22%和54.56%。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Imagining: Text-Only Training for Streaming Omni-Modal Interaction](http://arxiv.org/abs/2612.38500v1)
-- **作者:** Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen, Dongchao Yang, Ziyue Jiang, Qize Yang, Hangrui Hu, Yunfei Chu, Qiuqiang Kong
-- **研究目的:** 提出Imagining方法，仅使用文本数据训练流式全模态交互模型（SOIM），使其学会在长间隔保持沉默并主动响应。
-- **主要发现:** 通过36,000个纯文本对话微调Qwen3-Omni的语言组件，所得模型在六个基准中的五个上优于四个开源SOIM。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Spin-wave-driven skyrmions in $d$-wave altermagnets](http://arxiv.org/abs/2612.38471v1)
-- **作者:** Minghao Cong, Nicolai Timon Bechler, Jilei Chen, Haiming Yu, Sai Li, Jan Masell, Weisheng Zhao
-- **研究目的:** 研究$d$-波交替磁体中自旋波驱动的斯格明子动力学，特别是各向异性磁刚度对两个磁亚晶格马格诺的影响。
-- **主要发现:** 马格诺线性动量转移的不平衡导致横向斯格明子运动，偏转角度随到马格诺源的距离线性变化并可在补偿点反向，为基于位置信息的低功耗自旋电子器件提供了基础。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.dis-nn,cond-mat.mtrl-sci,cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.dis-nn, cond-mat.mtrl-sci, cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Rate-Enabled Access to Restabilized States through Sequential Bifurcations](http://arxiv.org/abs/2612.38384v1)
-- **作者:** Weicheng Huang, Michael Gomez, Mingchao Liu
-- **研究目的:** 证明在通过两个顺序分岔失去并重获稳定性的系统中，有限速率加载可以绕过准静态加载的限制，访问再稳定状态。
-- **主要发现:** 超过临界加载速率时，系统在扰动显著增长前穿过不稳定区间，临界缺陷幅值随加载速率的倒数呈指数依赖，该策略可用于设计通过加载幅值和速率编程不同状态的功能机械系统。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Joint neural operator for efficient geothermal forecasting and inference under uncertainty](http://arxiv.org/abs/2612.38372v1)
-- **作者:** Yulong Liu, Jonah Botvinick-Greenhouse, Yunan Yang, Chloé Arson
-- **研究目的:** 引入GeoUNO神经算子，在不确定性下进行联合温度-压力预测、推理和设计，以支持地热开发。
-- **主要发现:** GeoUNO在10年轨迹中实现了最低的均方根误差（温度0.336 K，压力0.432 MPa），结合局部渗透率测量和观测数据可将压力预测误差降低97%，温度降低45%。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats](http://arxiv.org/abs/2612.38326v1)
-- **作者:** Haruki Fukuda, Tadashi Hosoya
-- **研究目的:** 提出4D-CTBakeGS，将4D CT数据转换为共享固定位置的高斯泼溅集合，仅重新烘焙属性以支持连续播放。
-- **主要发现:** 共享泼溅集合在前景PSNR上损失最多0.14 dB，通过利用子单元格运动矩和无阴影烘焙颜色修正，在宽视图和切割视图中分别提高1.7 dB和7.3 dB，转换10个相位仅需3-4分钟。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps](http://arxiv.org/abs/2612.38267v1)
-- **作者:** Yi-Fan Zheng, Jin-Ming Cui, Yun-Feng Huang, Chuan-Feng Li, Guang-Can Guo
-- **研究目的:** 设计一种紧凑的中空圆柱形射频谐振器，用于低温离子阱，通过热隔离减少射频诱导加热对捕获区的影响。
-- **主要发现:** 该谐振器在5 K附近加载品质因数从室温的199增加至848（无负载）或677（有电容负载），有效热隔离使阱级温度仅升高1.48 K，证明其适用于低温环境。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Electromagnetic Sensing of Soil Moisture and Salinity for Precision Agriculture: A Review of Principles, Models, Sensors, and Future Directions](http://arxiv.org/abs/2612.38253v1)
-- **作者:** Javad Jafaryahya, Rasool Keshavarz, Taro Kikuchi, David W. Lamb, Negin Shariati
-- **研究目的:** 综述基于土壤介电常数和电导率的电磁原位测量方法在精准农业中用于测量土壤水分和盐分的原则、模型和传感器。
-- **主要发现:** 这些非破坏性技术提供快速可靠的测量，但模型精度受温度影响，未来方向是开发准确、多参数且可田间部署的土壤传感系统。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Monolithic 2-$\mu$m Distributed Feedback Laser Based on a Phase-Shift-Engineered Waveguide Bragg Grating in Fluoride Glass](http://arxiv.org/abs/2612.38179v1)
-- **作者:** T Toney Fernandez, Jeswin Jacob, Ori Henderson-Sapir, Dale E Otten, Heike Ebendorff-Heidepriem, David Lancaster
-- **研究目的:** 演示在Ho$^{3+}$掺杂氟化物玻璃中基于相位移动工程设计波导布拉格光栅的单片分布式反馈（DFB）激光器。
-- **主要发现:** 3$\pi$相位移动器件实现单频2-$\mu$m激光，阈值约65 mW，最大输出功率37 mW，通过扫描法布里-佩罗干涉仪验证了单频操作。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.other" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Universality and Equivalence Classes in Machine Learning Dynamics](http://arxiv.org/abs/2612.38108v1)
-- **作者:** Chan Li, Nigel Goldenfeld
-- **研究目的:** 分析非线性随机特征模型的有效动态配分函数，建立动态对应状态定律并揭示临界普适性在机器学习动力学中的层级结构。
-- **主要发现:** 具有相同无量纲控制参数的不同学习系统遵循相同的约化动态轨迹，而在双下降转变附近，随机特征模型和各向同性线性回归属于同一临界普适类，具有相同的临界指数。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Bound states, resonances and scattering phase shifts in real-time quantum simulations](http://arxiv.org/abs/2612.38001v1)
-- **作者:** Peng Guo, Anto Shibu
-- **研究目的:** 探索在实时量子模拟中利用积分关联函数方法提取束缚态、共振和散射相移的成本和可行性。
-- **主要发现:** 采用$1+1$D费米子场论模型，讨论了从含2%随机噪声的合成数据中提取散射相移、束缚态和共振峰数值技术的有效性和限制。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-22" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-22</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Solar photovoltaic modules as optical sensors for lightning detection](http://arxiv.org/abs/2612.37816v1)
-- **作者:** Rafael Barmak, Hannes Kohlmann, Hamidreza Karami, Mario Paolone, Davide Pavanello, Dongshuai Li, Wolfgang Schulz, Francesco Mondada, Marcos Rubinstein, Farhad Rachidi
-- **研究目的:** 演示常规太阳能光伏（PV）模块可作为闪电光学探测器的可行性，利用全球光伏基础设施作为分布式行星尺度闪电感测阵列。
-- **主要发现:** 单晶硅PV模块对约100 $\mu$s的光学瞬态响应灵敏，能区分闪电的快速和慢速组分，并解析标记持续电流的M组分脉冲，这些脉冲是野火点火的关键机制。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-22" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-22</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Fast Machine Learning for Science: A Community Vision](http://arxiv.org/abs/2612.37467v2)
-- **作者:** Javier Duarte, Ryan Kastner, Thea Aarrestad, et al.
-- **研究目的:** 基于第七届快速机器学习科学会议的贡献，展望5-10年内快速机器学习在科学实验中的应用愿景和挑战。
-- **主要发现:** 领域正从粒子物理扩展到聚变能、量子计算等领域，焦点从快速推理转向自适应闭环科学仪器，提出了在高效算法、硬件、传感器智能等方面的共享里程碑。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det,physics.data-an" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-22" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det, physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-22</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond](http://arxiv.org/abs/2612.39480v1)
-- **作者:** L. Shoen, L. Lewis, J. Remy, Y. Tong, R. Vidrio, J. T. Choy, L. R. Cao
-- **研究目的:** 研究中子辐照下富氮金刚石中氮-空位（NV）中心的形成及其光致发光（PL）响应，用于被动中子注量传感。
-- **主要发现:** PL响应随中子注量呈幂律依赖，两个辐照位置的拟合指数分别为0.315和1.075，EPR测量证实NV$^{-}$浓度随中子注量线性增加，PL强度的变化与位移产生计算一致。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,physics.app-ph,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, physics.app-ph, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-21</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Closed-Form Physics-Based Estimation of Galactic Cosmic Ray-Induced Single-Event Latchup Rates in Digital Electronics](http://arxiv.org/abs/2612.35565v1)
-- **作者:** G. I. Zebrev, N. N. Samotaev, R. G. Useinov, A. A. Mateiko, G. A. Mashentsev, A. S. Rodin
-- **研究目的:** 提出一种基于物理的解析方法，用于闭式估算数字CMOS集成电路在银河宇宙线重子辐照下的单事件闩锁（SEL）速率。
-- **主要发现:** 通过角度平均和功率律LET近似，获得了轨道SEL速率的闭式估计，并引入有效SEL截面作为仅由电路特征决定的参数，将器件敏感度与外部辐射环境解耦。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-21</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Precision Measurements of the Firn Refractive Index Profile at Radio Frequencies near Summit Station, Greenland](http://arxiv.org/abs/2612.34360v1)
-- **作者:** S. Agarwal, J. A. Aguilar, N. Alden, et al.
-- **研究目的:** 使用新颖的邻孔天线对共降法，精确测量格陵兰岛Summit Station附近冰芯（firn）的折射率剖面，无需依赖密度数据。
-- **主要发现:** 测定了不同信号极化和不同地点的折射率剖面，推导出包含不确定性的参数化模型，并发现折射率与冰芯密度在$200\,\mathrm{kg\,m^{-3}}$至$917\,\mathrm{kg\,m^{-3}}$之间存在小的但显著的偏离线性关系。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-21" markdown="1">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-21</span>
-</div>
-
-
-</section>
-
----
-
-## 生成说明
-- 本报告由AI模型自动生成
-- 每篇论文的总结包含研究目的和主要发现
-- 如有错误或遗漏请以原文为准
 </section>
 
 <section class="summary-day" data-summary-date="2026-12-23" markdown="1">
@@ -3521,1014 +5537,6 @@ title: ArXiv Summary Daily
 - 如有错误或遗漏请以原文为准
 </section>
 
-<section class="summary-day" data-summary-date="2026-12-25" markdown="1">
-<header class="summary-day-header"><h2>2026-12-25 研究摘要</h2><a href="summary_20261225_095845.html">打开当日独立页面 →</a></header>
-
-## 基本信息
-- 生成时间：2026-12-25 18:00:50
-- 使用模型：agnes-2.5-flash
-- 论文数量：76 篇
-
----
-
-## 论文总结
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Nonlinearity-induced active cooling](http://arxiv.org/abs/2612.41444v1)
-- **作者:** Ruicheng Bao, Yijia Cheng, Jing-Bo Zeng, Mengkai Feng, Zhonghuai Hou
-- **研究目的:** 探讨自驱动浴中探针的温度行为，特别是非线性力如何改变通常预期的加热效应。
-- **主要发现:** 证明了非线性力结合固定结构破坏平移对称性时，活动浴可以通过相同接触面泵出热量，实现无反馈的自主主动冷却，将探针保持在溶剂温度以下。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy](http://arxiv.org/abs/2612.41426v1)
-- **作者:** Ekaterina Vlasiuk, Alex Gomez-Salvador, Eugene Demler
-- **研究目的:** 利用二维光谱技术分离并探测Higgs模式向赝Goldstone粒子对共振衰变的通道。
-- **主要发现:** 展示了通过特征的重相位回波隔离该衰变通道的方法，并证明该方案可通过回波峰的不对称性区分Higgs衰变与其他展宽机制，从而获取模式间的耦合强度。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Continuous Symmetry Breaking and Multi-partite Entanglement Witness](http://arxiv.org/abs/2612.41417v1)
-- **作者:** Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
-- **研究目的:** 研究自发打破连续对称性基态中量子费雪信息（QFI）的性质及其与Goldstone模色散的关系。
-- **主要发现:** 推导了QFI的严格下界并将其与Goldstone模色散直接关联，展示了一种系统化寻找最大化归一化QFI的局域观测量方法，并讨论了其在有序量子材料光谱实验及量子处理器中的应用潜力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](http://arxiv.org/abs/2612.41411v1)
-- **作者:** Po-Shen Hsin, Ryohei Kobayashi, Guanyu Zhu
-- **研究目的:** 通过上同调运算和拓扑学发展量子低密度奇偶校验（qLDPC）码中常深度逻辑门（非Clifford门）的分类方法。
-- **主要发现:** 提出了一种基于对称积码的方案，使得在单个码块上的常深度电路能够实现Clifford层级中第 $k+1$ 级对角门，从而生成完整的对角Clifford层级，并展示了其在 $T$、$CS$ 和 $CCZ$ 门上的具体参数。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian](http://arxiv.org/abs/2612.41373v1)
-- **作者:** Alexander Seidel, Xiang Tang
-- **研究目的:** 引入旁观者振荡子形式化方法来解决分数量子霍尔父哈密顿量（特别是玻色子Moore-Read态）的光谱间隙问题。
-- **主要发现:** 利用多体波函数的排列对称性建立光谱间隙的下界，在平面上及大球面上以三粒子间隙为单位获得 $2/15$ 的下界，并讨论了该不等式对Moore-Read态屏蔽效应及非阿贝尔编织统计的启示。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Complete photonic band gap in silica glass](http://arxiv.org/abs/2612.41370v1)
-- **作者:** Hyoseok Park
-- **研究目的:** 计算二氧化硅玻璃光子晶体中的完全光子带隙，以探索实现低折射率完全带隙的可能性。
-- **主要发现:** 在折射率为1.444的二氧化硅和空气组成的光子晶体中计算出0.31%频率范围的完全带隙，并表明在弱对比度下，带隙宽度最多为对比度的平方量级。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra](http://arxiv.org/abs/2612.41360v1)
-- **作者:** Andrea Bianchi, Julien Bloino
-- **研究目的:** 建立一个统一的时间依赖框架，以便在谐和近似下高效模拟线性和非线性振动电子光谱。
-- **主要发现:** 提出了开源包ARIES，通过解析核贡献并使用高斯生成函数，无需推导特定响应表达式即可模拟多种光谱（如OPA、RR、CARS、SRS、2DES），在保留所有振动模式的情况下对不同光谱实验进行了统一验证。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,physics.chem-ph,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, physics.chem-ph, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids](http://arxiv.org/abs/2612.41319v1)
-- **作者:** Sai Srivatsa Kumar Ganugapati, George K. Herring, Laurel Kroo
-- **研究目的:** 引入一种实验方法，通过透明锥形界面在转剪流变仪中同时探测复杂流体在大幅值变形和高应变率下的多尺度结构演化及总主应力响应。
-- **主要发现:** 展示了该流变光学仪器可以避免高应变率下胶体溶液中的介观样本突变，并能定量关联聚合物溶液的光学响应与力响应，从而量化半稀释聚异丁烯中随时间演化的纳米级构象变化（线圈-拉伸转变）。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra](http://arxiv.org/abs/2612.41313v1)
-- **作者:** Louis Sharma, Olivier Parcollet, Michel Ferrero
-- **研究目的:** 实现二维Hubbard模型原子极限附近的Metzner强耦合展开，并在热力学极限下获得巨势和格林函数的级数系数。
-- **主要发现:** 在 $U/t=8$ 时，定密度重求和至12阶可重现数值链簇展开的状态方程；该方法还允许提取实轴谱函数，并在高温下验证了双粒子关联函数（如电导率）与有限温度Lanczos方法的一致性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models](http://arxiv.org/abs/2612.41290v1)
-- **作者:** Luiz Eduardo F. C. Lopes, Giovanni Micaroni, Pedro Henrique Machado Zanineli, Marcelo Archanjo, Bruno Focassio, Gabriel R. Schleder
-- **研究目的:** 引入基于大语言模型（LLM）的框架，将文献中报道的傅里叶变换红外（FTIR）光谱知识转化为结构化、可追溯的信息。
-- **主要发现:** 从7907篇开放获取PDF中提取了65,595个数值FTIR观测值，建立了针对碳基纳米材料的结构化数据库，并提供公共网页界面供研究人员比较实验光谱与文献分配，为基于证据的光谱解释提供可扩展基础。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes](http://arxiv.org/abs/2612.41289v1)
-- **作者:** Md Majharul Islam, Aireen Amir Jalal, Priyam Saha, Kevin Chen, Zakia Sultana, Abu Shahir Md Khalid Hasan, Peter Reid Wilson, Homer A. Mantooth
-- **研究目的:** 开发一种基于表面势的解析模型，以容纳碳化硅（SiC）MOS电容中的各种非理想效应。
-- **主要发现:** 该模型阐明了界面态密度、固定氧化物电荷、终端阻抗和少子产生寿命对电容-电压（C-V）特性的影响，并开发了交互式可视化工具以辅助SiC MOS器件的分析、设计和优化。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [A hidden stage of magnetic recovery revealed by the transition profile](http://arxiv.org/abs/2612.41281v1)
-- **作者:** Danilo Comini, Omar Abdul-Aziz, Paul H. M. van Loosdrecht, Hamoon Hedayat
-- **研究目的:** 通过在不同泵浦-探针延迟下扫描温度，时间分辨地研究范德华反铁磁体FePSe$\_3$中有序相从光激发中恢复的过程。
-- **主要发现:** 发现过渡边缘在纳秒尺度上虽然幅度恢复但保持展宽，直到微秒尺度才变尖锐，这种持续展宽是锯齿状反铁磁畴墙抑制有序的特征，揭示了单温度测量中隐藏的马磁恢复阶段。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer](http://arxiv.org/abs/2612.41265v1)
-- **作者:** Armando Genco, Charles J. Sayers, David A. Ruiz-Tijerina, Alessandro Baserga, Charalambos Louca, Xuerong Hu, Daniel J. Gillard, Astrid Weston, Matthew J. Hamer, Kenji Watanabe, Takashi Taniguchi, Daniel Wolverson, Roman Gorbachev, Giulio Cerullo, Alexander I. Tartakovskii, Stefano Dal Conte
-- **研究目的:** 利用宽带瞬态反射光谱研究摩尔é异双层结构中高能摩尔é混合激子对超快响应的调制机制。
-- **主要发现:** 观察到由层呼吸模（LBM）引起的相干振荡调制混合层间激子信号达25%，并揭示了层内和层间激子分支相反方向的能量移动，证实了相干层间晶格运动与激子混合之间的微观联系，暗示了全光学控制摩尔é激子的途径。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](http://arxiv.org/abs/2612.41232v1)
-- **作者:** Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov
-- **研究目的:** 利用由11个原子级线图神经网络组成的集成模型筛选Alexandria数据库，以发现具有优良综合性能的新型二阶非线性光学（NLO）晶体。
-- **主要发现:** 构建了预测系数对带隙的Pareto前沿，确认了23种从未研究过SHG响应的结构（如Na2HfWN4、Be(GaS2)2等）是有前景的中红外和紫外NLO材料，并通过第一性原理计算验证了其带隙和双折射等关键参数。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Classical and quantum feature maps as implicit integrators for non-global logarithms](http://arxiv.org/abs/2612.41224v1)
-- **作者:** Tariq Mahmooda, Aftab Ahmadb, Alfredo Raya, HassabAlla M. A. Mahmoud
-- **研究目的:** 展示物理感知神经网络和变分量子电路在求解非全局对数重整化方程时，实际上充当了隐式Runge-Kutta方法。
-- **主要发现:** 证明了当特征固定且读出由最小二乘法拟合时，这些网络隐式地实现了Runge-Kutta方法，且基于阶条件设计的电路可显著改进测量精度，同时揭示了时间网格细化无效的原因及恢复一致性的条件。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Exact realization of all seven fundamental localization spectra in quasiperiodic lattices](http://arxiv.org/abs/2612.41185v1)
-- **作者:** Yudong Wei, Bing-chen Yao, Xiong-jun Liu
-- **研究目的:** 提出一种可精确求解的一维多频准周期（QP）晶格模型，以统一实现所有七种基本局域化谱。
-- **主要发现:** 通过重正化群分析揭示了非平凡量子干涉效应，并建立了一个指标变换，连接了三种纯谱和四种混合谱的参数区域，给出了所有七种谱及其移动边界的精确相图，为准周期局域化提供了统一的精确求解框架。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Axicon ray transfer matrices](http://arxiv.org/abs/2612.41184v1)
-- **作者:** Lukas Leczek, JÖrg Schmiedmayer, Rugway Wu
-- **研究目的:** 推导更精确的轴锥透镜光线传递矩阵。
-- **主要发现:** 通过直接比较光线追踪结果和精确解析计算，展示了新矩阵相比之前矩阵的改进。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell](http://arxiv.org/abs/2612.41179v1)
-- **作者:** Hanglong Wu, Prabhat K. Jandhyala, Paul A. Miller, Andrzej Żak, Yeji Kim, Polina Anikeeva, Stas Dogel, Frances M. Ross
-- **研究目的:** 描述并演示一种“半开放”气体池设计，使透射电子显微镜（TEM）能在接近大气压的压力下进行二级电子（SE）和STEM成像。
-- **主要发现:** 该设计在样品位置实现了比显微镜柱远场压力高五个数量级的增强，观察到了赤铁矿还原和磁铁矿氧化中仅在低压下不发生的现象，扩展了压力范围以重现更接近真实世界条件的转化过程。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography](http://arxiv.org/abs/2612.41174v1)
-- **作者:** Fabian Drexel, Maren Frederike Stumpf, Xiufeng Yang, Louca Malerba, Somesh Mehra, Sebastian Ziegelmayer, Daniel Rueckert, Lisa Adams, Keno Bressem
-- **研究目的:** 引入CT-JEM目标，通过由CT采集物理定义的视图对，在标记级别对齐扫描，以改善3D CT编码器对局灶性发现的表征。
-- **主要发现:** 在142,326个公开CT体素上的预训练结果显示，CT-JEM在腹部标记级别（器官Dice和病灶AP）和扫描级别（宏观AUPRC及外部胸部迁移）上均优于对比方法，证明了获取物理定义的视图差异提供了主要学习信号。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric](http://arxiv.org/abs/2612.41167v1)
-- **作者:** Edoardo M. Zatterin, Stéphane Labat, Dong Jik Kim, Catherine Dubourdieu, Olivier Thomas, Tobias U. Schülli, Thomas W. Cornelius
-- **研究目的:** 利用高分辨率扫描X射线衍射显微术成像周期极化一致LiNbO3晶体中铁电畴及畴墙附近的应变场。
-- **主要发现:** 获得了空间分辨的应变张量和旋转张量分量，可视化了畴墙附近约250 nm范围内的晶格变形，并表明非均匀应变场源自缺陷堆积和内部畴墙结构引起的局域充电及内部电场。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Mesoscopic irreversible thermodynamics: Microscopic foundations, macroscopic correspondence, and tests of coherent dynamics](http://arxiv.org/abs/2612.41166v1)
-- **作者:** Giorgio Sonnino
-- **研究目的:** 探究介观不可逆热力学中规范对易关系和无维度量化系数的微观基础、物理解释及实验后果。
-- **主要发现:** 在特定条件下实现了规范代数，确定了材料依赖系数 $\beta\_T$，展示了相干熵速率算子的校准动能性质，并通过非线性能带中的干涉相位提供了对提出的闭合方案的定量测试。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Flip-chip hybridisation at 25 um-pitch using ENIG bumping and anisotropic conductive films](http://arxiv.org/abs/2612.41161v1)
-- **作者:** Ahmet Lale, Giovanni Calderini, Dominik Dannheim, Moritz Lauser, Yahya Khwaira, Mateus Vicente Barreto Pinto, Bianca Raciti, Eushra Shaheen, Neil Wood
-- **研究目的:** 开发结合无电镍化学镀金（ENIG）凸块和异性导电膜（ACF）的倒装混合工艺，用于25 μm间距的单芯片应用。
-- **主要发现:** 展示了在石英基底测试芯片上的工艺实现，通过优化凸块高度匹配ACF厚度，评估了互联良率，并证明了ENIG-ACF互联在CERN质子辐照下的高剂量稳定性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Ubiquitous domain-wall magnetization in altermagnets](http://arxiv.org/abs/2612.41159v1)
-- **作者:** Jannik Gondolf, Mercè Roig, Andreas Kreisel, Daniel F. Agterberg, Brian M. Andersen
-- **研究目的:** 结合自洽微观计算和无拟合参数的Ginzburg-Landau理论，研究d波交替磁体（altermagnets）畴壁中的磁化行为。
-- **主要发现:** 证明了d波交替磁体的畴壁普遍带有净磁矩：(100)壁由非相对论耦合产生旋转平面内的磁矩，而(110)壁由相对论起源且法向于平面的磁矩产生，这为检测和控制中心磁畴提供了途径。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Lattice-preserving polarization rotation in $β''$-In$\_2$Se$\_3$ under electric field and interlayer sliding](http://arxiv.org/abs/2612.41092v1)
-- **作者:** Rong-Hao Shi
-- **研究目的:** 利用密度泛函理论和分子动力学研究铁电 $β''$-In$\_2$Se$\_3$ 在电场或层间滑动驱动下，极化旋转与晶格损伤之间的先后顺序。
-- **主要发现:** 发现在无缺陷晶体中，极化旋转先于晶格损伤发生，且在驱动强度达到改变极化的水平时，In晶格保持有序，中心Se原子的移动导致极化旋转而晶格完整。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?](http://arxiv.org/abs/2612.41083v1)
-- **作者:** Owaiss Talbi,  Rishabh, Hadi Zadeh-Haghighi, Christoph Simon
-- **研究目的:** 评估视网膜隐花色素4a（CRY4a）的吸收是否足以支持候鸟在无月夜内数分钟内检测地球磁场。
-- **主要发现:** 模拟显示在标准黄嘌呤-色氨酸自由基对机制下，CRY4a形成的自由基对信号产率随磁场方向变化不足0.25%，且所需CRY4a浓度远超目前测量值，使得该机制难以调和候鸟快速定向的能力，除非体内敏感性高于体外数据。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.mtrl-sci,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, cond-mat.mtrl-sci, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Transport closures for charged porous materials](http://arxiv.org/abs/2612.41062v1)
-- **作者:** Ankur Gupta, Karthik R. Narasimhan
-- **研究目的:** 结合大规模GPU有限元模拟和渐近分析，建立带电多孔材料中纳观/微观结构与宏观性质之间的显式Onsager闭式关系。
-- **主要发现:** 揭示了输运行为由两个无量纲长度比和Dukhin数控制的五个区域，提供了预测完整Onsager矩阵的半解析闭式表达式，并验证了其在电极逆向设计、地下岩石表征和植物木质部输运中的应用。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Computationally Efficient Metal-Oxide Interface Modeling for Multiphysics Phase Field Analysis of Memristive Thin Films](http://arxiv.org/abs/2612.41058v1)
-- **作者:** John F. Sevic
-- **研究目的:** 扩展多物理场相场方法，引入变分界面态占据模型以高效模拟忆阻器薄膜中金属-氧化物界面的能垒调制。
-- **主要发现:** 该方法在统一变分框架内捕捉界面能垒调制，无需显式的原子级或局域态密度计算，从而保持了计算连续性的可扩展性并延长了现有方法的计算效率。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Order-to-disorder crossover in stacks of sequentially deposited tortuous rods](http://arxiv.org/abs/2612.41056v1)
-- **作者:** Emerson M. Alves, Juliana M. L. Rangel, Apiano F. Morais
-- **研究目的:** 研究蜿蜒杆在重力下顺序沉积形成的有序堆叠中，有序性如何随蜿蜒度损失。
-- **主要发现:** 发现实心分数 $f$ 的相对下降是横向位移量 $x = (S/D)\sqrt{τ- 1}$ 的单一函数，且没有阈值，即使极小的蜿蜒度过量也会导致有序破坏，表现为线接触断裂为点接触。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade](http://arxiv.org/abs/2612.41036v1)
-- **作者:** Florian Sammüller
-- **研究目的:** 统一阐述自动微分技术在经典密度泛函理论中的应用，展示其变分结构如何与现代可微编程范式结合。
-- **主要发现:** 论证了自动微分作为评估泛函和参数导数的通用框架的优势，展示了其在直接关联函数、Ornstein-Zernike方程结构及统计力学规范不变性求和规则中的应用，并提供了实现指南。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Thermoelectric Transport and Fano Resonance in a Quantum Dot Coupled to Majorana Zero Modes](http://arxiv.org/abs/2612.41027v1)
-- **作者:** Wei Wang, Zhen-Gang Zhu, Gang Su
-- **研究目的:** 系统研究耦合到马约拉纳零模和有限Kitaev链的单能级量子点的电荷和热电输运性质。
-- **主要发现:** 发现量子点与马约拉纳零模的耦合导致低能电导抗共振和异常塞贝克响应，而两个零模之间的有限耦合引入Fano干涉结构，其中依赖于磁通相位的干涉项导致电导和塞贝克系数的 $4π$ 周期性调制。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Geometrically induced heavy fermions in a kagome-derived mosaic lattice](http://arxiv.org/abs/2612.41006v1)
-- **作者:** Matteo Crispino, Ludovica Zullo, Arka Bandyopadhyay, Federico Mazzola, Domenico Di Sante, Giorgio Sangiovanni, Niklas Witt
-- **研究目的:** 探究新合成的kagome衍生马赛克晶格化合物Cs$\_3$V$\_9$Te$\_{13}$中巨大Sommerfeld系数（重电子质量）的微观机制。
-- **主要发现:** 结合DFT和slave-spin平均场计算揭示出显著的轨道选择性，其中单个V-$3d$轨道因马赛克晶格几何及其对称性限制而发展出强重整化准粒子，确立了晶格几何作为工程化轨道选择性关联的途径。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Geometric-phase-induced breakdown of microresonators at fiber intersections](http://arxiv.org/abs/2612.40987v1)
-- **作者:** M. Sumetsky
-- **研究目的:** 解释两根交叉接触的光纤形成的微谐振器随交叉角度 $α$ 增加而失效的物理机制。
-- **主要发现:** 证明失效是由光纤耦合的几何相位引起的，该相位沿光纤线性增长，对于常规光纤在 $α\sim 20$ mrad时变得显著，导致谱带宽缩小、模式泄漏甚至消失再出现，与实验观察一致。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [DFT-level continuum solvation from small molecules to proteins with an equivariant neural network](http://arxiv.org/abs/2612.40956v1)
-- **作者:** Yue Yang, Hsuan-Hao Hsu, Shiang-Tai Lin
-- **研究目的:** 开发一个等变神经网络（CosMACE），从冻结的MACE-OMol特征中学习溶质腔上的静电势，以替代耗时的DFT计算。
-- **主要发现:** CosMACE比参考DFT方法快86倍，可处理多达10,357原子的蛋白质，其预测的σ分布与参考值误差为1-3%，且COSMO-SAC在CosMACE和DFT表面上预测的相平衡几乎相同。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Breakdown of return-point memory in the nonreciprocal random-field Blume--Capel model](http://arxiv.org/abs/2612.40921v1)
-- **作者:** Xudong Wu, Zihua Liu
-- **研究目的:** 研究三维双组分随机场Blume-Capel模型中非互易耦合导致的返回点记忆失效机制。
-- **主要发现:** 发现精确返回的概率依赖于更新顺序和场历史，在正磁化率下先更新组分A则76%实现精确返回，先更新B则为0%，并推导了导致局部振荡中断场扫过的阈值条件。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A liquid-resolved SPH framework with lumped vapour modelling for heat-flux-driven phase change and conjugate heat transfer](http://arxiv.org/abs/2612.40875v1)
-- **作者:** Samuel Akatchi Ahizi, Miguel Alfonso Mendez
-- **研究目的:** 提出一种混合拉格朗日框架，利用弱可压缩光滑粒子流体动力学（SPH）解析液体流动和共轭传热，同时用集总热力学模型描述蒸气。
-- **主要发现:** 该框架通过饱和界面的能量平衡确定相变速率并均匀分配质量变化，在多个基准案例中验证了精度，包括将液氮储罐实验的最终压力RMS误差降至0.54 kPa。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Reverse-mode gradients of particle simulations with discrete random events and a shared field: beam-beam collisions and an agent-based epidemic](http://arxiv.org/abs/2612.40844v1)
-- **作者:** Yiğitali Karaca
-- **研究目的:** 提出一种针对包含离散随机事件和共享场的粒子模拟的一阶反向模式梯度估计器，以解决自动微分在随机事件处的失效问题。
-- **主要发现:** 该估计器在束束碰撞模拟中比自动微分准确得多，且在基于智能体的流行病模型中，其耦合项贡献了梯度的86-93%，在计算时间和准确性之间取得了优于中心差分法的平衡。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models](http://arxiv.org/abs/2612.40828v1)
-- **作者:** Axel Larsson, Seung Whan Chung, Youngsoo Choi, Sigrid Adriaenssens
-- **研究目的:** 利用不连续Galerkin域分解降阶模型（DGDD-ROM）加速大规模弹性晶格结构的全域行为模拟。
-- **主要发现:** 在四个示例问题中，该方法在1%相对位移误差下实现了数量级的加速，且能泛化到未见过的边界条件和系统级拓扑，同时显著摊销了数据生成和训练成本。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission](http://arxiv.org/abs/2612.40808v1)
-- **作者:** Gianluca Balestra, Sergio Balestrieri, Laura Polimeno, David Maria Tobaldi, Iolena Tarantini, Massimo Cuscunà, Gianluigi Zito, Marco Esposito
-- **研究目的:** 开发基于对称性的分析逆向设计框架，利用连续谱束缚态（BICs）和动量锁定谷发射来实现最大手性辐射工程。
-- **主要发现:** 在单块银元表面中实现了共极辐射幅度和扩展的互补圆辐射区域，通过光谱对齐单层WS$\_2$的A激子，在室温光致发光中产生了局域不对称性接近理论极限2的动量锁定圆发射。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Quantum Geometric Bound in 3D Class-AII Topological Insulators](http://arxiv.org/abs/2612.40804v1)
-- **作者:** Wenyun Wu, Zhongbo Yan
-- **研究目的:** 为三维Class-AII拓扑绝缘体的强 $\mathbb{Z}\_2$ 拓扑建立量子体积下界，弥补现有Kahler和校准几何方法的不足。
-- **主要发现:** 建立了具有两个价带和两个导带的3D Class-AII绝缘体量子体积下界 $\mathcal{V}\_Q\geq(π^2/\sqrt{2})\,ν\_0$，证明了该界可以被饱和，并将其扩展至一类轴子绝缘体。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Continuous twist engineering of moiré photonic bilayers](http://arxiv.org/abs/2612.40801v1)
-- **作者:** Rafael Luque Merino, Nicolò Galizia, Juan J. Alvarez-Serrano, Thomas Pucher, Juan Ramón Deop-Ruano, Alejandro Manjavacas, Álvaro Blanco, Andres Castellanos-Gomez
-- **研究目的:** 引入一个平台，通过原位监测双层光学响应来实现摩尔é光子晶体的连续扭转控制。
-- **主要发现:** 反射光谱揭示了随扭转角度色散、交叉和重组的光学共振景观，动量折叠模型表明摩尔é超晶格充当连续可调的动量耦合器，且近对齐时的响应强烈依赖于注册度，一致于准束缚态。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1)
-- **作者:** Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa, James N. Hilfiker, Takuya Matsui, Hitoshi Sai, Takumi Oka, Takashi Koida, Manuela Schiek, Akihiro Baba, Sota Kikuchi, Kosei Kushida, Issei Watanabe, Shunsuke Banno, Tomoya Ohashi, Jiro Nishinaga, Jyunya Takashima, Takuji Maekawa, Hitoshi Tampo, Takayuki Nagai, Kota Hanzawa, Hidenori Hiramatsu, Hideo Hosono, Hiroyuki Fujiwara
-- **研究目的:** 报告一个完全自主的闭环AI科学家，利用经验数据库和四维oracle解决光谱椭偏术中的逆问题。
-- **主要发现:** 该AI科学家在118个真实样品上达到了专家级的通过率，将分析时间减半并优于经验较少的人类分析师，证明通过大规模经验可将解决正问题的能力转化为解决其逆问题的能力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Magnetic exchange and moment stability in FeO: Orbital contributions and carrier occupation](http://arxiv.org/abs/2612.40785v1)
-- **作者:** Shiya Chen, Yang Sun, Vladimir Antropov
-- **研究目的:** 计算铁空位引入的孔洞分布如何影响FeO中的磁交换和矩稳定性。
-- **主要发现:** 在Quantum ESPRESSO Wannier模型中，少数自旋$t\_{2g}$态的孔洞在冷却至零电子温度时几乎抵消了$e\_{g}$反铁磁超交换，但没有任何孔洞分布能同时解释测量的交换及其对组成的弱依赖性。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph,cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph, cond-mat.mtrl-sci, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A Three-Dimensional Level-Set Framework for Stress-Coupled Thermal Oxidation of Silicon](http://arxiv.org/abs/2612.40772v1)
-- **作者:** Lado Filipovic
-- **研究目的:** 在ViennaPS模拟器中呈现一个应力耦合的硅热氧化模型，在笛卡尔水平集网格上求解氧化剂扩散和力学问题。
-- **主要发现:** 该模型在LOCOS和3D模拟中重现了测量结果，显示氧化物在氮化物岛角下比直边更厚，且自适应时间步长减少了计算步数，GPU模拟速度比集群节点快1.8倍。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [An Event-based Interpretation of the Strain Driven Kovacs Effect in Disordered Materials](http://arxiv.org/abs/2612.40744v1)
-- **作者:** Antoine Faulconnier, Jules Chamoy, Noé Baup, Natan Janke, Muhittin Mungan, Damien Vandembroucq, Audrey Steinberger, Caroline Crauste-Thibierge
-- **研究目的:** 对无序材料中应变驱动的Kovacs效应进行微观力学分析，解释非单调应力松弛现象。
-- **主要发现:** 提出了一个简单的介观弹塑性模型，揭示应变步导致加载方向能量屏障老化和相反方向更新的机制，表明基于事件的模型无需温度或屏障穿越时间即可重现实验观察到的非单调松弛。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.85"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [Coherence-Induced Entanglement in Ideal Dicke Superradiance](http://arxiv.org/abs/2612.40739v1)
-- **作者:** Stephan Hartmann
-- **研究目的:** 研究理想集体（Dicke）衰变如何从相干乘积制备中生成对纠缠。
-- **主要发现:** 证明了对于任何有限 $N\ge2$ 和激发概率 $0<p<1$，同一动力学过程都会产生对纠缠，且部分转置本征值恰好与横向自旋方差不成比例，数值结果显示峰值对否定性随 $1/N$ 近似下降。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Reciprocity in space- and time-variant materials](http://arxiv.org/abs/2612.40725v1)
-- **作者:** Kees Wapenaar, Joeri Brackenhoff
-- **研究目的:** 推导同时具有空间和时间变性的材料的源-接收器互易关系。
-- **主要发现:** 派生的关系与静止空间变性和均匀时间变性的极限情况一致，为将高级波场方法（如时间反转成像）推广到各向异性时空变化材料奠定了基础。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Low-frequency vortex pairs as topological markers of nonphononic dynamics in amorphous active granular matter](http://arxiv.org/abs/2612.40676v1)
-- **作者:** Cunyuan Jiang
-- **研究目的:** 通过动力学矩阵分解和拓扑缠绕数分析，识别非晶活性颗粒物质中非声子动力学的拓扑标记。
-- **主要发现:** 识别出具有相反缠绕数的低频本征模涡旋对，作为非声子本征模的经验拓扑特征，并发现非晶相中涡旋数衰减更慢，其平均净涡旋数差在长观测时间内接近 $+1$。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.comp-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations](http://arxiv.org/abs/2612.40667v1)
-- **作者:** Rann Shikler, Menahem Krief, Yinon Ashkenazy
-- **研究目的:** 从非应变晶体的单个平衡轨迹中，通过嵌入原子方法（EAM）计算多组分合金的完整弹性张量。
-- **主要发现:** 该估计器对于给定势是精确的，无需应变构型和拟合，计算成本随系统规模线性扩展，在α黄铜中重现了实测的成分和温度趋势，且统计散度远低于实验偏差。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [A Quenched Theory of Multi-Overlap Gaps](http://arxiv.org/abs/2612.40596v1)
-- **作者:** Enrico M. Malatesta, Gianmarco Perrupato
-- **研究目的:** 在对称二元感知器中开发多重叠间隙（$m$-OGP）的淬灭理论，以定位其起始点。
-- **主要发现:** 展示了典型解是冻结的，而子群空间表现出随机一阶转变的现象学，预测阈值在有限子群尺寸处达到大 $m$ 极限，且该预测可严格低于退火界限，提供更锐的算法性能基准。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.88">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.88"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission](http://arxiv.org/abs/2612.40593v1)
-- **作者:** Ke Wang, Ruikang Zhai, Qingjun Zhang, Zhibin Wang, Jian Chen, Weirong Chen, Yuxiao Qin
-- **研究目的:** 利用两条根元素数据和实际SAR观测，系统评估LuTan-4（LT-4）准天顶卫星的重复路径干涉能力。
-- **主要发现:** 开发了针对GEO SAR的新型干涉处理算法，显著改善了城市地区的干涉相干性，并在大同和朔州地区的地矿区生成了覆盖约200 km的干涉图，证实了LT-4在监测异常地表形变方面的潜力。
-### [An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module](http://arxiv.org/abs/2612.40572v1)
-- **作者:** Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou, Fang-Hao Hsu, Tien-Yu Chang, Hsin-Piao Lin, Yang-Lang Chang, Shih-Hsuan Yang
-- **研究目的:** 在具有飞行代表性的双INT8深度处理器单元（DPU）的1U立方星遥感仪器处理模块上部署并验证五阶段在轨处理链。
-- **主要发现:** 建立了一套适用于固定操作符加速器的两部分准入测试，并在双核心模块上测量到追踪流水线在DPU占用每帧1/5时间下达到74.07的MOTA跟踪精度和1.74帧/秒的吞吐量。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Linear and Nonlinear Thermal Diffusion in Networks: A Metric Graph Approach](http://arxiv.org/abs/2612.40570v1)
-- **作者:** K. Sabirov, J. Matrasulov, Kh. Matyokubov
-- **研究目的:** 基于度量图上的热方程模型，研究分支系统或网络中的线性和非线性热扩散问题。
-- **主要发现:** 通过度量图非线性热方程的显式解析解计算了温度分布和热流的演化，并发现非线性状态下的热扩散比线性情况更为剧烈。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction](http://arxiv.org/abs/2612.40511v1)
-- **作者:** Hao Wang, Song Hou, Zhaoying Bian, Jianhua Ma, Dong Zeng
-- **研究目的:** 开发一种名为NeuRadon的三阶段神经算子，旨在解决稀疏视图CT重建中几何适应性与学习去伪影之间的挑战。
-- **主要发现:** NeuRadon在保持训练几何一致性的同时，无需微调即可泛化至未见过的DeepLesion扫描几何，将PSNR从38.82提升至44.05 dB，并将RMSE从35.96降低至19.49 HU。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Existence of a Spin-Glass Phase in Ising Spin Glasses with Long-Range Interactions in Arbitrary Dimensions](http://arxiv.org/abs/2612.40486v1)
-- **作者:** Manaka Okuyama, Masayuki Ohzeki
-- **研究目的:** 证明在任意维度 $d\geq1$ 且长程相互作用满足 $d<\alpha<2d$ 的Ising自旋玻璃模型中，低温下存在自旋玻璃相。
-- **主要发现:** 通过受Dyson分析启发的层次化分解方法，证明了该模型在零外场下所有足够低的温度均表现出长程自旋玻璃有序。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding](http://arxiv.org/abs/2612.40480v1)
-- **作者:** Wencheng Zhao, Jiajun Ren, Wei-Hai Fang
-- **研究目的:** 开发一种结合伪模式嵌入和Stinespring膨胀的量子算法，以高效模拟非马尔可夫开放量子动力学。
-- **主要发现:** 该算法无需后选择即可传播扩大系统的Lindblad动力学，且对于固定的系统算符和环境通道数，所需样本数量独立于传播步骤数，实现了非马尔可夫动力学的系统性量子模拟框架。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [PALE: a monolithic phase-field ALE method for capillary breakup, steady flows and global linear stability](http://arxiv.org/abs/2612.40469v1)
-- **作者:** Alfonso Miguel Gañán-Calvo, José María López-Herrera, Miguel Ángel Herrada
-- **研究目的:** 提出一种名为PALE的整体相场任意拉格朗日-欧拉（ALE）方法，结合体积分数法（VOF）和雅可比解析法（JAM）的优点以计算毛细两相流。
-- **主要发现:** PALE方法在液桥断裂和悬挂滴模拟中，界面形状与参考值匹配直至颈半径降至约两个界面厚度，且其全局不稳定射流的稳态主导特征值与JAM方法在2%以内吻合。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Geometry-Consistent Multimodal Abdominal Image Registration with Structural-Prior-Guided Pre-alignment](http://arxiv.org/abs/2612.40438v1)
-- **作者:** Quanhai Bai, Lihui Wang, Kunheng Fan, Qing Lu, Mingzhi Chen
-- **研究目的:** 提出一种两阶段多模态可变形配准框架，利用器官概率图作为结构先验进行刚体预配准，并估计高分辨率残差形变。
-- **主要发现:** 该框架在内部CT-MR腹部数据集和Learn2Reg数据集上实现了更准确的器官及内部病灶配准，并在未重新训练的情况下直接迁移至多个Learn2Reg器官，展示了良好的跨器官泛化能力。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic](http://arxiv.org/abs/2612.40433v1)
-- **作者:** Xiaoyong Zhang, Xiyan Liu, Guoyong Mao
-- **研究目的:** 解决腿式机器人一阶强化学习中通过硬接触事件计算准确梯度的关键挑战，提出DiffTau算法以计算接触事件发生时间及其随状态的变化。
-- **主要发现:** DiffTau生成的跳变矩阵为actor和critic提供精确梯度，在HalfCheetah环境中达到8114的回报，相比PPO减少了99%的误差并仅用12倍更少的样本和35%的时间达到PPO的最终回报。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Stochastic variance reduction methods for bilevel learning in inverse problems](http://arxiv.org/abs/2612.40397v1)
-- **作者:** Andrea Ebener, Mathias Staudigl, Quoc Tran-Dinh, Simon Weißmann
-- **研究目的:** 研究逆问题变分方法中数据驱动的正则化参数选择，提出两种方差缩减零阶近端方法BiLZOSVRG和BiLZOSPIDER。
-- **主要发现:** 对于平滑上层损失，这两种方法在相同的下层求解预算下比调整过的零阶随机梯度法达到更高精度；对于非平滑损失，SVRG变体保留优势，而递归变体则没有。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes](http://arxiv.org/abs/2612.40375v1)
-- **作者:** Jinwon Jun, Kwangmo Yang, Ingyu Woo, Jaesang Lee
-- **研究目的:** 开发单次光谱分解（S3D）方法，通过调节载流子传输层厚度来非侵入性地重建有机发光二极管（OLED）中的发光区（EZ）。
-- **主要发现:** S3D方法在蓝色热激活延迟荧光OLED中通过与传感层法交叉验证其有效性，并在顶发射、串联、红色磷光及窄带OLED中展示了应用潜力，为微腔电致发光器件中的激发态映射提供了非侵入平台。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Non-Equilibrium Generative Mechanics of Earthquake Networks](http://arxiv.org/abs/2612.40323v1)
-- **作者:** Mrinal S. Dursun
-- **研究目的:** 引入离散非平衡生成网络模型 $AS(N,\alpha)$，以捕获构造应力机制并解释地震网络的无标度和小世界拓扑。
-- **主要发现:** 模型参数 $\alpha$ 在均匀随机和纯优先连接之间连续插值，当优先余震占主导（$\alpha < 0.5$）时，网络从标准小世界对数标度转变为超小世界状态，其特征为亚对数路径长度和升高的全局聚类系数。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval](http://arxiv.org/abs/2612.40312v1)
-- **作者:** Aditya Teja Bhimavarapu
-- **研究目的:** 比较四种水印和六种指纹在识别游戏资产版本和源家族方面的表现，特别是在不同分辨率和导出格式下的精确版本检索。
-- **主要发现:** 在128像素WebP 75设置下，PDQ和SSCD能恢复大多数家族但无法恢复精确版本，而原型混合指纹在主要WebP对比中恢复了153/240的版本，略低于其纯指纹版本，且选择性标记未能在主要确认效用上击败等预算随机标记。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Fractal geometries of matter-wave interference in driven atomic collisions](http://arxiv.org/abs/2612.40307v1)
-- **作者:** Yuqi Liu, Tongkang Wang, Zeyuan Wang, Wenlan Chen, Zhendong zhang, Jiazhong Hu
-- **研究目的:** 展示简单的正弦调制如何通过量子干涉产生两种不同的分形几何，并在铯玻色-爱因斯坦凝聚体中实验映射此分形网络。
-- **主要发现:** 周期性驱动将干涉零点和Floquet共振组织成盒计数维度为3/2的层级，其交叉点形成维度为4/3的嵌套分形集，为研究驱动量子物质中分形与量子干涉、简并及拓扑的相互作用提供了见解。
-</section>
-
-<section class="paper-summary" data-categories="physics.atm-clus" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.atm-clus</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits](http://arxiv.org/abs/2612.40218v1)
-- **作者:** Yuya Nishio, Donglai Zhong, Rohith Soman, Jaeyong Ahn, Kyun Kyu Kim, Jeong-kyu Kim, Jerika Chiong, Hao Lyu, Hyukmin Kweon, Myeong-ho Kim, Muhammad Khatib, Jeffrey B. -H. Tok, Srabanti Chowdhury, Boris Murmann, Zhenan Bao
-- **研究目的:** 报告首类在超低功耗亚阈值和射频范围内均能工作的本征可拉伸晶体管和集成电路。
-- **主要发现:** 双栅晶体管架构使晶体管从接触电阻主导转变为沟道电阻主导，实现了110 mV皮瓦特级逻辑、26.3 MHz开关频率的环形振荡器以及截止频率超过536 MHz/1.2 GHz的可拉伸射频晶体管。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-24" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Fast Wavefront Sensing using Digital Holography](http://arxiv.org/abs/2612.40190v1)
-- **作者:** Sherman J. Kisner, Casey J. Pellizzari, Dominic A. Flowers, Tyler J. Hardy, Gregery T. Buzzard, Charles A. Bouman
-- **研究目的:** 开发并验证Fast DH-MBIR，一种高吞吐量的数字全息模型基迭代重建算法，用于实时自适应光学中的波前传感。
-- **主要发现:** 通过动态状态初始化、代理函数更新和多流GPU实现，该算法将每次测量所需的期望最大化迭代次数从数百或数千降至一到两次，在NVIDIA RTX 6000 Ada GPU上实现了高达20 kHz的处理速率。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV,physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV, physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Chiral brightness enhancement of circularly polarized luminescence by silicon metasurfaces](http://arxiv.org/abs/2612.40140v1)
-- **作者:** Tom T. C. Sistermans, Artemijs Krimovs, Robert Pal, Alberto G. Curto
-- **研究目的:** 展示非手性硅超表面如何增强手性铕配合物中检测到的手性亮度，以解决圆偏振发光信号弱和偏振对比度低的问题。
-- **主要发现:** 精心设计的结构可使薄膜中手性分子的手性亮度增加5.5倍，通过全Stokes偏振显微术和偏振波形分析识别了来自超表面缺陷的线性偏振伪影，并发现将发射引导至窄角度锥体可避免强外在圆偏振从而隔离固有的分子响应。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-24" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Weak pairing from altermagnetic spin fluctuations in compressed MnB$\_4$](http://arxiv.org/abs/2612.40134v1)
-- **作者:** Shiya Chen, Yang Sun, Vladimir Antropov
-- **研究目的:** 估算受压MnB$\_4$中替代磁自旋相互作用的强度，以检验其是否能解释观测到的超导电性。
-- **主要发现:** 计算表明MnB$\_4$的自旋相互作用强度不足以解释其14 K的超导转变温度，仅靠自旋涨落无法解释其超导性，且区中心附近的低能涨落主要处于同相位并反对符号变化的单重态能隙。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-24" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-24</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [High-$T\_c$ Superfluidity of Repulsive Multicomponent Fermions in Optical Lattices](http://arxiv.org/abs/2612.40089v1)
-- **作者:** Chan Lin, Qing Sun, Wéi Wú
-- **研究目的:** 介绍一种多组分、对称破坏的 $\mathrm{SU}^\dagger(N)$ 费米-哈伯德模型，通过大库仑 $U$ 下的强配对吸引实现抗排斥费米子的超流性。
-- **主要发现:** 在三维光晶格中，通过 $^{173}$Yb原子实现 $\mathrm{SU}^\dagger(6)$ 模型的协议估计临界温度为 $T\_c\sim 0.1t - 0.2t$，建立了在光晶格中实现高 $T\_c$ 抗排斥费米子超流体的可行途径。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Influence of Spatially Correlated Disorder on Topological Phase Transitions and Edge-State Transport in Two-Dimensional Chern Insulators](http://arxiv.org/abs/2612.40042v1)
-- **作者:** Zoran Milosavljevic
-- **研究目的:** 研究二维Qi-Wu-Zhang陈绝缘体中高斯相关标量无序对拓扑相变和边缘态传输的影响。
-- **主要发现:** 增加相关长度可抑制初始平凡质量附近的无序诱导非平凡Bott指标，但在初始拓扑质量附近可能有利于其保留；在 $40\times20$ 器件中，增加 $\xi/a$ 在某些参数下降低了平均无量纲电导，而在其他参数下则增加了电导，区分了相关增强传输和清洁边缘限制的恢复。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Advanced microwave control of the V2 center in 4H-SiC: multiphoton ladders, Floquet resonances and dark states](http://arxiv.org/abs/2612.40018v1)
-- **作者:** Adalbert Tibiássy, Roland Weiszmüller, László Oroszlány, Viktor Ivády
-- **研究目的:** 系统研究低磁场 regime 下微波驱动的碳化硅 V2 中心的性质，重点关注非传统驱动路径。
-- **主要发现:** 开发了超越旋转波近似的预测数值模拟，识别了由线性塞项驱动的单量子跃迁、由非线性塞项开启的双量子跃迁，以及在高微波功率下发现的多光子驱动机制、零光子Floquet共振和相干布居 trapping。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.other" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.other</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Dynamic catalysis is the opposite of kinetic proofreading](http://arxiv.org/abs/2612.39970v1)
-- **作者:** James B Wang, Akshit Goyal, Avi I. Flamholz
-- **研究目的:** 展示微观催化剂如何通过随机、不协调的构象转变进行动态催化，从而提高周转率而不依赖外部振荡驱动。
-- **主要发现:** 动态催化剂通过“无效循环”消耗生物化学能量来提高周转率，但其选择性不能超过平衡限制，这与将能量消耗与改善催化选择性相结合的动态证明读相反。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn,physics.chem-ph" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn, physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Inverse design of a nanophotonic atom-cavity interface for photonic entanglement links](http://arxiv.org/abs/2612.39961v1)
-- **作者:** Nathaniel Morrison, Ian Christen, Runjiu Jiang, Makayla Hu, Xujia He, Aziza Suleymanzade, Eric Y. Ma
-- **研究目的:** 通过考虑热扩散、多激发事件和探测器门控等实际因素，利用高自由度逆向设计优化纳米光束腔以增强双光子干涉联锁纠缠协议的性能。
-- **主要发现:** 在可见度目标0.95至0.99之间，逆向设计比手工调谐的传统腔体将光子对产生速率提高23%-34%；在速率目标 $10^{4}$ 至 $10^{5}$ 对/秒之间，将 $1-\bar{V}$ 降低15%-35%。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph,physics.comp-ph,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-23" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph, physics.comp-ph, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Autoencoders Unlock Hidden Thermodynamic Structure from Nanodiffraction Images of Amorphous Metals](http://arxiv.org/abs/2612.39916v1)
-- **作者:** Rahul Meena, Wenjiang Huang, Spencer Fajardo, Po-Cheng Kung, Abner Peralta, Suzanne LoTiempo, Katharine Flores, Paul M. Voyles, Michael L. Falk, Michael D. Shields
-- **研究目的:** 开发一种变分自编码器（VAE），将金属玻璃的电子纳米衍射图案压缩到低维潜空间，以提取隐藏的热力学结构信息。
-- **主要发现:** VAE潜空间中的纳米衍射图案根据随冷却速率变化的势能源聚类，且线性回归模型能直接从VAE潜表示预测结构的势能源，而其他结构度量指标不具备相同的预测能力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [A Low Radioactive Background Design Implementation Framework](http://arxiv.org/abs/2612.39909v1)
-- **作者:** John L. Orrell
-- **研究目的:** 提出一个面向过程的低放射性背景仪器设计实施框架，强调将物理目标转化为设计、制造和施工中的定量约束。
-- **主要发现:** 该框架旨在提供实用且可转让的方法论，以设计能够揭示下一代粒子状暗物质搜索和无中子双β衰变中前景的低背景系统。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-23" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [The Andreev Singlet-Triplet Qubit](http://arxiv.org/abs/2612.39892v1)
-- **作者:** Markus Plautz, William Samuelson, Martin Leijnse, Jeroen Danon
-- **研究目的:** 提出安第斯单重态-三重态（AST）量子比特，其中两个量子点串联连接在超导引线之间形成约瑟夫森结。
-- **主要发现:** 在自旋-轨道耦合存在下，交叉安第斯反射产生相位依赖的有效场耦合单重态和三重态，AST量子比特可在固定相位差下作为常规单重态-三重态量子比特操作，并利用有效场的电可调性实现选择性双量子比特门控。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries](http://arxiv.org/abs/2612.39805v1)
-- **作者:** Nai Chao Hu
-- **研究目的:** 展示点群对称性如何精确移除数值基态混合简并拓扑扇区的歧义，从而固定环面上的拓扑纠缠熵。
-- **主要发现:** 将单个波函数投影到合适的对称性扇区可固定混合校正，使有效拓扑纠缠熵取由任意子统计决定的普适值；通过比较对称性等价切割可在单一系统尺寸下准确获得混合校正，并通过精确对角化基准测试确认了该方法对有限尺寸效应的稳健性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-23" markdown="1">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el, cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-23</span>
-</div>
-
-
-</section>
-
----
-
-## 生成说明
-- 本报告由AI模型自动生成
-- 每篇论文的总结包含研究目的和主要发现
-- 如有错误或遗漏请以原文为准
-</section>
-
 <section class="summary-day" data-summary-date="2026-12-22" markdown="1">
 <header class="summary-day-header"><h2>2026-12-22 研究摘要</h2><a href="summary_20261222_095535.html">打开当日独立页面 →</a></header>
 
@@ -5667,1092 +6675,6 @@ title: ArXiv Summary Daily
 <div class="paper-summary-meta">
   <span><strong>分类:</strong> cond-mat.other</span>
   <span><strong>发布日期:</strong> 2026-12-18</span>
-</div>
-
-
-</section>
-
----
-
-## 生成说明
-- 本报告由AI模型自动生成
-- 每篇论文的总结包含研究目的和主要发现
-- 如有错误或遗漏请以原文为准
-</section>
-
-<section class="summary-day" data-summary-date="2026-12-21" markdown="1">
-<header class="summary-day-header"><h2>2026-12-21 研究摘要</h2><a href="summary_20261221_101131.html">打开当日独立页面 →</a></header>
-
-## 基本信息
-- 生成时间：2026-12-21 18:14:26
-- 使用模型：agnes-2.5-flash
-- 论文数量：82 篇
-
----
-
-## 论文总结
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [The generalized Landau paradigm for quasi-local algebras](http://arxiv.org/abs/2612.31353v1)
-- **作者:** Corey Jones
-- **研究目的:** 基于对称可观测量的代数表示，在 $(1+1)$ 维中构建广义 Landau 范式以描述融合范畴对称性，并研究冷凝表示与普适类的关系。
-- **主要发现:** 证明了简单有理准局部代数的冷凝代数建立了冷凝表示普适类与 DHR 范畴中 Lagrangian 代数之间的双射，且每个类包含由均匀有界有限范围相互作用导出的唯一间隙基态。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](http://arxiv.org/abs/2612.31347v1)
-- **作者:** J. J. Lou, R. M. Oszwaldowski, A. R. Mills, E. Acuna, M. D. Reed, J. J. Lutz, S. Misra, W. Mengesha, P. A. Sharma, D. R. Luhman, R. M. Jock, S. G. Carter
-- **研究目的:** 研究电离辐射对基于半导体量子点的自旋量子比特电荷传感器加载电压的影响，特别是电荷跳跃的相关性。
-- **主要发现:** 发现两个分离 $420$ nm 的传感器之间的高度相关电荷跳跃，这些跳跃源于远处（几微米）陷阱中载流子的填充，且跳跃在饱和后停止，表明多个陷阱同时被填充。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](http://arxiv.org/abs/2612.31332v1)
-- **作者:** Suman Sarkar, Hugo Levy-Falk, Océane Capelle, Daniel Medina-Lopez, Cynthia Banga-Kpako, Kenji Watanabe, Takashi Taniguchi, Yannick Chassagneux, Christophe Voisin, Stéphane Campidelli, Jean-Sébastien Lauret
-- **研究目的:** 研究在氮化硼 (hBN) 表面隔离单个石墨烯量子点作为高荧光量子产率发射体的光学性质及其对环境缺陷的响应。
-- **主要发现:** 展示了石墨烯量子点在 hBN 表面的高度多样化局部环境，并发现特定表面位点处声子-电子耦合的变化，为通过控制 hBN 缺陷工程化其光学性质提供了途径。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [An exact solution to the three-dimensional Ising model: the arithmetic construction](http://arxiv.org/abs/2612.31314v1)
-- **作者:** Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun
-- **研究目的:** 为简单立方晶格上具有铁磁最近邻相互作用的三维 Ising 模型提供无维压力在任意温度和磁场下的精确解。
-- **主要发现:** 证明了同向情况下级数表示中多项式的唯一性，利用微分 Galois 理论推导了整数系数的显式迹公式，并获得了临界温度、自发磁化率和比热临界指数的精确表达式。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,theory" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验 · 理论</span>
-</div>
-
-### [The three-body contact of the unitary Fermi gas](http://arxiv.org/abs/2612.31312v1)
-- **作者:** Carl Heintze, Maciej Gałka, Kazuki Oi, D. Blume, Pascal Naidon, Shimpei Endo, Selim Jochim, Félix Werner, Philipp Lunt
-- **研究目的:** 通过测量三体重组速率来确定单位费米气体的三体接触密度 $\mathcal{C}\_3$，以量化普遍的短程三体关联。
-- **主要发现:** 实验数据确认了低温极限下的标度律 $\mathcal{C}\_3 = \xi\_3 \, n^{(2s+5)/3}$，其中异常指数 $s=1.77(7)$ 与理论一致，但幅度 $\xi\_3 =1.5(2)$ 显示出比非简并态低一个数量级的抑制。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Kinematic nonlinearity in the stray field of a rotating nanomagnet](http://arxiv.org/abs/2612.31307v1)
-- **作者:** Julia Kharlan, Kacper Brzuszek, Jamal Berakdar, Jarosław W. Kłos
-- **研究目的:** 理论证明单畴磁性纳米颗粒的机械旋转会在实验室参考系中产生一种被称为“运动学非线性”的新非线性形式。
-- **主要发现:** 这种非线性源于从固定参考系到实验室参考系的磁化动力学变换，由 Barnett 场控制的两种动力学区域之间的过渡产生了由 $C\_2$ 对称性选择规则决定的丰富组合频率谱。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Spectral chaos in discrete classical systems](http://arxiv.org/abs/2612.31305v1)
-- **作者:** Pavel Orlov, David X. Horvath, Katja Klobas, Tomaz Prosen, Bruno Bertini
-- **研究目的:** 为具有有限离散相空间的可逆经典多体动力学构建类似于随机矩阵系综的光谱关联概念，即“光谱混沌”。
-- **主要发现:** 证明了随机系综的光谱普适性可以完全出现在局部、可逆的经典多体动力学中，并建立了双置换电路与随机置换之间的解析联系，确立了光谱混沌作为离散相空间系统通用混沌量化器的地位。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Matsubara Quantum Instanton Theory](http://arxiv.org/abs/2612.31304v1)
-- **作者:** J. Amira Geuther, Jeremy O. Richardson, Stuart C. Althorpe
-- **研究目的:** 推导一种新的 Matsubara 量子瞬时子 (MQI) 近似，通过解析延拓 Matsubara 相位来严格包含瞬时子理论中的非谐性。
-- **主要发现:** MQI 速率在交叉温度处恢复了环形聚合物过渡态理论 (RP-TST) 速率，并在低温下通过简单预因子修正 RP-TST，数值测试表明其与精确量子结果及 MCTDH 结果相符，且克服了传统量子瞬时子方法在非对称势垒上的问题。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Static and dynamic optical response of symmetric and symmetry-broken twisted bilayer graphene](http://arxiv.org/abs/2612.31295v1)
-- **作者:** Miguel Sánchez Sánchez, Igor Vasilevskiy, Suheng Xu, José González, Dmitri N. Basov, Tobias Stauber
-- **研究目的:** 在原子实空间 Hartree-Fock 理论框架内讨论对称及对称破缺扭转双层石墨烯的静态和动态光学响应。
-- **主要发现:** 在电荷中性时费米面 Drude 权重为零，有限掺杂下的损耗谱显示带内电荷运动与带间跃迁的耦合，对称破缺的谷极化态在有限掺杂下主要呈 Drude 特征，而谷间相干态保留窄的筛选带间共振。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A comprehensive benchmark for water with foundation machine learned interatomic potentials](http://arxiv.org/abs/2612.31292v1)
-- **作者:** Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay, Kuntal Ghosh, Christopher Knight, Emine Kucukbenli, Gregory A. Voth
-- **研究目的:** 通过热力学、液体结构、输运和集体取向关联等方面对前沿基础机器学习原子间势 (FMLIPs) 进行基准测试，以评估其再现液态水复杂多体相互作用的能力。
-- **主要发现:** 不同模型在预测液态水密度和四面体有序度上存在显著差异，单体相互作用能的分解揭示了电子结构参考偏差和高阶项能量抵消是凝聚相误差的来源，单独观察量的准确性可能掩盖底层相互作用的缺陷。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](http://arxiv.org/abs/2612.31291v1)
-- **作者:** Raiane S. Araújo, Nicolas M. Kawahala, Ricardo K. Machado, Juan S. Rodríguez-Hernández, Felix G. G. Hernandez
-- **研究目的:** 解析 $\alpha$-二苯酮晶体在太赫兹 (THz) 范围内格点模的极化特性，以验证格点动力学计算。
-- **主要发现:** 通过琼斯矩阵分析分离了线性双折射和双折射延迟，发现 0.32 THz 处的强吸收带随晶体旋转发生频率移动，这无法由延迟解释，模型显示这是由两个近正交极化的重叠分量组成的基准。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Plasmons without a Drude weight in magic-angle twisted bilayer graphene](http://arxiv.org/abs/2612.31273v1)
-- **作者:** Miguel Sánchez Sánchez, Igor Vasilevskiy, Suheng Xu, José González, Dmitri N. Basov, Tobias Stauber
-- **研究目的:** 研究电荷中性零温下魔角扭转双层石墨烯中无费米面 Drude 权重时的带间响应及其色散损耗共振。
-- **主要发现:** 响应与反应谱权重 $\chi(\omega)$ 的下行零点相关，吸收矩估算的第一个零点误差约为 $10\%$，且对称破缺状态下谷间相干态显示窄带间共振，而谷极化态显示宽响应。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [How topological are the surface states of UTe$\_2$?](http://arxiv.org/abs/2612.31256v1)
-- **作者:** Igor de Melo Froldi, Adeline Crépieux, Emile Pangburn, Catherine Pépin, Hermann Freire, Cristina Bena
-- **研究目的:** 调查重费米子超导体 UTe$\_2$ 在允许的所有奇宇称配对态下，高对称表面和自然解理平面 (011) 上表面态的拓扑性质。
-- **主要发现:** 识别出三组表面态：第一组是仅由时间反演对称性保护的 Majorana 模式，第二组由晶格对称性保护，第三组仅由近似自旋旋转对称性保护且非 Majorana 特性，被称为准拓扑态。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [An analytic model of the vortex coronagraph](http://arxiv.org/abs/2612.31235v1)
-- **作者:** Olivier Herscovici-Schiller
-- **研究目的:** 为具有现实孔径（包括遮挡、蜘蛛网、分段和像差）的涡旋日冕仪在 Lyot 平面的光场提供解析表达式。
-- **主要发现:** 通过 Ahlfors--Beurling 变换迭代描述了光线传播，避免了对焦平面的依赖，为线段和圆弧边缘的孔径提供了解析解，并分析证明当孔径对称阶数整除涡旋电荷时可能存在轴上泄漏。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Higher-form dualities for 2+1-dimensional stochastic fluids](http://arxiv.org/abs/2612.31217v1)
-- **作者:** Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka
-- **研究目的:** 展示普通耗散流体的波动流体动力学可以精确地写为 (非均匀) 高阶规范理论，并探讨其对偶形式。
-- **主要发现:** 对于 2+1 维电荷扩散，对偶是阿贝尔规范场，其磁场为电荷密度；对于相对论粘性流体，应力张量成为线性化爱因斯坦张量，能量密度为空间度规的线性化曲率，且对偶理论中详细平衡成立。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Walking and Running on Yielding and Fluidizing Ground](http://arxiv.org/abs/2612.31180v1)
-- **作者:** Feifei Qian, Tingnan Zhang, Chen Li, Pierangelo Masarati, Aaron M. Hoover, Paul Birkmeyer, Andrew Pullin, Ronald S. Fearing, Daniel I. Goldman
-- **研究目的:** 研究小型机器人在颗粒基底上高速运动（行走和奔跑）的详细运动力学机制，揭示其如何在可变形地形上实现高性能。
-- **主要发现:** 低频下机器人使用准静态“旋转行走”模式，颗粒屈服并固化；高频下利用材料的惯性流体响应快速奔跑，模拟揭示了颗粒摩擦等基底参数对稳定性和性能的影响。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Tilted antiferromagnetic skyrmion tubes in fcc-stacked multilayers: a minimal spin model](http://arxiv.org/abs/2612.31161v1)
-- **作者:** Selcuk Sözeri, Samir Lounis
-- **研究目的:** 研究面心立方 (fcc) 堆叠的多层反铁磁结构中，行状反铁磁三角形层的反铁磁斯格明子如何演变为倾斜的斯格明子管。
-- **主要发现:** 几何挫败导致斯格明子仅作为穿过整个薄膜的倾斜管 ($\sim 35^\circ$) 存在，其稳定性窗口随耦合增强而扩大，且铁磁与反铁磁堆叠在中等磁场下的膨胀行为不同。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Emerging new metrics to link Optical Quality and Computer Vision Performance](http://arxiv.org/abs/2612.31153v1)
-- **作者:** Alexander Braun
-- **研究目的:** 综述从单点 MTF 指标向评估完整频率响应和噪声谱的积分指标转变的过程，以更好地预测计算机视觉神经网络的性能。
-- **主要发现:** Strehl 比、光学信息增益、Shannon 信息容量和理想观察者信噪比构成一个统一的指标家族，建议在目前使用单点 MTF 的同时至少采用一种积分指标，以积累未来感知感知检验所需的相关数据。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Evidence-Guided Scientific Agents for Molecular Photophysics](http://arxiv.org/abs/2612.31142v1)
-- **作者:** Kuo-cheng Wu, Zexin Wei, Zijie Qiu, Tan Lee, Shuquan Ye, Zhihui Wang
-- **研究目的:** 研究分子光物理中 LLM 代理在解释分子行为时，其证据支持度与预测准确性的差距，并开发基于证据引导的多智能体系统。
-- **主要发现:** 提出的 MechCAL 规划器中心多智能体循环通过针对证据缺口收集结构和计算证据，在三个骨干网络上将 ES-nDCG@3 提高了 40.4%-77.8%，优于直接推理。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Beyond ideal proximity in hybrid nanostructures: a unified ballistic-diffusive description](http://arxiv.org/abs/2612.31114v1)
-- **作者:** C. Palacios-Marengo, C. A. Balseiro, E. J. H. Lee, A. Levy Yeyati
-- **研究目的:** 提出一种格林函数方法，将弹道半导体通道和扩散超导壳层同等对待，描述超导体-半导体杂化器件。
-- **主要发现:** 在平行场下逆邻近效应拓宽拓扑转变，在垂直场下形成超电流回路产生非互易非局域电导，导致零能哈密顿量真正非厄米，拓扑转变分裂为一对例外点。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum](http://arxiv.org/abs/2612.31104v1)
-- **作者:** Xu Sun, Zhihui Lyu, Yuxuan Zhang, Mingyue Wang, Haizhong Wu, Tao Jiang, Jinlei Liu, Xiaowei Wang, Jing Zhao, Dongwen Zhang, Zengxiu Zhao
-- **研究目的:** 研究明亮压缩真空 (BSV) 的光子数波动如何影响由光整流产生的太赫兹 (THz) 脉冲的光子统计和电场波形。
-- **主要发现:** 随着泵浦聚束增加，THz 二阶强度相关函数 $g\_T^{(2)}$ 从 1.5 升至 11.3，单次测量解析出飞秒级相对延迟，显示在平均峰值场几乎恒定的情况下仍存在显著的 THz 聚束变化。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.88">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.88"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Probing phonon polariton nonlocality with X rays](http://arxiv.org/abs/2612.31078v1)
-- **作者:** Gonzalo Álvarez-Pérez, Simone De Liberato
-- **研究目的:** 提出使用 X 射线衍射直接测量音叉极化子 (phonon polaritons) 的非局域性，而非仅依赖光学谱推断。
-- **主要发现:** 受激极化子在布拉格反射周围的衍射中留下离子运动模式，非局域性在纳米薄膜中产生侧瓣，其强度超过中心峰值的一半，且 X 射线自由电子激光可在几分钟内测量到这些特征。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection](http://arxiv.org/abs/2612.31064v1)
-- **作者:** Elena Rozas, Enrico Greppi, Juliane Rütter, Siddhartha Dam, Simon Betzold, Sven Höfling, Guillaume Malpuech, Dmitry Solnyshkov, Marc Aßmann
-- **研究目的:** 利用多端口平衡探测研究连续波激发下偶极子分子中极化子凝聚体的非平衡 Josephson 动力学。
-- **主要发现:** 揭示了时空 Josephson 振荡（幅度和相位），表明两个模式凝聚体处于相干叠加态，相关性随延迟的衰减测量了凝聚体的相干时间，当仅基态发生凝聚时振荡消失。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](http://arxiv.org/abs/2612.31054v1)
-- **作者:** Ahmed Kallala, Daniel Frey, Theresa Hiu, Johannes B. Thalhammer, Tina Dorosti, Zijin Huang, Sofia Demianova, Hongyi Gao, Julian McGinnis, Franz Pfeiffer, Daniel Rueckert, Florian Schaff
-- **研究目的:** 提出一种零样本去噪框架 Streak2Inverse，用于扩展 Noise2Inverse 原理到测量干涉图域，以抑制暗场计算机断层扫描中的条纹伪影。
-- **主要发现:** 该方法在模拟数据中平均提高了约 +7 dB 的信噪比，结构相似度提高超过 50%，并在离体猪肺扫描中显著减少了条纹伪影，展示了向临床转化的潜力。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [The Cost of Equivalent Exchange Law: Complex, Hypercomplex and Dirac-Hestenes Spinors on Adaptive Multiwavelet Grids](http://arxiv.org/abs/2612.31033v1)
-- **作者:** Jacopo Masotti
-- **研究目的:** 扩展多小波库 MRCPP，比较使用复数、超复数或 Dirac--Hestenes 旋量表示轨道在不同自适应网格下的计算成本和效率。
-- **主要发现:** 单树表示（如四元数或双四元数）在 53 次比较中的 51 次中比四个复数树更快，且内存峰值更低，Dirac--Hestenes 形式还允许追踪 HgH$^{77+}$ 中自旋密度的局部反转。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order](http://arxiv.org/abs/2612.31014v1)
-- **作者:** Patrick Falk, Christoph Räth, Markus Lange, Arne Raulf, Michael Andreas Klatt
-- **研究目的:** 评估卷积神经网络 (CNN) 在识别超均匀材料中隐藏的长程有序时的局限性，并探索改进方法。
-- **主要发现:** 本地感受野使 CNN 难以检测全局关联，当局部差异消失时准确率降至随机水平；基于傅里叶的轻量级网络通过显式捕获长程行为，即使结构差异仅为单像素也能保持接近上限的准确率。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.other,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.other, cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control](http://arxiv.org/abs/2612.31012v1)
-- **作者:** Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mosè Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, Daniel Szombati
-- **研究目的:** 演示全局驱动架构中的纠缠门：通过强 ZZ 耦合中间态 transmon 实现三个 transmon 链边缘 qubit 之间的全微波 CNOT 门。
-- **主要发现:** 120 ns 的门保真度为 $0.950\pm0.011$，是直达耦合极限的 0.38 倍，边缘 qubit 共享一个优化的脉冲包络，且通过对中介 qubit 的 heralding 实现高保真度。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.88">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.88"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Calibrating $\textit{on-site}$ the nuclear recoil energy scale of dark matter detectors: the ANAIS-112 case](http://arxiv.org/abs/2612.31008v1)
-- **作者:** T. Pardo, J. Amaré, J. Apilluelo, S. Bharat, S. Cebrián, D. Cintas, I. Coarasa, E. García, S. Hollick, M. Martínez, Y. Ortigoza, A. Ortiz de Solórzano, M. Pellicer, J. Puimedón, M. L. Sarsa, C. Seoane, A. Sola
-- **研究目的:** 通过比较中子校准数据与详细模拟，在实验现场校准 ANAIS-112 探测器的核反冲能量尺度，以约束淬灭因子 (QF) 模型。
-- **主要发现:** 六年数据强烈否定 DAMA/LIBRA 调制的暗物质解释（特别是电子反冲），而核反冲信号解释倾向于低能下 QF 随能量增加的模型，支持了方法的有效性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation,theory,experiment" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 理论 · 实验</span>
-</div>
-
-### [Order and Packing of Hard Particles in Two Dimensions: Shape, Symmetry, and Phase Boundaries](http://arxiv.org/abs/2612.31003v1)
-- **作者:** Gerardo Odriozola
-- **研究目的:** 比较平面上硬颗粒的理论、模拟与实验，研究形状、对称性和组成如何确定二维固体的熔化路径及有序相界。
-- **主要发现:** 单体分散体系可能直接或通过中间相熔化，圆角正方形和超级盘展示了轮廓敏感性，标度粒子理论低估了向列相起始密度但高估了菱形相/四重相起始密度。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Doping-induced quantum critical point and thermodynamics in the doped Hubbard model](http://arxiv.org/abs/2612.30980v1)
-- **作者:** Yihao Xu, Mingzhong Lu, Yu-Feng Song, Youjin Deng, Yuan-Yao He
-- **研究目的:** 利用大规模辅助场量子蒙特卡洛模拟，系统研究二维和三维掺杂 Hubbard 模型中掺杂诱导量子临界点 (QCP) 的热熵特征。
-- **主要发现:** 识别出熵随掺杂的显著最大值，其位置外推至 $T=0$ 时的 QCP，并获得了相互作用强度 $U/t=3\sim12$ 下 QCP 位置的估计，揭示了掺杂诱导的绝热冷却效应。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Probing van der Waals interactions with halo state spectroscopy](http://arxiv.org/abs/2612.30921v1)
-- **作者:** Julie Veschambre, Alexandre Journeaux, Maxime Lecomte, Alice Belmon, Jean Dalibard, Raphael Lopes, Charbel Karam, Maxence Lepers, Olivier Dulieu
-- **研究目的:** 利用 $^{162}$Dy$\_2$ 的束缚态光谱学定量描述镧系磁原子间各向异性范德华相互作用的强度。
-- **主要发现:** 识别出由开通道主导的光晕态，其磁矩与自由原子对相差仅 0.5%，联立通道计算表明微小的各向异性足以重现其结合能，且背景散射长度随磁场增加。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](http://arxiv.org/abs/2612.30919v1)
-- **作者:** Charbel Karam, Olivier Dulieu, Maxence Lepers
-- **研究目的:** 在外部磁场存在下，使用映射傅里叶网格哈密顿量方法建模弱束缚 $^{162}$Dy$\_2$ 分子的光谱，以理解宽 Feshbach 共振。
-- **主要发现:** 利用更新各向异性 $C\_6$ 系数和校准的短程势 $C\_{12}$，用少数分波实现了两个对磁场弱依赖的“光晕”态的收敛，为理解超冷镧系气体中的宽 Feshbach 共振迈出了重要一步。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV, physics.optics</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Multiscale Method for Subsampled Random Phase Retrieval](http://arxiv.org/abs/2612.30894v1)
-- **作者:** Vincent Guillemet, Michael Unser, Jonathan Dong
-- **研究目的:** 研究在多尺度从粗到细设置下，通过强度测量 $\mathbf{y}=\|\mathbf{A}\mathbf{x}^{\star}\|^{2}$ 进行子采样随机相位恢复。
-- **主要发现:** 证明如果未知信号在粗子空间中具有高能量集中度，则从粗到细的方法会降低恢复所需的采样率，将粗问题转化为具有更有利采样率的真实高斯相位恢复问题。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates](http://arxiv.org/abs/2612.30860v1)
-- **作者:** Qianhao Zhao, Zhixuan Hong, Zhongtian Zheng, Qiong Ma, Zikun Ma, Zhenyu Dong, Nadia Upah, Daniel Gage, Ruihai Wang, Bin Feng, Maria G. Gervasi, Qian Wu, Mary Lipton, Christopher Anderton, Arunima Bhattacharjee, David Brady, Changhuei Yang, Guoan Zheng
-- **研究目的:** 开发 cine Fourier ptycho-tomography (cFPT) 技术，在相机帧率下恢复活体标本的吉瓦体素 (gigavoxel) 折射率体积。
-- **主要发现:** 通过模型化动态 3D 基元并利用时间相关性联合拟合，cFPT 无需标本保持静止即可从每帧生成吉瓦体素体积，并在自由运动线虫、胚胎分裂等场景中得到了验证。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an,physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit](http://arxiv.org/abs/2612.30837v1)
-- **作者:** Niklas Houba, Arianna Renzini
-- **研究目的:** 展示如何通过模拟训练网络摊销源发现过程，以在 LISA 全局拟合中高效识别重叠引力波信号。
-- **主要发现:** 在 Sangria 数据挑战中，SlotFlow-Max 在 22 分钟内（4 个 GPU 节点）恢复了所有 15 个合并源，并生成了与既定全局拟合相当的银河系双星目录，覆盖了 0.30-30 mHz 频段。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Why Are Only Quadratic Irrationalities Observed in Quasi-Crystals?](http://arxiv.org/abs/2612.30803v1)
-- **作者:** Leonid Levitov
-- **研究目的:** 从能量稳定性假设出发推导准晶体的约束，解释为何只观察到二次无理数。
-- **主要发现:** 对于网格模型，SI 条件仅允许二次无理数 $a+b\sqrt D$，具有 $n$ 重旋转对称性的准晶体仅当 $n=5,8,10,12$ 时允许存在。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Segmentation of Dislocation Cell Structures in 3D Dark-Field X-ray Microscopy Data](http://arxiv.org/abs/2612.30742v1)
-- **作者:** A. A. W. Cretton, J. Haack, A. Henningsson, A. Shukla, H. F. Poulsen, H. M. Kjer
-- **研究目的:** 开发一种可重复的三维暗场 X 射线显微镜数据中位错胞结构分割方法，结合正则化多籽粒洪水填充和基于标记的水坝法。
-- **主要发现:** 与 KAM 阈值法相比，洪水填充法恢复了 $85.7\pm0.7\%$ 的真实胞（KAM 法为 $48.1\pm1.8\%$），且边界距离更短 ($0.031\pm0.005$ $μ$m vs $0.142\pm0.003$ $μ$m)，直接 3D 分割比切片级分割更一致。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities](http://arxiv.org/abs/2612.30739v1)
-- **作者:** Pietro Brugnolo, Rasmus E. Jacobsen, Samel Arslanagić, Mats Gustafsson
-- **研究目的:** 引入一个通用的边界工程框架，用于合成具有定制光谱和模态特性的共振开腔，通过边界工程而非体积结构设计实现共振。
-- **主要发现:** 该框架通过广义片层跃迁条件推导本地表面参数以支持预定场分布，并在电信波长下的全介质超表面中演示了支持 Q 因子接近 $10^6$ 的准连续束缚态。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.mtrl-sci, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$\_3$](http://arxiv.org/abs/2612.30730v1)
-- **作者:** Omar Abdul-Aziz, Alexander Bäder, Danilo Comini, Anirudh Machathi, Daniel Wolverson, Felix Lüpke, Paul H. M. van Loosdrecht, Hamoon Hedayat
-- **研究目的:** 研究在 ZrTe$\_3$ 中通过稀薄的链替代（Se 取代 Te）如何增强宏观超导性，同时保留竞争电子序（CDW）。
-- **主要发现:** 0.5% 的 Se 替代使抗磁起始点接近 4 K，且 CDW 保持空间周期性；实验结果倾向于增强现有超导filaments 的耦合，而非均匀部分能隙模型预测的温和增强。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.mtrl-sci, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Quantum kinetic theory for the ultrafast dynamics of superconductors](http://arxiv.org/abs/2612.30705v1)
-- **作者:** Yiming Pan, Fabio Caruso
-- **研究目的:** 引入一个量子动力学框架，用于描述声子介导超导体的超快动力学，推广时间依赖玻尔兹曼方程。
-- **主要发现:** 推导了支配电子布居数、Cooper 对幅度和超导序参量动力学的耦合运动方程，该形式恢复了时间依赖 BCS 和 Ginzburg--Landau 模型作为极限情况，支持超快时间尺度下超导体序参量修改的一性原理研究。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](http://arxiv.org/abs/2612.30704v1)
-- **作者:** Yuanji Sheng, Kenan Tian, Dingjiang Long, Yuxuan Yao, Ruoyu Ding, Lei Wang, Peiran Yin, Pu Huang
-- **研究目的:** 演示使用毫米尺度抗磁性悬浮铁磁体在室温下实现亚飞特斯拉磁强计灵敏度。
-- **主要发现:** 通过抑制机械耗散和环境噪声，实现了 $0.84\,\mathrm{fT}/\sqrt{\mathrm{Hz}}$ 的磁场灵敏度，并预测了对轴子暗物质电子耦合的探测能力 $\|g\_{ae}\|=2.6\times10^{-9}$。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Single-digit nanometer resolution soft X-ray ptychography at a bending magnet beamline](http://arxiv.org/abs/2612.30688v1)
-- **作者:** Simone Finizio, Ginevra Lautizi, Erik Fröjdh, Jiaguo Zhang, Swathilakshmi Swathilakshmi, Armin Kleibert, Christian David, Benedikt Rösner, Jörg Raabe
-- **研究目的:** 证明基于简单弯转磁铁的第四代 X 射线光源可在正常使用条件下实现单纳米分辨率的软 X 射线ptychography。
-- **主要发现:** 在西门子星分辨率靶、低对比度 Fe 纳米粒子和 Fe$\_3$GaTe$\_2$ 铁磁样品上验证了弯转磁铁光束线的性能，展示了其在非同步辐射光束线的高分辨率成像能力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Controlling magnetization compensation in Co/Tb ferrimagnetic multilayers by Au buffer thickness](http://arxiv.org/abs/2612.30643v1)
-- **作者:** Lukáš Nowak, Martin Rejhon, Martin Veis, Jakub Zázvorka
-- **研究目的:** 展示通过改变 Au 缓冲层厚度来控制 Co/Tb 亚铁磁多层膜的磁化补偿温度 $T\_{\text{Comp}}$，而非改变化学组成。
-- **主要发现:** 缓冲层厚度通过控制界面粗糙度来调节 $T\_{\text{Comp}}$，退火揭示了生长界面的亚稳态，粗糙度诱导的 Co/Tb 界面混合可能是 $T\_{\text{Comp}}$ 偏移的起源。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Polynomial search paths and one-dimensional polynomial minimization in a nonlinear fit](http://arxiv.org/abs/2612.30642v1)
-- **作者:** Wulf Krümpelmann, Yong-Hui Lin, Ulf-G. Meißner
-- **研究目的:** 比较参数空间中三种搜索路径（直线、二次、三次）与一维多项式最小化结合在非线形拟合中的性能。
-- **主要发现:** 在确定核电磁形状因子的应用中，直线路径结合抛物线最小化产生了最低的 $χ^2$ 目标值 (1.73)，相比传统 Levenberg--Marquardt 拟合 (2.73) 降低了 36.7%，尽管高次曲线路径有时下降更快但易陷入局部极小。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations](http://arxiv.org/abs/2612.30634v1)
-- **作者:** Ben Durham, Matt Probert, Phil Hasnip
-- **研究目的:** 为 meta-GGA 泛函在密度泛函微扰理论 (DFPT) 中引入的额外项提供通用推导，涵盖共格和非共格（Bloch 波）微扰。
-- **主要发现:** 该方法在 CASTEP 代码中实现，并通过 r2SCAN 泛函与有限差分法验证，显著改善了硅和 AlN 的弹性常数及声子计算精度，特别是在 rhombohedral BaTiO$\_3$ 的声子色散结构预测上优于 PBE。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](http://arxiv.org/abs/2612.30632v1)
-- **作者:** Leonardo Boledi, Jenna Poonoosamy
-- **研究目的:** 引入 GEM-PINNs，一种物理信息神经网络，直接求解 Gibbs 能量最小化问题以学习平衡组成，无需平衡数据标签。
-- **主要发现:** 使用零空间参数化的 GEM-PINNs 在物种精度和相位识别上匹配或优于数据驱动网络，满足元素守恒至机器精度，训练后比 Reaktoro 快最多 1514 倍，是耦合化学平衡模拟的潜在替代方案。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition](http://arxiv.org/abs/2612.30623v1)
-- **作者:** Matej Fekete, Deborah Neuß, Marcus Hans, Ganesh Kumar Nayak, Zsolt Czigány, Fedor F. Klimashin, Soheil Karimi Aghda, Daniel Primetzhofer, Jochen M. Schneider
-- **研究目的:** 比较掺氧 V0.24Al0.25O0.11N0.40 与无氧 V0.25Al0.25N0.50 的热稳定性和机械稳定性，研究氧对亚稳态分解的动力学限制作用。
-- **主要发现:** 氧掺入将热稳定极限从 900 °C 提升至 1300 °C 以上，硬度在退火后保持稳定，归因于极高的氧空位形成能和氧迁移对六角 B4 相形成的动力学阻碍。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Lattice flux attachment as a framing problem](http://arxiv.org/abs/2612.30590v1)
-- **作者:** Jian Wang
-- **研究目的:** 分析格点 Chern--Simons 流耦合中的计数、对称性和框架 (framing) 问题，解释为何顶点-面配对规则在多数格点上失效。
-- **主要发现:** 即使流耦合失败，精确的两场偶数流量子耦合仅留下框架问题，保持粒子看不见自身流相位的格点自旋连接导致复合费米子在格点球面上看到的流偏移为 $m$ 倍欧拉示性数。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](http://arxiv.org/abs/2612.30562v1)
-- **作者:** Teresa Mengual Chuliá, Marcos Molina O'Brien, Luis Manuel Máñez-Espina, Ana Díaz-Rubio
-- **研究目的:** 通过拓扑优化商用高损耗和低损耗热塑性塑料的空间分布，在无接地介电超表面中实现宽带近完美微波吸收。
-- **主要发现:** 优化结构在 8.5-11.5 GHz 范围内实现了 90% 以上的吸收率，优于等效厚度的均匀板，且通过多材料熔融沉积制造直接验证，展示了可扩展的加制造框架。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.80"><strong>研究方法:</strong> 实验 · 计算</span>
-</div>
-
-### [Contactless Magnetic Field and Temperature Sensing by Magneto-Optical Diffraction from Labyrinth Domains](http://arxiv.org/abs/2612.30541v1)
-- **作者:** Jakub Zázvorka, Martin Veis
-- **研究目的:** 提出一种无接触磁光衍射方法，通过迷阵畴态单次光学测量同时获取磁场强度、面内轴和温度。
-- **主要发现:** 衍射环的径向位置编码畴间距（对应面外场），方位强度分布编码畴取向，实现了 ~30 nT/$\sqrt{\mathrm{Hz}}$ 的检测极限，且无需实时空间成像，适合电磁噪声环境。
-### [Dislocations in QCD: Superconductivity and Anomaly-induced Persistent Current](http://arxiv.org/abs/2612.30535v1)
-- **作者:** Patrick Copinger, Minoru Eto, Muneto Nitta
-- **研究目的:** 研究量子色动力学 (QCD) 中手性孤子晶格 (CSL) 位错作为拓扑保护线缺陷的性质及其诱导的超导与持续电流效应。
-- **主要发现:** 证明 CSL 位错核心发展出带电 $\pi$ 度规，形成具有反常诱导持久电磁电流的超导位错，并在手性极限下展示了位错拓扑保护机制从伯格缠绕到平移-轴对称锁定中性 $\pi$ 相缠绕的转变。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Magneto-optical diffraction as a reciprocal-space probe of skyrmion-lattice ordering](http://arxiv.org/abs/2612.30530v1)
-- **作者:** Jakub Zázvorka, Martin Veis
-- **研究目的:** 引入磁光衍射技术作为快速、无接触且无需透镜的倒易空间探针，以量化磁斯格明晶格的集体有序度。
-- **主要发现:** 该方法通过单一衍射帧即可从衍射环半径读取晶格周期性并从谐波内容读取角有序度，能有效区分有序斯格明晶格与非拓扑周期态，并与开尔文显微镜结果一致。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mes-hall, physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Quantum master equations for excitation energy transfer: the bath-state ansatz approach](http://arxiv.org/abs/2612.30521v1)
-- **作者:** Matteo Bruschi, Tomáš Mančal
-- **研究目的:** 开发一种基于浴态假设的替代方法，以对激能转移量子主方程推导中浴演化近似进行直接控制并推广标准理论。
-- **主要发现:** 该方法通过累积量展开明确描述近似浴演化，推广了 Förster 和修正 Redfield 理论至布居数与相干动力学，同时纳入了非平衡浴、非久期及相干初始条件效应。
-</section>
-
-<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.chem-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Tangentially driven polymer segment as a passive extruded chain](http://arxiv.org/abs/2612.30507v1)
-- **作者:** Ehsan Irani
-- **研究目的:** 解释在模拟中由均匀切向驱动产生的聚合物段为何呈现致密形态及其尺寸随长度增长的规律。
-- **主要发现:** 显示前方无驱动的聚合物通过滑动速率将前导接头处形成被动挤出的链段，其渗透压提供了在已知接头路径下对段尺寸估算的依据，且该尺寸在环状和开链系统中相同。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation](http://arxiv.org/abs/2612.30473v1)
-- **作者:** Paul Hoareau, Hendrik Möller, Nathan Molinier, Julien Cohen-Adad
-- **研究目的:** 引入调色板增强方法，通过在重映射区域强度均值的保留纹理信息，以改进医学图像分割中的域泛化性能。
-- **主要发现:** 对于外观定义的目标，纹理信息显著提升域外 Dice 得分，而在界面边界目标上代价极小；该增强管道与最强竞争者结合后在大部分任务上显著优于现有方法。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology](http://arxiv.org/abs/2612.30472v1)
-- **作者:** Thomas Flügel-Paul, Axel Bodemann, Guido Pongs, Christian Franke, Andreas Walter Stark
-- **研究目的:** 设计并制造一种全折射不规则透镜阵列结构光发生器，用于内窥镜三维计量中的紧凑照明模式生成。
-- **主要发现:** 该透镜阵列通过精密玻璃 molding 制造，在立体成像实验中显示出极高的互相关值（ZNCC > 0.90），支持将其投影模式用于立体匹配。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A Fully Differentiable Lattice Boltzmann Method for Data-Driven Kinetic Modelling of Collisionless Plasmas](http://arxiv.org/abs/2612.30471v1)
-- **作者:** Johannes Martin, Alessandro Gabbana, Gianluca Di Staso, Alessandro Corbetta, Federico Toschi, Herman J. H. Clercx
-- **研究目的:** 展示如何通过从数据学习碰撞算子，使格点玻尔兹曼方法 (LBM) 能够描述无碰撞等离子体的动力学行为。
-- **主要发现:** 学习模型在朗道阻尼恢复动量色散关系方面表现优异，误差比粒子模拟 (PIC) 小一个数量级，且能泛化到未见过的波数和不同数值分辨率。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Curvotaxis of floating sheets and shells](http://arxiv.org/abs/2612.30446v1)
-- **作者:** Monica M. Ripp, Raj De, Jordan V. Barrett, Carson T. Bridigum, Atlas Conger, Elise Jutzeler, Elizabeth Lawson-Keister, Thomas Procopio, Zachariah S. Schrecengost, Vincent Démery, Joseph D. Paulsen
-- **研究目的:** 研究柔性薄膜在弯曲液体界面上的运动机制及其能量景观，揭示皱褶出现的新能级机制。
-- **主要发现:** 在大界面曲率下发现新的皱褶主导能量机制，且弯曲壳层倾向于寻找匹配其固有曲率的区域，这可能用于曲率传感或精确货物递送。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$\_2$ FETs](http://arxiv.org/abs/2612.30431v1)
-- **作者:** Subham Mahanti, Poulomi Chakrabarty, Saurabh Lodha
-- **研究目的:** 利用不对称铂 (Pt) 和镍 (Ni) 接触工程，研究亚微米 WSe$\_2$ 场效应晶体管中由空穴引发的雪崩光电探测效应。
-- **主要发现:** 较高的注入势垒抑制暗电流并改善光电性能，其中镍接触的空穴注入表现出优异的光响应度（${\sim}10^2$ A/W）和暗倍增因子（${\sim}10^5$），超越了大多数二维雪崩光电二极管。
-</section>
-
-<section class="paper-summary" data-categories="physics.app-ph,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.app-ph, cond-mat.mtrl-sci</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Achieving picometric accuracy with the S-Dirac reconstruction method](http://arxiv.org/abs/2612.30416v1)
-- **作者:** Cyril Guedj
-- **研究目的:** 利用稀疏 Dirac 方法从噪声高分辨 TEM 数据立方体中反演原子位置，以实现皮米级精度的界面结构分析。
-- **主要发现:** S-Dirac 方法即使在高噪声水平下也能显著改进计量精度分布，当噪声低于可计算阈值时，可在理论分形原子分布和实验位错核中实现皮秒级精度。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
-</div>
-
-### [Interaction-order decomposition as a unifying framework for multivariate information measures](http://arxiv.org/abs/2612.30410v1)
-- **作者:** Gustavo Menesse, Adrian Roig, Matteo Neri, Alberto Liardi, Pedro A. M. Mediano, Joaquin J. Torres, Henrik J. Jensen
-- **研究目的:** 建立基于互信息阶分解的统一框架，以阐明多变量互依赖度量的定义、比较及其估计偏差的来源。
-- **主要发现:** 所有同等对待变量的度量均允许互信息阶分解，该分解预测了独立数据上插件估计的精确偏差，并表明 O-信息是计算成本最低且偏差最小的协同-冗余平衡度量。
-</section>
-
-<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [How bPOL12V nearly destroyed the ITk Strip detector](http://arxiv.org/abs/2612.30387v1)
-- **作者:** Dennis Sperlich
-- **研究目的:** 分析 ATLAS 二期硅条带探测器中 bPOL12V DC-DC 转换器在辐照测试下揭示的辐射诱导缺陷对 ASIC 安全待机时间的影响。
-- **主要发现:** 在关机模式下该缺陷会导致芯片在 10-120 分钟内损坏，但通过改变操作序列避免关键待机应力可将故障率降至可忽略水平，强调了综合测试覆盖的重要性。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory,experiment" data-primary-method="theory" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 实验</span>
-</div>
-
-### [Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting](http://arxiv.org/abs/2612.30377v1)
-- **作者:** Shunsuke Yamazaki, Naoki Iso, Kota Fukuishi, Takahiro Sakaue, Tsutomu Hamada
-- **研究目的:** 通过聚合物接枝三元脂质体实验与理论模型，阐明渗透张力和表面拥挤对波动流体膜相分离的影响。
-- **主要发现:** 膜张力通过抑制膜波动而增强有序-无序共存相分离，而膜拥挤则抵消相分离；最小模型准确捕捉了这些特征，提供了膜张力与聚合物接枝调节相分离的物理图像。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
-</div>
-
-### [Common Evolution of the Boson Peak in Chemically Distinct Tetrahedral Networks](http://arxiv.org/abs/2612.30360v1)
-- **作者:** Søren S. Sørensen, Fengming Cao, Philip Rasmussen, Jonas A. Finkler, Mads H. Henningsen, Kasper Tolborg, Morten M. Smedskjaer, Mohamed Aouane, Dimitrios Bessas, Johnathan Bulled, Giulio Monaco
-- **研究目的:** 通过比较化学性质不同的金属有机框架 (MOF) 和二氧化硅 ($SiO\_2$) 多晶型物，探讨玻色子峰的微观起源。
-- **主要发现:** 尽管化学结构不同，MOF 和 $SiO\_2$ 共享相似的玻色子峰相对演化，表明网络连接性而非局域键合是决定不同化学网络中玻色子峰演化的关键因素。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Stability of Quasicrystals in Systems with Two Length Scales](http://arxiv.org/abs/2612.30336v1)
-- **作者:** Xin Wang, An-Chang Shi, Kai Jiang
-- **研究目的:** 使用具有固定波数双极小值的 Landau 模型，研究有效相互作用形状对非晶准晶体稳定性的影响。
-- **主要发现:** 两个极小值深度的不等会拓宽或收窄准晶体稳定性区域，具体取决于其他波数密度波的立方耦合项能量成本的变化。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium](http://arxiv.org/abs/2612.30325v1)
-- **作者:** Takayuki Kubo
-- **研究目的:** 利用非线性非局域 Eilenberger 理论，研究非磁性杂质对 I 型-I 型边界附近超导体超驰场 $B\_{\rm sh}$ 的影响。
-- **主要发现:** 对于类 Nb 材料，随着平均自由程 $\ell$ 减小，$B\_{\rm sh}$ 单调下降，在 $\ell=\xi\_0$ 时约为热力学临界场的 $1.26$ 倍，对应均匀掺杂 Nb 腔体的固有加速梯度极限约为 $59\,\mathrm{MV/m}$。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Dendritic gating and persistent activity enable effective local learning in model recurrent networks](http://arxiv.org/abs/2612.30184v1)
-- **作者:** Mattia Scardecchia, Riccardo Zecchina
-- **研究目的:** 引入一种在时空局部有效的学习规则，利用树突门控和持续活动机制，使模型循环网络通过自身动力学进行有效学习。
-- **主要发现:** 非线性树突分支门控和持续活动机制使得局部学习规则无需近似梯度下降即可匹配时间反向传播在图像分类上的性能，并在噪声容忍性和二值化状态/突触中保持竞争力。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Fidelity Where You Look, Realism Everywhere: Attention-Guided Additive Fidelity Allocation for Generative Image Compression](http://arxiv.org/abs/2612.30178v1)
-- **作者:** Jooyoung Lee, Yeongwoong Kim, Hui Yong Kim, Seong-Jun Bae, Jungwon Kang
-- **研究目的:** 提出 FLaRE 一步生成编解码器，通过注意力引导的空间保真度需求场，在保持整体真实感的同时在关注区域增加保真度。
-- **主要发现:** 实验显示消息率空间分配在领域指向处增加，显著改善目标区域保真度而不损害背景；主观质量评估中，FLaRE 相比竞争者 MOS 提升 0.29-0.57。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression](http://arxiv.org/abs/2612.30169v1)
-- **作者:** Jooyoung Lee, Yeongwoong Kim, Seong-Jun Bae, Jungwon Kang
-- **研究目的:** 开发一种基于一步扩散模型解码器的面部编解码器，通过身份损失监督解决超低位面率压缩中的身份漂移问题。
-- **主要发现:** 添加身份损失以极小的其他指标成本换取巨大的身份识别收益，在 FFHQ 上相比无身份损失模型节省 50.9% 比特率以达到相同身份精度，且优势可跨编解码器和数据集迁移。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [System size dependence of shear band thickness in cyclically sheared glasses](http://arxiv.org/abs/2612.30160v1)
-- **作者:** Himangsu Bhaumik, A. Lindsay Greer, Srikanth Sastry
-- **研究目的:** 计算研究循环变形玻璃中剪切带内应变局域化的系统尺寸依赖性，区分不良退火和良好退火玻璃。
-- **主要发现:** 观察稳态剪切带需要最小系统尺寸，且剪切带宽度随系统尺寸变化以保持内部粒子分数不变，这与屈服时单粒子能量跳跃不依赖于系统尺寸的事实一致。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft, cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Turning Compact Finite Differences into Tensor-Core Matrix Products](http://arxiv.org/abs/2612.30131v1)
-- **作者:** Spencer H. Bryngelson
-- **研究目的:** 将高阶紧致有限差分方案中的隐式条带线性求解转换为张量核心 GEMM 操作，以提升 GPU 计算效率。
-- **主要发现:** 在 FP16 下，张量核心 GEMM 相比 Thomas 求解器移动更少的数据，在 H200 和 MI300X 上实现 4-12 倍的加速，且结合 Padé 过滤器可保持高精度，比基于 Thomas 的代码快 8-15 倍。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Quantitative single-protein profiling with optical nanocavities](http://arxiv.org/abs/2612.30123v1)
-- **作者:** Heehun Sung, Sam C Scholten, Pavlina Sasheva, Igor Marinkovic, Warwick P Bowen
-- **研究目的:** 探索使用槽光子晶体纳米腔进行可靠的单蛋白定量表征，结合均匀光场分布和高灵敏度。
-- **主要发现:** 该纳米腔通过光刻定义实现了可重复的均匀光场，其小模体体积允许在单次传输中准确确定蛋白的过量极化率和扩散运动，精度受限于蛋白停留时间。
-</section>
-
-<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications](http://arxiv.org/abs/2612.30090v1)
-- **作者:** Da Huang, Yapeng Xie, Chengwei Fang, Akram Al-Hourani, Ke Wang
-- **研究目的:** 构建包含自由空间和水下光信道中开关键控 (OOK) 录制的混合事件帧数据集，以支持事件相机特性分析。
-- **主要发现:** 该数据集涵盖九种比特率、不同传输距离和环境光照条件，使用不同光源增强多样性，适用于各种光相机通信 (OCC) 场景的建模与分析。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](http://arxiv.org/abs/2612.30026v1)
-- **作者:** Teng Zhang, Boxiao Yu, Wei Shao, Yi Su, Kuang Gong, for the Alzheimer's Disease Neuroimaging Initiative
-- **研究目的:** 开发等离子体引导的顶点级扩散 Transformer (pvDiT)，利用基线 tau PET 和纵向血浆 p-tau217 测量值合成随访皮层 tau PET 图。
-- **主要发现:** pvDiT 在测试集上实现了 0.118 的 NRMSE，优于回归方法，且血浆 p-tau217 浓度增加与预测的皮层 tau 积聚增加相关，验证了该框架在估算皮层 tau 负荷变化的潜力。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [How Can a Finite Elastic Crease Relax at Fixed Contact Length?](http://arxiv.org/abs/2612.29996v1)
-- **作者:** Lingling Chen, Shengyou Yang
-- **研究目的:** 构建混合坐标系下的有限平面应变折痕，研究在固定接触长度下弹性能量的松弛机制。
-- **主要发现:** 在固定接触端点附近重新分配拉伸可降低弹性能量并保持 3/2 开口定律，允许接触长度变化时所得折痕能量低于均匀压缩，为强局部能量稳定性的丧失提供了数值上限。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Multiple-Hypothesis Tracking for Three-Dimensional Ultrasound Localization Microscopy at Reduced Volume Rates](http://arxiv.org/abs/2612.29993v1)
-- **作者:** Wenxuan Wang, Ou Hou, Rujie Xing, Qiaohui Yu, Siyu Li, Shiyuan Sun, Zijie Sun, Zeng Zhang
-- **研究目的:** 提出专为 3D 超声定位显微成像 (ULM) 设计的多假设跟踪器 (3D-MHT)，以解决降低体积率时的微泡跟踪歧义问题。
-- **主要发现:** 3D-MHT 在低体积率和高浓度下优于现有跟踪方法，保持了血管重建的一致性，且通过 GPU 批处理实现了约 7800 卷/秒的吞吐量。
-</section>
-
-<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> eess.IV</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
-</div>
-
-### [Superstructures and magnetic orders in heavily Cu-substituted (Fe$\_{1-x}$Cu$\_x$)$\_{1+y}$Te](http://arxiv.org/abs/2612.29972v1)
-- **作者:** Saizheng Cao, Xin Ma, Dongsheng Yuan, Zhen Tao, Xiang Chen, Yu He, Patrick N. Valdivia, Shan Wu, Hang Su, Wei Tian, Adam A. Aczel, Yaohua Liu, Xiaoping Wang, Zhijun Xu, Huiqiu Yuan, Edith Bourret-Courchesne, Chao Cao, Xingye Lu, Robert Birgeneau, Yu Song
-- **研究目的:** 使用弹性中子散射研究重铜取代 (Fe$\_{1-x}$Cu$\_x$)$\_{1+y}$Te 化合物中的超结构和磁有序特征。
-- **主要发现:** 发现短程磁有序与超结构调制共存，且重铜取代导致 Fe-Cu 有序使晶格在 $ab$ 平面扩展 $\sqrt{2}\times3\sqrt{2}$ 倍，证实了条纹型磁性在磁稀释铁基材料中的普遍性。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics](http://arxiv.org/abs/2612.29949v1)
-- **作者:** Carsen Grote, Thomas G. J. Chandler, Saverio E. Spagnolie
-- **研究目的:** 开发边界积分形式以快速准确计算二维向列液晶中浸入物体之间的弹性相互作用及活性向列中的流体相互作用。
-- **主要发现:** 通过分解指向角为单值部分和携带拓扑荷的多值调和函数，完善了标准格林表示，展示了活性弯驱动流动可稳定流体-物体相互作用以及特定条件下流体速度的对数无界性。
-</section>
-
-<section class="paper-summary" data-categories="physics.comp-ph,cond-mat.soft" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.comp-ph, cond-mat.soft</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [A machine-learned potential for charged defects in chalcogenide semiconductors](http://arxiv.org/abs/2612.29862v1)
-- **作者:** Md Habibur Rahman, Yi Yang, Brian DeCost, Arun Mannodi-Kanakkithodi
-- **研究目的:** 开发电荷感知机器学习原子间势 DefectNet，以加速硫族半导体中带电点缺陷的密度泛函理论 (DFT) 计算。
-- **主要发现:** DefectNet 能够以较小的均方根误差重现缺陷形成能和电荷跃迁能级，并可用于筛选合金中的 76 种缺陷类型，从而减少 DFT 计算数量并指导实验。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.data-an" data-topics="materials\_and\_condensed\_matter,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.90">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.data-an</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 理论</span>
-</div>
-
-### [Geometric and topological quantum criticality in the diluted Haldane model](http://arxiv.org/abs/2612.29845v1)
-- **作者:** W. S. Oliveira, Marcus V. de S. Ferraz, Caio Lewenkopf, Sebastião dos A. Sousa-Junior
-- **研究目的:** 研究稀释 Haldane 模型中几何渗流、电子局域化和拓扑学之间的相互作用，绘制相图并确定量子临界指数。
-- **主要发现:** 发现几何连通性与量子临界性在占据概率上分开出现，其中全局拓扑相变的阈值 $p\_q$ 与量子临界行为一致，而局部拓扑区域的几何连通性服从二维经典渗流指数。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
-</div>
-
-### [Information-weighted dissipation and the thermal noise of precision measurements](http://arxiv.org/abs/2612.29833v1)
-- **作者:** Yutaro Enomoto
-- **研究目的:** 推导基于耗散通道连续记录的热噪声谱条件化形式，统一监测和减去热力的早期提案。
-- **主要发现:** 对于线性高斯系统，记录通道的贡献按其热力学力与记录之间的互信息率进行衰减，静电阻尼器可通过离线估计达到该界限，而人工冷电阻则不能。
-</section>
-
-<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> physics.ins-det</span>
-  <span><strong>发布日期:</strong> 2026-12-18</span>
-  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
-</div>
-
-### [Symmetry-resolved gaps of the square-lattice quantum dimer model from neural-network-guided reptation quantum Monte Carlo](http://arxiv.org/abs/2612.29555v1)
-- **作者:** Ojasvi Sharma, Sandipan Manna, G. J. Sreejith
-- **研究目的:** 利用组等变卷积神经网络 (GCNN) 引导的爬行动物量子蒙特卡罗方法计算方格量子二聚体模型在 Rokhsar-Kivelson 点以下的对称分辨激发隙。
-- **主要发现:** 发现 GCNN 能够准确捕捉节点边界处的波函数结构，证据表明 $V/t=0.5$ 至 $0.6$ 存在柱状有序，而在接近 RK 点时柱状和板晶有序隙近似简并并展示有限尺寸标度行为。
-</section>
-
-<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-17" markdown="1">
-<div class="paper-summary-meta">
-  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.str-el</span>
-  <span><strong>发布日期:</strong> 2026-12-17</span>
 </div>
 
 
@@ -8065,6 +7987,1092 @@ title: ArXiv Summary Daily
 - **作者:** Aanal Jayesh Shah, Lijuan Dong, Peter Kirton, Simone Felicetti, Hadiseh Alaeian
 - **研究目的:** 研究通过有损腔耦合的发射体集合的集体发射何时及如何产生非经典光（压缩光），特别关注单光子与双光子耦合机制的差异。
 - **主要发现:** 耗散动力学的弱U(1)对称性禁止对称初始态（包括超辐射）产生压缩；压缩光需要具有有限集体相干的集合制备，双光子耦合通过参数放大机制产生更强、对腔损耗鲁棒且独立于系统尺寸的压缩，将集体发射重新定义为量子资源生成机制。
+</section>
+
+---
+
+## 生成说明
+- 本报告由AI模型自动生成
+- 每篇论文的总结包含研究目的和主要发现
+- 如有错误或遗漏请以原文为准
+</section>
+
+<section class="summary-day" data-summary-date="2026-12-21" markdown="1">
+<header class="summary-day-header"><h2>2026-12-21 研究摘要</h2><a href="summary_20261221_101131.html">打开当日独立页面 →</a></header>
+
+## 基本信息
+- 生成时间：2026-12-21 18:14:26
+- 使用模型：agnes-2.5-flash
+- 论文数量：82 篇
+
+---
+
+## 论文总结
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [The generalized Landau paradigm for quasi-local algebras](http://arxiv.org/abs/2612.31353v1)
+- **作者:** Corey Jones
+- **研究目的:** 基于对称可观测量的代数表示，在 $(1+1)$ 维中构建广义 Landau 范式以描述融合范畴对称性，并研究冷凝表示与普适类的关系。
+- **主要发现:** 证明了简单有理准局部代数的冷凝代数建立了冷凝表示普适类与 DHR 范畴中 Lagrangian 代数之间的双射，且每个类包含由均匀有界有限范围相互作用导出的唯一间隙基态。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](http://arxiv.org/abs/2612.31347v1)
+- **作者:** J. J. Lou, R. M. Oszwaldowski, A. R. Mills, E. Acuna, M. D. Reed, J. J. Lutz, S. Misra, W. Mengesha, P. A. Sharma, D. R. Luhman, R. M. Jock, S. G. Carter
+- **研究目的:** 研究电离辐射对基于半导体量子点的自旋量子比特电荷传感器加载电压的影响，特别是电荷跳跃的相关性。
+- **主要发现:** 发现两个分离 $420$ nm 的传感器之间的高度相关电荷跳跃，这些跳跃源于远处（几微米）陷阱中载流子的填充，且跳跃在饱和后停止，表明多个陷阱同时被填充。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.mtrl-sci,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.mtrl-sci, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.98"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](http://arxiv.org/abs/2612.31332v1)
+- **作者:** Suman Sarkar, Hugo Levy-Falk, Océane Capelle, Daniel Medina-Lopez, Cynthia Banga-Kpako, Kenji Watanabe, Takashi Taniguchi, Yannick Chassagneux, Christophe Voisin, Stéphane Campidelli, Jean-Sébastien Lauret
+- **研究目的:** 研究在氮化硼 (hBN) 表面隔离单个石墨烯量子点作为高荧光量子产率发射体的光学性质及其对环境缺陷的响应。
+- **主要发现:** 展示了石墨烯量子点在 hBN 表面的高度多样化局部环境，并发现特定表面位点处声子-电子耦合的变化，为通过控制 hBN 缺陷工程化其光学性质提供了途径。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [An exact solution to the three-dimensional Ising model: the arithmetic construction](http://arxiv.org/abs/2612.31314v1)
+- **作者:** Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun
+- **研究目的:** 为简单立方晶格上具有铁磁最近邻相互作用的三维 Ising 模型提供无维压力在任意温度和磁场下的精确解。
+- **主要发现:** 证明了同向情况下级数表示中多项式的唯一性，利用微分 Galois 理论推导了整数系数的显式迹公式，并获得了临界温度、自发磁化率和比热临界指数的精确表达式。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,theory" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验 · 理论</span>
+</div>
+
+### [The three-body contact of the unitary Fermi gas](http://arxiv.org/abs/2612.31312v1)
+- **作者:** Carl Heintze, Maciej Gałka, Kazuki Oi, D. Blume, Pascal Naidon, Shimpei Endo, Selim Jochim, Félix Werner, Philipp Lunt
+- **研究目的:** 通过测量三体重组速率来确定单位费米气体的三体接触密度 $\mathcal{C}\_3$，以量化普遍的短程三体关联。
+- **主要发现:** 实验数据确认了低温极限下的标度律 $\mathcal{C}\_3 = \xi\_3 \, n^{(2s+5)/3}$，其中异常指数 $s=1.77(7)$ 与理论一致，但幅度 $\xi\_3 =1.5(2)$ 显示出比非简并态低一个数量级的抑制。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Kinematic nonlinearity in the stray field of a rotating nanomagnet](http://arxiv.org/abs/2612.31307v1)
+- **作者:** Julia Kharlan, Kacper Brzuszek, Jamal Berakdar, Jarosław W. Kłos
+- **研究目的:** 理论证明单畴磁性纳米颗粒的机械旋转会在实验室参考系中产生一种被称为“运动学非线性”的新非线性形式。
+- **主要发现:** 这种非线性源于从固定参考系到实验室参考系的磁化动力学变换，由 Barnett 场控制的两种动力学区域之间的过渡产生了由 $C\_2$ 对称性选择规则决定的丰富组合频率谱。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Spectral chaos in discrete classical systems](http://arxiv.org/abs/2612.31305v1)
+- **作者:** Pavel Orlov, David X. Horvath, Katja Klobas, Tomaz Prosen, Bruno Bertini
+- **研究目的:** 为具有有限离散相空间的可逆经典多体动力学构建类似于随机矩阵系综的光谱关联概念，即“光谱混沌”。
+- **主要发现:** 证明了随机系综的光谱普适性可以完全出现在局部、可逆的经典多体动力学中，并建立了双置换电路与随机置换之间的解析联系，确立了光谱混沌作为离散相空间系统通用混沌量化器的地位。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Matsubara Quantum Instanton Theory](http://arxiv.org/abs/2612.31304v1)
+- **作者:** J. Amira Geuther, Jeremy O. Richardson, Stuart C. Althorpe
+- **研究目的:** 推导一种新的 Matsubara 量子瞬时子 (MQI) 近似，通过解析延拓 Matsubara 相位来严格包含瞬时子理论中的非谐性。
+- **主要发现:** MQI 速率在交叉温度处恢复了环形聚合物过渡态理论 (RP-TST) 速率，并在低温下通过简单预因子修正 RP-TST，数值测试表明其与精确量子结果及 MCTDH 结果相符，且克服了传统量子瞬时子方法在非对称势垒上的问题。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Static and dynamic optical response of symmetric and symmetry-broken twisted bilayer graphene](http://arxiv.org/abs/2612.31295v1)
+- **作者:** Miguel Sánchez Sánchez, Igor Vasilevskiy, Suheng Xu, José González, Dmitri N. Basov, Tobias Stauber
+- **研究目的:** 在原子实空间 Hartree-Fock 理论框架内讨论对称及对称破缺扭转双层石墨烯的静态和动态光学响应。
+- **主要发现:** 在电荷中性时费米面 Drude 权重为零，有限掺杂下的损耗谱显示带内电荷运动与带间跃迁的耦合，对称破缺的谷极化态在有限掺杂下主要呈 Drude 特征，而谷间相干态保留窄的筛选带间共振。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A comprehensive benchmark for water with foundation machine learned interatomic potentials](http://arxiv.org/abs/2612.31292v1)
+- **作者:** Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay, Kuntal Ghosh, Christopher Knight, Emine Kucukbenli, Gregory A. Voth
+- **研究目的:** 通过热力学、液体结构、输运和集体取向关联等方面对前沿基础机器学习原子间势 (FMLIPs) 进行基准测试，以评估其再现液态水复杂多体相互作用的能力。
+- **主要发现:** 不同模型在预测液态水密度和四面体有序度上存在显著差异，单体相互作用能的分解揭示了电子结构参考偏差和高阶项能量抵消是凝聚相误差的来源，单独观察量的准确性可能掩盖底层相互作用的缺陷。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.92"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](http://arxiv.org/abs/2612.31291v1)
+- **作者:** Raiane S. Araújo, Nicolas M. Kawahala, Ricardo K. Machado, Juan S. Rodríguez-Hernández, Felix G. G. Hernandez
+- **研究目的:** 解析 $\alpha$-二苯酮晶体在太赫兹 (THz) 范围内格点模的极化特性，以验证格点动力学计算。
+- **主要发现:** 通过琼斯矩阵分析分离了线性双折射和双折射延迟，发现 0.32 THz 处的强吸收带随晶体旋转发生频率移动，这无法由延迟解释，模型显示这是由两个近正交极化的重叠分量组成的基准。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Plasmons without a Drude weight in magic-angle twisted bilayer graphene](http://arxiv.org/abs/2612.31273v1)
+- **作者:** Miguel Sánchez Sánchez, Igor Vasilevskiy, Suheng Xu, José González, Dmitri N. Basov, Tobias Stauber
+- **研究目的:** 研究电荷中性零温下魔角扭转双层石墨烯中无费米面 Drude 权重时的带间响应及其色散损耗共振。
+- **主要发现:** 响应与反应谱权重 $\chi(\omega)$ 的下行零点相关，吸收矩估算的第一个零点误差约为 $10\%$，且对称破缺状态下谷间相干态显示窄带间共振，而谷极化态显示宽响应。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.92"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [How topological are the surface states of UTe$\_2$?](http://arxiv.org/abs/2612.31256v1)
+- **作者:** Igor de Melo Froldi, Adeline Crépieux, Emile Pangburn, Catherine Pépin, Hermann Freire, Cristina Bena
+- **研究目的:** 调查重费米子超导体 UTe$\_2$ 在允许的所有奇宇称配对态下，高对称表面和自然解理平面 (011) 上表面态的拓扑性质。
+- **主要发现:** 识别出三组表面态：第一组是仅由时间反演对称性保护的 Majorana 模式，第二组由晶格对称性保护，第三组仅由近似自旋旋转对称性保护且非 Majorana 特性，被称为准拓扑态。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [An analytic model of the vortex coronagraph](http://arxiv.org/abs/2612.31235v1)
+- **作者:** Olivier Herscovici-Schiller
+- **研究目的:** 为具有现实孔径（包括遮挡、蜘蛛网、分段和像差）的涡旋日冕仪在 Lyot 平面的光场提供解析表达式。
+- **主要发现:** 通过 Ahlfors--Beurling 变换迭代描述了光线传播，避免了对焦平面的依赖，为线段和圆弧边缘的孔径提供了解析解，并分析证明当孔径对称阶数整除涡旋电荷时可能存在轴上泄漏。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Higher-form dualities for 2+1-dimensional stochastic fluids](http://arxiv.org/abs/2612.31217v1)
+- **作者:** Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka
+- **研究目的:** 展示普通耗散流体的波动流体动力学可以精确地写为 (非均匀) 高阶规范理论，并探讨其对偶形式。
+- **主要发现:** 对于 2+1 维电荷扩散，对偶是阿贝尔规范场，其磁场为电荷密度；对于相对论粘性流体，应力张量成为线性化爱因斯坦张量，能量密度为空间度规的线性化曲率，且对偶理论中详细平衡成立。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Walking and Running on Yielding and Fluidizing Ground](http://arxiv.org/abs/2612.31180v1)
+- **作者:** Feifei Qian, Tingnan Zhang, Chen Li, Pierangelo Masarati, Aaron M. Hoover, Paul Birkmeyer, Andrew Pullin, Ronald S. Fearing, Daniel I. Goldman
+- **研究目的:** 研究小型机器人在颗粒基底上高速运动（行走和奔跑）的详细运动力学机制，揭示其如何在可变形地形上实现高性能。
+- **主要发现:** 低频下机器人使用准静态“旋转行走”模式，颗粒屈服并固化；高频下利用材料的惯性流体响应快速奔跑，模拟揭示了颗粒摩擦等基底参数对稳定性和性能的影响。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Tilted antiferromagnetic skyrmion tubes in fcc-stacked multilayers: a minimal spin model](http://arxiv.org/abs/2612.31161v1)
+- **作者:** Selcuk Sözeri, Samir Lounis
+- **研究目的:** 研究面心立方 (fcc) 堆叠的多层反铁磁结构中，行状反铁磁三角形层的反铁磁斯格明子如何演变为倾斜的斯格明子管。
+- **主要发现:** 几何挫败导致斯格明子仅作为穿过整个薄膜的倾斜管 ($\sim 35^\circ$) 存在，其稳定性窗口随耦合增强而扩大，且铁磁与反铁磁堆叠在中等磁场下的膨胀行为不同。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Emerging new metrics to link Optical Quality and Computer Vision Performance](http://arxiv.org/abs/2612.31153v1)
+- **作者:** Alexander Braun
+- **研究目的:** 综述从单点 MTF 指标向评估完整频率响应和噪声谱的积分指标转变的过程，以更好地预测计算机视觉神经网络的性能。
+- **主要发现:** Strehl 比、光学信息增益、Shannon 信息容量和理想观察者信噪比构成一个统一的指标家族，建议在目前使用单点 MTF 的同时至少采用一种积分指标，以积累未来感知感知检验所需的相关数据。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.98"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Evidence-Guided Scientific Agents for Molecular Photophysics](http://arxiv.org/abs/2612.31142v1)
+- **作者:** Kuo-cheng Wu, Zexin Wei, Zijie Qiu, Tan Lee, Shuquan Ye, Zhihui Wang
+- **研究目的:** 研究分子光物理中 LLM 代理在解释分子行为时，其证据支持度与预测准确性的差距，并开发基于证据引导的多智能体系统。
+- **主要发现:** 提出的 MechCAL 规划器中心多智能体循环通过针对证据缺口收集结构和计算证据，在三个骨干网络上将 ES-nDCG@3 提高了 40.4%-77.8%，优于直接推理。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Beyond ideal proximity in hybrid nanostructures: a unified ballistic-diffusive description](http://arxiv.org/abs/2612.31114v1)
+- **作者:** C. Palacios-Marengo, C. A. Balseiro, E. J. H. Lee, A. Levy Yeyati
+- **研究目的:** 提出一种格林函数方法，将弹道半导体通道和扩散超导壳层同等对待，描述超导体-半导体杂化器件。
+- **主要发现:** 在平行场下逆邻近效应拓宽拓扑转变，在垂直场下形成超电流回路产生非互易非局域电导，导致零能哈密顿量真正非厄米，拓扑转变分裂为一对例外点。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum](http://arxiv.org/abs/2612.31104v1)
+- **作者:** Xu Sun, Zhihui Lyu, Yuxuan Zhang, Mingyue Wang, Haizhong Wu, Tao Jiang, Jinlei Liu, Xiaowei Wang, Jing Zhao, Dongwen Zhang, Zengxiu Zhao
+- **研究目的:** 研究明亮压缩真空 (BSV) 的光子数波动如何影响由光整流产生的太赫兹 (THz) 脉冲的光子统计和电场波形。
+- **主要发现:** 随着泵浦聚束增加，THz 二阶强度相关函数 $g\_T^{(2)}$ 从 1.5 升至 11.3，单次测量解析出飞秒级相对延迟，显示在平均峰值场几乎恒定的情况下仍存在显著的 THz 聚束变化。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.88">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.88"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Probing phonon polariton nonlocality with X rays](http://arxiv.org/abs/2612.31078v1)
+- **作者:** Gonzalo Álvarez-Pérez, Simone De Liberato
+- **研究目的:** 提出使用 X 射线衍射直接测量音叉极化子 (phonon polaritons) 的非局域性，而非仅依赖光学谱推断。
+- **主要发现:** 受激极化子在布拉格反射周围的衍射中留下离子运动模式，非局域性在纳米薄膜中产生侧瓣，其强度超过中心峰值的一半，且 X 射线自由电子激光可在几分钟内测量到这些特征。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.optics" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection](http://arxiv.org/abs/2612.31064v1)
+- **作者:** Elena Rozas, Enrico Greppi, Juliane Rütter, Siddhartha Dam, Simon Betzold, Sven Höfling, Guillaume Malpuech, Dmitry Solnyshkov, Marc Aßmann
+- **研究目的:** 利用多端口平衡探测研究连续波激发下偶极子分子中极化子凝聚体的非平衡 Josephson 动力学。
+- **主要发现:** 揭示了时空 Josephson 振荡（幅度和相位），表明两个模式凝聚体处于相干叠加态，相关性随延迟的衰减测量了凝聚体的相干时间，当仅基态发生凝聚时振荡消失。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography](http://arxiv.org/abs/2612.31054v1)
+- **作者:** Ahmed Kallala, Daniel Frey, Theresa Hiu, Johannes B. Thalhammer, Tina Dorosti, Zijin Huang, Sofia Demianova, Hongyi Gao, Julian McGinnis, Franz Pfeiffer, Daniel Rueckert, Florian Schaff
+- **研究目的:** 提出一种零样本去噪框架 Streak2Inverse，用于扩展 Noise2Inverse 原理到测量干涉图域，以抑制暗场计算机断层扫描中的条纹伪影。
+- **主要发现:** 该方法在模拟数据中平均提高了约 +7 dB 的信噪比，结构相似度提高超过 50%，并在离体猪肺扫描中显著减少了条纹伪影，展示了向临床转化的潜力。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [The Cost of Equivalent Exchange Law: Complex, Hypercomplex and Dirac-Hestenes Spinors on Adaptive Multiwavelet Grids](http://arxiv.org/abs/2612.31033v1)
+- **作者:** Jacopo Masotti
+- **研究目的:** 扩展多小波库 MRCPP，比较使用复数、超复数或 Dirac--Hestenes 旋量表示轨道在不同自适应网格下的计算成本和效率。
+- **主要发现:** 单树表示（如四元数或双四元数）在 53 次比较中的 51 次中比四个复数树更快，且内存峰值更低，Dirac--Hestenes 形式还允许追踪 HgH$^{77+}$ 中自旋密度的局部反转。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order](http://arxiv.org/abs/2612.31014v1)
+- **作者:** Patrick Falk, Christoph Räth, Markus Lange, Arne Raulf, Michael Andreas Klatt
+- **研究目的:** 评估卷积神经网络 (CNN) 在识别超均匀材料中隐藏的长程有序时的局限性，并探索改进方法。
+- **主要发现:** 本地感受野使 CNN 难以检测全局关联，当局部差异消失时准确率降至随机水平；基于傅里叶的轻量级网络通过显式捕获长程行为，即使结构差异仅为单像素也能保持接近上限的准确率。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,cond-mat.other,cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, cond-mat.other, cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control](http://arxiv.org/abs/2612.31012v1)
+- **作者:** Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mosè Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, Daniel Szombati
+- **研究目的:** 演示全局驱动架构中的纠缠门：通过强 ZZ 耦合中间态 transmon 实现三个 transmon 链边缘 qubit 之间的全微波 CNOT 门。
+- **主要发现:** 120 ns 的门保真度为 $0.950\pm0.011$，是直达耦合极限的 0.38 倍，边缘 qubit 共享一个优化的脉冲包络，且通过对中介 qubit 的 heralding 实现高保真度。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.88">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.88"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Calibrating $\textit{on-site}$ the nuclear recoil energy scale of dark matter detectors: the ANAIS-112 case](http://arxiv.org/abs/2612.31008v1)
+- **作者:** T. Pardo, J. Amaré, J. Apilluelo, S. Bharat, S. Cebrián, D. Cintas, I. Coarasa, E. García, S. Hollick, M. Martínez, Y. Ortigoza, A. Ortiz de Solórzano, M. Pellicer, J. Puimedón, M. L. Sarsa, C. Seoane, A. Sola
+- **研究目的:** 通过比较中子校准数据与详细模拟，在实验现场校准 ANAIS-112 探测器的核反冲能量尺度，以约束淬灭因子 (QF) 模型。
+- **主要发现:** 六年数据强烈否定 DAMA/LIBRA 调制的暗物质解释（特别是电子反冲），而核反冲信号解释倾向于低能下 QF 随能量增加的模型，支持了方法的有效性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation,theory,experiment" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 理论 · 实验</span>
+</div>
+
+### [Order and Packing of Hard Particles in Two Dimensions: Shape, Symmetry, and Phase Boundaries](http://arxiv.org/abs/2612.31003v1)
+- **作者:** Gerardo Odriozola
+- **研究目的:** 比较平面上硬颗粒的理论、模拟与实验，研究形状、对称性和组成如何确定二维固体的熔化路径及有序相界。
+- **主要发现:** 单体分散体系可能直接或通过中间相熔化，圆角正方形和超级盘展示了轮廓敏感性，标度粒子理论低估了向列相起始密度但高估了菱形相/四重相起始密度。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Doping-induced quantum critical point and thermodynamics in the doped Hubbard model](http://arxiv.org/abs/2612.30980v1)
+- **作者:** Yihao Xu, Mingzhong Lu, Yu-Feng Song, Youjin Deng, Yuan-Yao He
+- **研究目的:** 利用大规模辅助场量子蒙特卡洛模拟，系统研究二维和三维掺杂 Hubbard 模型中掺杂诱导量子临界点 (QCP) 的热熵特征。
+- **主要发现:** 识别出熵随掺杂的显著最大值，其位置外推至 $T=0$ 时的 QCP，并获得了相互作用强度 $U/t=3\sim12$ 下 QCP 位置的估计，揭示了掺杂诱导的绝热冷却效应。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Probing van der Waals interactions with halo state spectroscopy](http://arxiv.org/abs/2612.30921v1)
+- **作者:** Julie Veschambre, Alexandre Journeaux, Maxime Lecomte, Alice Belmon, Jean Dalibard, Raphael Lopes, Charbel Karam, Maxence Lepers, Olivier Dulieu
+- **研究目的:** 利用 $^{162}$Dy$\_2$ 的束缚态光谱学定量描述镧系磁原子间各向异性范德华相互作用的强度。
+- **主要发现:** 识别出由开通道主导的光晕态，其磁矩与自由原子对相差仅 0.5%，联立通道计算表明微小的各向异性足以重现其结合能，且背景散射长度随磁场增加。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](http://arxiv.org/abs/2612.30919v1)
+- **作者:** Charbel Karam, Olivier Dulieu, Maxence Lepers
+- **研究目的:** 在外部磁场存在下，使用映射傅里叶网格哈密顿量方法建模弱束缚 $^{162}$Dy$\_2$ 分子的光谱，以理解宽 Feshbach 共振。
+- **主要发现:** 利用更新各向异性 $C\_6$ 系数和校准的短程势 $C\_{12}$，用少数分波实现了两个对磁场弱依赖的“光晕”态的收敛，为理解超冷镧系气体中的宽 Feshbach 共振迈出了重要一步。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV,physics.optics" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV, physics.optics</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Multiscale Method for Subsampled Random Phase Retrieval](http://arxiv.org/abs/2612.30894v1)
+- **作者:** Vincent Guillemet, Michael Unser, Jonathan Dong
+- **研究目的:** 研究在多尺度从粗到细设置下，通过强度测量 $\mathbf{y}=\|\mathbf{A}\mathbf{x}^{\star}\|^{2}$ 进行子采样随机相位恢复。
+- **主要发现:** 证明如果未知信号在粗子空间中具有高能量集中度，则从粗到细的方法会降低恢复所需的采样率，将粗问题转化为具有更有利采样率的真实高斯相位恢复问题。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.92">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.92"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates](http://arxiv.org/abs/2612.30860v1)
+- **作者:** Qianhao Zhao, Zhixuan Hong, Zhongtian Zheng, Qiong Ma, Zikun Ma, Zhenyu Dong, Nadia Upah, Daniel Gage, Ruihai Wang, Bin Feng, Maria G. Gervasi, Qian Wu, Mary Lipton, Christopher Anderton, Arunima Bhattacharjee, David Brady, Changhuei Yang, Guoan Zheng
+- **研究目的:** 开发 cine Fourier ptycho-tomography (cFPT) 技术，在相机帧率下恢复活体标本的吉瓦体素 (gigavoxel) 折射率体积。
+- **主要发现:** 通过模型化动态 3D 基元并利用时间相关性联合拟合，cFPT 无需标本保持静止即可从每帧生成吉瓦体素体积，并在自由运动线虫、胚胎分裂等场景中得到了验证。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an,physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit](http://arxiv.org/abs/2612.30837v1)
+- **作者:** Niklas Houba, Arianna Renzini
+- **研究目的:** 展示如何通过模拟训练网络摊销源发现过程，以在 LISA 全局拟合中高效识别重叠引力波信号。
+- **主要发现:** 在 Sangria 数据挑战中，SlotFlow-Max 在 22 分钟内（4 个 GPU 节点）恢复了所有 15 个合并源，并生成了与既定全局拟合相当的银河系双星目录，覆盖了 0.30-30 mHz 频段。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Why Are Only Quadratic Irrationalities Observed in Quasi-Crystals?](http://arxiv.org/abs/2612.30803v1)
+- **作者:** Leonid Levitov
+- **研究目的:** 从能量稳定性假设出发推导准晶体的约束，解释为何只观察到二次无理数。
+- **主要发现:** 对于网格模型，SI 条件仅允许二次无理数 $a+b\sqrt D$，具有 $n$ 重旋转对称性的准晶体仅当 $n=5,8,10,12$ 时允许存在。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Segmentation of Dislocation Cell Structures in 3D Dark-Field X-ray Microscopy Data](http://arxiv.org/abs/2612.30742v1)
+- **作者:** A. A. W. Cretton, J. Haack, A. Henningsson, A. Shukla, H. F. Poulsen, H. M. Kjer
+- **研究目的:** 开发一种可重复的三维暗场 X 射线显微镜数据中位错胞结构分割方法，结合正则化多籽粒洪水填充和基于标记的水坝法。
+- **主要发现:** 与 KAM 阈值法相比，洪水填充法恢复了 $85.7\pm0.7\%$ 的真实胞（KAM 法为 $48.1\pm1.8\%$），且边界距离更短 ($0.031\pm0.005$ $μ$m vs $0.142\pm0.003$ $μ$m)，直接 3D 分割比切片级分割更一致。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities](http://arxiv.org/abs/2612.30739v1)
+- **作者:** Pietro Brugnolo, Rasmus E. Jacobsen, Samel Arslanagić, Mats Gustafsson
+- **研究目的:** 引入一个通用的边界工程框架，用于合成具有定制光谱和模态特性的共振开腔，通过边界工程而非体积结构设计实现共振。
+- **主要发现:** 该框架通过广义片层跃迁条件推导本地表面参数以支持预定场分布，并在电信波长下的全介质超表面中演示了支持 Q 因子接近 $10^6$ 的准连续束缚态。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.mtrl-sci, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$\_3$](http://arxiv.org/abs/2612.30730v1)
+- **作者:** Omar Abdul-Aziz, Alexander Bäder, Danilo Comini, Anirudh Machathi, Daniel Wolverson, Felix Lüpke, Paul H. M. van Loosdrecht, Hamoon Hedayat
+- **研究目的:** 研究在 ZrTe$\_3$ 中通过稀薄的链替代（Se 取代 Te）如何增强宏观超导性，同时保留竞争电子序（CDW）。
+- **主要发现:** 0.5% 的 Se 替代使抗磁起始点接近 4 K，且 CDW 保持空间周期性；实验结果倾向于增强现有超导filaments 的耦合，而非均匀部分能隙模型预测的温和增强。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.mtrl-sci,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.98">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.mtrl-sci, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.98"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Quantum kinetic theory for the ultrafast dynamics of superconductors](http://arxiv.org/abs/2612.30705v1)
+- **作者:** Yiming Pan, Fabio Caruso
+- **研究目的:** 引入一个量子动力学框架，用于描述声子介导超导体的超快动力学，推广时间依赖玻尔兹曼方程。
+- **主要发现:** 推导了支配电子布居数、Cooper 对幅度和超导序参量动力学的耦合运动方程，该形式恢复了时间依赖 BCS 和 Ginzburg--Landau 模型作为极限情况，支持超快时间尺度下超导体序参量修改的一性原理研究。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](http://arxiv.org/abs/2612.30704v1)
+- **作者:** Yuanji Sheng, Kenan Tian, Dingjiang Long, Yuxuan Yao, Ruoyu Ding, Lei Wang, Peiran Yin, Pu Huang
+- **研究目的:** 演示使用毫米尺度抗磁性悬浮铁磁体在室温下实现亚飞特斯拉磁强计灵敏度。
+- **主要发现:** 通过抑制机械耗散和环境噪声，实现了 $0.84\,\mathrm{fT}/\sqrt{\mathrm{Hz}}$ 的磁场灵敏度，并预测了对轴子暗物质电子耦合的探测能力 $\|g\_{ae}\|=2.6\times10^{-9}$。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Single-digit nanometer resolution soft X-ray ptychography at a bending magnet beamline](http://arxiv.org/abs/2612.30688v1)
+- **作者:** Simone Finizio, Ginevra Lautizi, Erik Fröjdh, Jiaguo Zhang, Swathilakshmi Swathilakshmi, Armin Kleibert, Christian David, Benedikt Rösner, Jörg Raabe
+- **研究目的:** 证明基于简单弯转磁铁的第四代 X 射线光源可在正常使用条件下实现单纳米分辨率的软 X 射线ptychography。
+- **主要发现:** 在西门子星分辨率靶、低对比度 Fe 纳米粒子和 Fe$\_3$GaTe$\_2$ 铁磁样品上验证了弯转磁铁光束线的性能，展示了其在非同步辐射光束线的高分辨率成像能力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Controlling magnetization compensation in Co/Tb ferrimagnetic multilayers by Au buffer thickness](http://arxiv.org/abs/2612.30643v1)
+- **作者:** Lukáš Nowak, Martin Rejhon, Martin Veis, Jakub Zázvorka
+- **研究目的:** 展示通过改变 Au 缓冲层厚度来控制 Co/Tb 亚铁磁多层膜的磁化补偿温度 $T\_{\text{Comp}}$，而非改变化学组成。
+- **主要发现:** 缓冲层厚度通过控制界面粗糙度来调节 $T\_{\text{Comp}}$，退火揭示了生长界面的亚稳态，粗糙度诱导的 Co/Tb 界面混合可能是 $T\_{\text{Comp}}$ 偏移的起源。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Polynomial search paths and one-dimensional polynomial minimization in a nonlinear fit](http://arxiv.org/abs/2612.30642v1)
+- **作者:** Wulf Krümpelmann, Yong-Hui Lin, Ulf-G. Meißner
+- **研究目的:** 比较参数空间中三种搜索路径（直线、二次、三次）与一维多项式最小化结合在非线形拟合中的性能。
+- **主要发现:** 在确定核电磁形状因子的应用中，直线路径结合抛物线最小化产生了最低的 $χ^2$ 目标值 (1.73)，相比传统 Levenberg--Marquardt 拟合 (2.73) 降低了 36.7%，尽管高次曲线路径有时下降更快但易陷入局部极小。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Density functional perturbation theory for meta-GGA functionals: commensurate and incommensurate perturbations](http://arxiv.org/abs/2612.30634v1)
+- **作者:** Ben Durham, Matt Probert, Phil Hasnip
+- **研究目的:** 为 meta-GGA 泛函在密度泛函微扰理论 (DFPT) 中引入的额外项提供通用推导，涵盖共格和非共格（Bloch 波）微扰。
+- **主要发现:** 该方法在 CASTEP 代码中实现，并通过 r2SCAN 泛函与有限差分法验证，显著改善了硅和 AlN 的弹性常数及声子计算精度，特别是在 rhombohedral BaTiO$\_3$ 的声子色散结构预测上优于 PBE。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](http://arxiv.org/abs/2612.30632v1)
+- **作者:** Leonardo Boledi, Jenna Poonoosamy
+- **研究目的:** 引入 GEM-PINNs，一种物理信息神经网络，直接求解 Gibbs 能量最小化问题以学习平衡组成，无需平衡数据标签。
+- **主要发现:** 使用零空间参数化的 GEM-PINNs 在物种精度和相位识别上匹配或优于数据驱动网络，满足元素守恒至机器精度，训练后比 Reaktoro 快最多 1514 倍，是耦合化学平衡模拟的潜在替代方案。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.85"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable V0.25Al0.25N0.50 via oxygen addition](http://arxiv.org/abs/2612.30623v1)
+- **作者:** Matej Fekete, Deborah Neuß, Marcus Hans, Ganesh Kumar Nayak, Zsolt Czigány, Fedor F. Klimashin, Soheil Karimi Aghda, Daniel Primetzhofer, Jochen M. Schneider
+- **研究目的:** 比较掺氧 V0.24Al0.25O0.11N0.40 与无氧 V0.25Al0.25N0.50 的热稳定性和机械稳定性，研究氧对亚稳态分解的动力学限制作用。
+- **主要发现:** 氧掺入将热稳定极限从 900 °C 提升至 1300 °C 以上，硬度在退火后保持稳定，归因于极高的氧空位形成能和氧迁移对六角 B4 相形成的动力学阻碍。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Lattice flux attachment as a framing problem](http://arxiv.org/abs/2612.30590v1)
+- **作者:** Jian Wang
+- **研究目的:** 分析格点 Chern--Simons 流耦合中的计数、对称性和框架 (framing) 问题，解释为何顶点-面配对规则在多数格点上失效。
+- **主要发现:** 即使流耦合失败，精确的两场偶数流量子耦合仅留下框架问题，保持粒子看不见自身流相位的格点自旋连接导致复合费米子在格点球面上看到的流偏移为 $m$ 倍欧拉示性数。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](http://arxiv.org/abs/2612.30562v1)
+- **作者:** Teresa Mengual Chuliá, Marcos Molina O'Brien, Luis Manuel Máñez-Espina, Ana Díaz-Rubio
+- **研究目的:** 通过拓扑优化商用高损耗和低损耗热塑性塑料的空间分布，在无接地介电超表面中实现宽带近完美微波吸收。
+- **主要发现:** 优化结构在 8.5-11.5 GHz 范围内实现了 90% 以上的吸收率，优于等效厚度的均匀板，且通过多材料熔融沉积制造直接验证，展示了可扩展的加制造框架。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment,computation" data-primary-method="experiment" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, cond-mat.mes-hall, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.80"><strong>研究方法:</strong> 实验 · 计算</span>
+</div>
+
+### [Contactless Magnetic Field and Temperature Sensing by Magneto-Optical Diffraction from Labyrinth Domains](http://arxiv.org/abs/2612.30541v1)
+- **作者:** Jakub Zázvorka, Martin Veis
+- **研究目的:** 提出一种无接触磁光衍射方法，通过迷阵畴态单次光学测量同时获取磁场强度、面内轴和温度。
+- **主要发现:** 衍射环的径向位置编码畴间距（对应面外场），方位强度分布编码畴取向，实现了 ~30 nT/$\sqrt{\mathrm{Hz}}$ 的检测极限，且无需实时空间成像，适合电磁噪声环境。
+### [Dislocations in QCD: Superconductivity and Anomaly-induced Persistent Current](http://arxiv.org/abs/2612.30535v1)
+- **作者:** Patrick Copinger, Minoru Eto, Muneto Nitta
+- **研究目的:** 研究量子色动力学 (QCD) 中手性孤子晶格 (CSL) 位错作为拓扑保护线缺陷的性质及其诱导的超导与持续电流效应。
+- **主要发现:** 证明 CSL 位错核心发展出带电 $\pi$ 度规，形成具有反常诱导持久电磁电流的超导位错，并在手性极限下展示了位错拓扑保护机制从伯格缠绕到平移-轴对称锁定中性 $\pi$ 相缠绕的转变。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Magneto-optical diffraction as a reciprocal-space probe of skyrmion-lattice ordering](http://arxiv.org/abs/2612.30530v1)
+- **作者:** Jakub Zázvorka, Martin Veis
+- **研究目的:** 引入磁光衍射技术作为快速、无接触且无需透镜的倒易空间探针，以量化磁斯格明晶格的集体有序度。
+- **主要发现:** 该方法通过单一衍射帧即可从衍射环半径读取晶格周期性并从谐波内容读取角有序度，能有效区分有序斯格明晶格与非拓扑周期态，并与开尔文显微镜结果一致。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mes-hall,physics.ins-det" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mes-hall, physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.90"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Quantum master equations for excitation energy transfer: the bath-state ansatz approach](http://arxiv.org/abs/2612.30521v1)
+- **作者:** Matteo Bruschi, Tomáš Mančal
+- **研究目的:** 开发一种基于浴态假设的替代方法，以对激能转移量子主方程推导中浴演化近似进行直接控制并推广标准理论。
+- **主要发现:** 该方法通过累积量展开明确描述近似浴演化，推广了 Förster 和修正 Redfield 理论至布居数与相干动力学，同时纳入了非平衡浴、非久期及相干初始条件效应。
+</section>
+
+<section class="paper-summary" data-categories="physics.chem-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.chem-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Tangentially driven polymer segment as a passive extruded chain](http://arxiv.org/abs/2612.30507v1)
+- **作者:** Ehsan Irani
+- **研究目的:** 解释在模拟中由均匀切向驱动产生的聚合物段为何呈现致密形态及其尺寸随长度增长的规律。
+- **主要发现:** 显示前方无驱动的聚合物通过滑动速率将前导接头处形成被动挤出的链段，其渗透压提供了在已知接头路径下对段尺寸估算的依据，且该尺寸在环状和开链系统中相同。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation](http://arxiv.org/abs/2612.30473v1)
+- **作者:** Paul Hoareau, Hendrik Möller, Nathan Molinier, Julien Cohen-Adad
+- **研究目的:** 引入调色板增强方法，通过在重映射区域强度均值的保留纹理信息，以改进医学图像分割中的域泛化性能。
+- **主要发现:** 对于外观定义的目标，纹理信息显著提升域外 Dice 得分，而在界面边界目标上代价极小；该增强管道与最强竞争者结合后在大部分任务上显著优于现有方法。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology](http://arxiv.org/abs/2612.30472v1)
+- **作者:** Thomas Flügel-Paul, Axel Bodemann, Guido Pongs, Christian Franke, Andreas Walter Stark
+- **研究目的:** 设计并制造一种全折射不规则透镜阵列结构光发生器，用于内窥镜三维计量中的紧凑照明模式生成。
+- **主要发现:** 该透镜阵列通过精密玻璃 molding 制造，在立体成像实验中显示出极高的互相关值（ZNCC > 0.90），支持将其投影模式用于立体匹配。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A Fully Differentiable Lattice Boltzmann Method for Data-Driven Kinetic Modelling of Collisionless Plasmas](http://arxiv.org/abs/2612.30471v1)
+- **作者:** Johannes Martin, Alessandro Gabbana, Gianluca Di Staso, Alessandro Corbetta, Federico Toschi, Herman J. H. Clercx
+- **研究目的:** 展示如何通过从数据学习碰撞算子，使格点玻尔兹曼方法 (LBM) 能够描述无碰撞等离子体的动力学行为。
+- **主要发现:** 学习模型在朗道阻尼恢复动量色散关系方面表现优异，误差比粒子模拟 (PIC) 小一个数量级，且能泛化到未见过的波数和不同数值分辨率。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Curvotaxis of floating sheets and shells](http://arxiv.org/abs/2612.30446v1)
+- **作者:** Monica M. Ripp, Raj De, Jordan V. Barrett, Carson T. Bridigum, Atlas Conger, Elise Jutzeler, Elizabeth Lawson-Keister, Thomas Procopio, Zachariah S. Schrecengost, Vincent Démery, Joseph D. Paulsen
+- **研究目的:** 研究柔性薄膜在弯曲液体界面上的运动机制及其能量景观，揭示皱褶出现的新能级机制。
+- **主要发现:** 在大界面曲率下发现新的皱褶主导能量机制，且弯曲壳层倾向于寻找匹配其固有曲率的区域，这可能用于曲率传感或精确货物递送。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$\_2$ FETs](http://arxiv.org/abs/2612.30431v1)
+- **作者:** Subham Mahanti, Poulomi Chakrabarty, Saurabh Lodha
+- **研究目的:** 利用不对称铂 (Pt) 和镍 (Ni) 接触工程，研究亚微米 WSe$\_2$ 场效应晶体管中由空穴引发的雪崩光电探测效应。
+- **主要发现:** 较高的注入势垒抑制暗电流并改善光电性能，其中镍接触的空穴注入表现出优异的光响应度（${\sim}10^2$ A/W）和暗倍增因子（${\sim}10^5$），超越了大多数二维雪崩光电二极管。
+</section>
+
+<section class="paper-summary" data-categories="physics.app-ph,cond-mat.mtrl-sci" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.app-ph, cond-mat.mtrl-sci</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Achieving picometric accuracy with the S-Dirac reconstruction method](http://arxiv.org/abs/2612.30416v1)
+- **作者:** Cyril Guedj
+- **研究目的:** 利用稀疏 Dirac 方法从噪声高分辨 TEM 数据立方体中反演原子位置，以实现皮米级精度的界面结构分析。
+- **主要发现:** S-Dirac 方法即使在高噪声水平下也能显著改进计量精度分布，当噪声低于可计算阈值时，可在理论分形原子分布和实验位错核中实现皮秒级精度。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,cond-mat.mes-hall,physics.app-ph" data-topics="materials\_and\_condensed\_matter,electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory,computation" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, cond-mat.mes-hall, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 计算</span>
+</div>
+
+### [Interaction-order decomposition as a unifying framework for multivariate information measures](http://arxiv.org/abs/2612.30410v1)
+- **作者:** Gustavo Menesse, Adrian Roig, Matteo Neri, Alberto Liardi, Pedro A. M. Mediano, Joaquin J. Torres, Henrik J. Jensen
+- **研究目的:** 建立基于互信息阶分解的统一框架，以阐明多变量互依赖度量的定义、比较及其估计偏差的来源。
+- **主要发现:** 所有同等对待变量的度量均允许互信息阶分解，该分解预测了独立数据上插件估计的精确偏差，并表明 O-信息是计算成本最低且偏差最小的协同-冗余平衡度量。
+</section>
+
+<section class="paper-summary" data-categories="physics.data-an" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [How bPOL12V nearly destroyed the ITk Strip detector](http://arxiv.org/abs/2612.30387v1)
+- **作者:** Dennis Sperlich
+- **研究目的:** 分析 ATLAS 二期硅条带探测器中 bPOL12V DC-DC 转换器在辐照测试下揭示的辐射诱导缺陷对 ASIC 安全待机时间的影响。
+- **主要发现:** 在关机模式下该缺陷会导致芯片在 10-120 分钟内损坏，但通过改变操作序列避免关键待机应力可将故障率降至可忽略水平，强调了综合测试覆盖的重要性。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="theory,experiment" data-primary-method="theory" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.80"><strong>研究方法:</strong> 理论 · 实验</span>
+</div>
+
+### [Phase separation on fluctuating fluid membranes: interplay of osmotic tension and polymer grafting](http://arxiv.org/abs/2612.30377v1)
+- **作者:** Shunsuke Yamazaki, Naoki Iso, Kota Fukuishi, Takahiro Sakaue, Tsutomu Hamada
+- **研究目的:** 通过聚合物接枝三元脂质体实验与理论模型，阐明渗透张力和表面拥挤对波动流体膜相分离的影响。
+- **主要发现:** 膜张力通过抑制膜波动而增强有序-无序共存相分离，而膜拥挤则抵消相分离；最小模型准确捕捉了这些特征，提供了膜张力与聚合物接枝调节相分离的物理图像。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation,experiment" data-primary-method="computation" data-method-confidence="0.80">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.80"><strong>研究方法:</strong> 计算 · 实验</span>
+</div>
+
+### [Common Evolution of the Boson Peak in Chemically Distinct Tetrahedral Networks](http://arxiv.org/abs/2612.30360v1)
+- **作者:** Søren S. Sørensen, Fengming Cao, Philip Rasmussen, Jonas A. Finkler, Mads H. Henningsen, Kasper Tolborg, Morten M. Smedskjaer, Mohamed Aouane, Dimitrios Bessas, Johnathan Bulled, Giulio Monaco
+- **研究目的:** 通过比较化学性质不同的金属有机框架 (MOF) 和二氧化硅 ($SiO\_2$) 多晶型物，探讨玻色子峰的微观起源。
+- **主要发现:** 尽管化学结构不同，MOF 和 $SiO\_2$ 共享相似的玻色子峰相对演化，表明网络连接性而非局域键合是决定不同化学网络中玻色子峰演化的关键因素。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Stability of Quasicrystals in Systems with Two Length Scales](http://arxiv.org/abs/2612.30336v1)
+- **作者:** Xin Wang, An-Chang Shi, Kai Jiang
+- **研究目的:** 使用具有固定波数双极小值的 Landau 模型，研究有效相互作用形状对非晶准晶体稳定性的影响。
+- **主要发现:** 两个极小值深度的不等会拓宽或收窄准晶体稳定性区域，具体取决于其他波数密度波的立方耦合项能量成本的变化。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium](http://arxiv.org/abs/2612.30325v1)
+- **作者:** Takayuki Kubo
+- **研究目的:** 利用非线性非局域 Eilenberger 理论，研究非磁性杂质对 I 型-I 型边界附近超导体超驰场 $B\_{\rm sh}$ 的影响。
+- **主要发现:** 对于类 Nb 材料，随着平均自由程 $\ell$ 减小，$B\_{\rm sh}$ 单调下降，在 $\ell=\xi\_0$ 时约为热力学临界场的 $1.26$ 倍，对应均匀掺杂 Nb 腔体的固有加速梯度极限约为 $59\,\mathrm{MV/m}$。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Dendritic gating and persistent activity enable effective local learning in model recurrent networks](http://arxiv.org/abs/2612.30184v1)
+- **作者:** Mattia Scardecchia, Riccardo Zecchina
+- **研究目的:** 引入一种在时空局部有效的学习规则，利用树突门控和持续活动机制，使模型循环网络通过自身动力学进行有效学习。
+- **主要发现:** 非线性树突分支门控和持续活动机制使得局部学习规则无需近似梯度下降即可匹配时间反向传播在图像分类上的性能，并在噪声容忍性和二值化状态/突触中保持竞争力。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Fidelity Where You Look, Realism Everywhere: Attention-Guided Additive Fidelity Allocation for Generative Image Compression](http://arxiv.org/abs/2612.30178v1)
+- **作者:** Jooyoung Lee, Yeongwoong Kim, Hui Yong Kim, Seong-Jun Bae, Jungwon Kang
+- **研究目的:** 提出 FLaRE 一步生成编解码器，通过注意力引导的空间保真度需求场，在保持整体真实感的同时在关注区域增加保真度。
+- **主要发现:** 实验显示消息率空间分配在领域指向处增加，显著改善目标区域保真度而不损害背景；主观质量评估中，FLaRE 相比竞争者 MOS 提升 0.29-0.57。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression](http://arxiv.org/abs/2612.30169v1)
+- **作者:** Jooyoung Lee, Yeongwoong Kim, Seong-Jun Bae, Jungwon Kang
+- **研究目的:** 开发一种基于一步扩散模型解码器的面部编解码器，通过身份损失监督解决超低位面率压缩中的身份漂移问题。
+- **主要发现:** 添加身份损失以极小的其他指标成本换取巨大的身份识别收益，在 FFHQ 上相比无身份损失模型节省 50.9% 比特率以达到相同身份精度，且优势可跨编解码器和数据集迁移。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [System size dependence of shear band thickness in cyclically sheared glasses](http://arxiv.org/abs/2612.30160v1)
+- **作者:** Himangsu Bhaumik, A. Lindsay Greer, Srikanth Sastry
+- **研究目的:** 计算研究循环变形玻璃中剪切带内应变局域化的系统尺寸依赖性，区分不良退火和良好退火玻璃。
+- **主要发现:** 观察稳态剪切带需要最小系统尺寸，且剪切带宽度随系统尺寸变化以保持内部粒子分数不变，这与屈服时单粒子能量跳跃不依赖于系统尺寸的事实一致。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft,cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft, cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Turning Compact Finite Differences into Tensor-Core Matrix Products](http://arxiv.org/abs/2612.30131v1)
+- **作者:** Spencer H. Bryngelson
+- **研究目的:** 将高阶紧致有限差分方案中的隐式条带线性求解转换为张量核心 GEMM 操作，以提升 GPU 计算效率。
+- **主要发现:** 在 FP16 下，张量核心 GEMM 相比 Thomas 求解器移动更少的数据，在 H200 和 MI300X 上实现 4-12 倍的加速，且结合 Padé 过滤器可保持高精度，比基于 Thomas 的代码快 8-15 倍。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph" data-topics="atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.90"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Quantitative single-protein profiling with optical nanocavities](http://arxiv.org/abs/2612.30123v1)
+- **作者:** Heehun Sung, Sam C Scholten, Pavlina Sasheva, Igor Marinkovic, Warwick P Bowen
+- **研究目的:** 探索使用槽光子晶体纳米腔进行可靠的单蛋白定量表征，结合均匀光场分布和高灵敏度。
+- **主要发现:** 该纳米腔通过光刻定义实现了可重复的均匀光场，其小模体体积允许在单次传输中准确确定蛋白的过量极化率和扩散运动，精度受限于蛋白停留时间。
+</section>
+
+<section class="paper-summary" data-categories="physics.optics,physics.app-ph" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.optics, physics.app-ph</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications](http://arxiv.org/abs/2612.30090v1)
+- **作者:** Da Huang, Yapeng Xie, Chengwei Fang, Akram Al-Hourani, Ke Wang
+- **研究目的:** 构建包含自由空间和水下光信道中开关键控 (OOK) 录制的混合事件帧数据集，以支持事件相机特性分析。
+- **主要发现:** 该数据集涵盖九种比特率、不同传输距离和环境光照条件，使用不同光源增强多样性，适用于各种光相机通信 (OCC) 场景的建模与分析。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](http://arxiv.org/abs/2612.30026v1)
+- **作者:** Teng Zhang, Boxiao Yu, Wei Shao, Yi Su, Kuang Gong, for the Alzheimer's Disease Neuroimaging Initiative
+- **研究目的:** 开发等离子体引导的顶点级扩散 Transformer (pvDiT)，利用基线 tau PET 和纵向血浆 p-tau217 测量值合成随访皮层 tau PET 图。
+- **主要发现:** pvDiT 在测试集上实现了 0.118 的 NRMSE，优于回归方法，且血浆 p-tau217 浓度增加与预测的皮层 tau 积聚增加相关，验证了该框架在估算皮层 tau 负荷变化的潜力。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.85">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.85"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [How Can a Finite Elastic Crease Relax at Fixed Contact Length?](http://arxiv.org/abs/2612.29996v1)
+- **作者:** Lingling Chen, Shengyou Yang
+- **研究目的:** 构建混合坐标系下的有限平面应变折痕，研究在固定接触长度下弹性能量的松弛机制。
+- **主要发现:** 在固定接触端点附近重新分配拉伸可降低弹性能量并保持 3/2 开口定律，允许接触长度变化时所得折痕能量低于均匀压缩，为强局部能量稳定性的丧失提供了数值上限。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.soft" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Multiple-Hypothesis Tracking for Three-Dimensional Ultrasound Localization Microscopy at Reduced Volume Rates](http://arxiv.org/abs/2612.29993v1)
+- **作者:** Wenxuan Wang, Ou Hou, Rujie Xing, Qiaohui Yu, Siyu Li, Shiyuan Sun, Zijie Sun, Zeng Zhang
+- **研究目的:** 提出专为 3D 超声定位显微成像 (ULM) 设计的多假设跟踪器 (3D-MHT)，以解决降低体积率时的微泡跟踪歧义问题。
+- **主要发现:** 3D-MHT 在低体积率和高浓度下优于现有跟踪方法，保持了血管重建的一致性，且通过 GPU 批处理实现了约 7800 卷/秒的吞吐量。
+</section>
+
+<section class="paper-summary" data-categories="eess.IV" data-topics="microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="experiment" data-primary-method="experiment" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> eess.IV</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="experiment" title="分类置信度 0.95"><strong>研究方法:</strong> 实验</span>
+</div>
+
+### [Superstructures and magnetic orders in heavily Cu-substituted (Fe$\_{1-x}$Cu$\_x$)$\_{1+y}$Te](http://arxiv.org/abs/2612.29972v1)
+- **作者:** Saizheng Cao, Xin Ma, Dongsheng Yuan, Zhen Tao, Xiang Chen, Yu He, Patrick N. Valdivia, Shan Wu, Hang Su, Wei Tian, Adam A. Aczel, Yaohua Liu, Xiaoping Wang, Zhijun Xu, Huiqiu Yuan, Edith Bourret-Courchesne, Chao Cao, Xingye Lu, Robert Birgeneau, Yu Song
+- **研究目的:** 使用弹性中子散射研究重铜取代 (Fe$\_{1-x}$Cu$\_x$)$\_{1+y}$Te 化合物中的超结构和磁有序特征。
+- **主要发现:** 发现短程磁有序与超结构调制共存，且重铜取代导致 Fe-Cu 有序使晶格在 $ab$ 平面扩展 $\sqrt{2}\times3\sqrt{2}$ 倍，证实了条纹型磁性在磁稀释铁基材料中的普遍性。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.supr-con,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.supr-con, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics](http://arxiv.org/abs/2612.29949v1)
+- **作者:** Carsen Grote, Thomas G. J. Chandler, Saverio E. Spagnolie
+- **研究目的:** 开发边界积分形式以快速准确计算二维向列液晶中浸入物体之间的弹性相互作用及活性向列中的流体相互作用。
+- **主要发现:** 通过分解指向角为单值部分和携带拓扑荷的多值调和函数，完善了标准格林表示，展示了活性弯驱动流动可稳定流体-物体相互作用以及特定条件下流体速度的对数无界性。
+</section>
+
+<section class="paper-summary" data-categories="physics.comp-ph,cond-mat.soft" data-topics="materials\_and\_condensed\_matter,atomic\_scale\_materials\_and\_simulation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.comp-ph, cond-mat.soft</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [A machine-learned potential for charged defects in chalcogenide semiconductors](http://arxiv.org/abs/2612.29862v1)
+- **作者:** Md Habibur Rahman, Yi Yang, Brian DeCost, Arun Mannodi-Kanakkithodi
+- **研究目的:** 开发电荷感知机器学习原子间势 DefectNet，以加速硫族半导体中带电点缺陷的密度泛函理论 (DFT) 计算。
+- **主要发现:** DefectNet 能够以较小的均方根误差重现缺陷形成能和电荷跃迁能级，并可用于筛选合金中的 76 种缺陷类型，从而减少 DFT 计算数量并指导实验。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.mtrl-sci,physics.data-an" data-topics="materials\_and\_condensed\_matter,microscopy\_data\_analysis" data-published="2026-12-18" markdown="1" data-methods="computation,theory" data-primary-method="computation" data-method-confidence="0.90">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.mtrl-sci, physics.data-an</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.90"><strong>研究方法:</strong> 计算 · 理论</span>
+</div>
+
+### [Geometric and topological quantum criticality in the diluted Haldane model](http://arxiv.org/abs/2612.29845v1)
+- **作者:** W. S. Oliveira, Marcus V. de S. Ferraz, Caio Lewenkopf, Sebastião dos A. Sousa-Junior
+- **研究目的:** 研究稀释 Haldane 模型中几何渗流、电子局域化和拓扑学之间的相互作用，绘制相图并确定量子临界指数。
+- **主要发现:** 发现几何连通性与量子临界性在占据概率上分开出现，其中全局拓扑相变的阈值 $p\_q$ 与量子临界行为一致，而局部拓扑区域的几何连通性服从二维经典渗流指数。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-18" markdown="1" data-methods="theory" data-primary-method="theory" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="theory" title="分类置信度 0.95"><strong>研究方法:</strong> 理论</span>
+</div>
+
+### [Information-weighted dissipation and the thermal noise of precision measurements](http://arxiv.org/abs/2612.29833v1)
+- **作者:** Yutaro Enomoto
+- **研究目的:** 推导基于耗散通道连续记录的热噪声谱条件化形式，统一监测和减去热力的早期提案。
+- **主要发现:** 对于线性高斯系统，记录通道的贡献按其热力学力与记录之间的互信息率进行衰减，静电阻尼器可通过离线估计达到该界限，而人工冷电阻则不能。
+</section>
+
+<section class="paper-summary" data-categories="physics.ins-det" data-topics="electron\_microscopy\_and\_instrumentation" data-published="2026-12-18" markdown="1" data-methods="computation" data-primary-method="computation" data-method-confidence="0.95">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> physics.ins-det</span>
+  <span><strong>发布日期:</strong> 2026-12-18</span>
+  <span class="paper-method-meta" data-primary-method="computation" title="分类置信度 0.95"><strong>研究方法:</strong> 计算</span>
+</div>
+
+### [Symmetry-resolved gaps of the square-lattice quantum dimer model from neural-network-guided reptation quantum Monte Carlo](http://arxiv.org/abs/2612.29555v1)
+- **作者:** Ojasvi Sharma, Sandipan Manna, G. J. Sreejith
+- **研究目的:** 利用组等变卷积神经网络 (GCNN) 引导的爬行动物量子蒙特卡罗方法计算方格量子二聚体模型在 Rokhsar-Kivelson 点以下的对称分辨激发隙。
+- **主要发现:** 发现 GCNN 能够准确捕捉节点边界处的波函数结构，证据表明 $V/t=0.5$ 至 $0.6$ 存在柱状有序，而在接近 RK 点时柱状和板晶有序隙近似简并并展示有限尺寸标度行为。
+</section>
+
+<section class="paper-summary" data-categories="cond-mat.dis-nn,cond-mat.str-el" data-topics="materials\_and\_condensed\_matter" data-published="2026-12-17" markdown="1">
+<div class="paper-summary-meta">
+  <span><strong>分类:</strong> cond-mat.dis-nn, cond-mat.str-el</span>
+  <span><strong>发布日期:</strong> 2026-12-17</span>
+</div>
+
+
 </section>
 
 ---
